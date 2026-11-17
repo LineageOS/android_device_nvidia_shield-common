@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD Kumandası</string>
+    <string name="remote_ir_title">"Uzaktan kumanda düğmeleri ayarlayın"</string>
+    <string name="remote_ir_unreachable">Kumandaya ulaşılamadı. Kumandadaki herhangi bir düğmeye basıp tekrar deneyin.</string>
+    <string name="remote_ir_sending">Kodlar kumandaya gönderiliyor…</string>
+    <string name="volume_control_title">Ses kontrolü</string>
+    <string name="volume_control_cec_summary">SHIELD, TV\'nizin veya alıcınızın sesini HDMI üzerinden değiştirir</string>
+    <string name="volume_control_ir_title">Kızılötesi (IR)</string>
+    <string name="volume_control_ir_summary">Kumanda sesi kızılötesi ile değiştirir. Kumandayı TV\'nize veya alıcınıza doğrultun</string>
+    <string name="power_infrared_title">Kızılötesi ile aç ve kapat</string>
+    <string name="power_infrared_summary">SHIELD uyandığında veya uyku moduna geçtiğinde kumanda, HDMI-CEC\'ye ek olarak cihazlarınızı kızılötesi ile açar ve kapatır. Kumandayı cihazlara doğru bırakın</string>
+    <string name="power_toggle_summary">Bu cihazın yalnızca tek bir aç/kapat kodu var. Kumanda bu kodu yalnızca HDMI-CEC cihaza ulaşamadığında kullanır</string>
+    <string name="devices_category_title">Kızılötesi cihazlar</string>
+    <string name="second_power_title">Güç, ikinci cihaz</string>
+    <string name="device_none">Yok</string>
+    <string name="test_title">Test et</string>
+    <string name="test_volume_summary">Kumandayı cihazınıza doğrultun. Ses seviyesi yükselmeli, ardından tekrar düşmelidir</string>
+    <string name="test_power_summary">Kumandayı cihazınıza doğrultun. Cihaz kapanmalı ve yaklaşık on saniye sonra yeniden açılmalıdır</string>
+    <string name="test_input_summary">Kumandayı TV\'nize doğrultun. TV giriş değiştirmelidir. SHIELD\'a dönmek için Ana Ekran düğmesine basın</string>
+    <string name="detected_category_title">Algılananlar</string>
+    <string name="detected_summary">HDMI ile bağlı</string>
+    <string name="types_category_title">Türe göre</string>
+    <string name="device_type_tv">TV</string>
+    <string name="device_type_receiver">Alıcı</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Projektör</string>
+    <string name="device_type_custom">Özel</string>
+    <string name="several_sets_summary">Birkaç kod grubu: deneyin</string>
+    <string name="trial_intro">Her kod grubunu deneyin ve cihazınızın yanıt verdiğini kullanın</string>
+    <string name="trial_sent"><xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> numaralı kodlar gönderildi. Cihazınız yanıt verdiyse bunları kullanın; vermediyse sonrakileri deneyin</string>
+    <string name="try_title"><xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> numaralı kodları dene</string>
+    <string name="use_title"><xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> numaralı kodları kullan</string>
+    <string name="custom_category_title">Kodlarınız</string>
+    <string name="custom_add_title">Kod ekle</string>
+    <string name="custom_add_summary">Bir .ir dosyasından veya elle</string>
+    <string name="custom_files_category">Bulunan dosyalar</string>
+    <string name="custom_files_none">.ir dosyası bulunamadı</string>
+    <string name="custom_files_hint">Flipper biçimindeki .ir dosyalarını bir USB belleğe veya İndirilenler klasörüne kopyalayın</string>
+    <string name="custom_location_usb">USB bellek</string>
+    <string name="custom_location_downloads">İndirilenler klasörü</string>
+    <string name="custom_devices_category">Cihazlarınız</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> eklendi. Kumandanın kontrol etmesi gereken şey için bunu seçin</string>
+    <string name="custom_import_failed"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> içinde kumandanın kullanabileceği kod yok</string>
+    <string name="custom_delete_title">Sil</string>
+    <string name="manual_add_title">Kod gir</string>
+    <string name="manual_add_summary">Her düğmenin protokolü, adresi ve komutu</string>
+    <string name="manual_guidance">Listede olmayan bir cihaz için. Protokolü, ardından her düğmenin adresini ve komutunu bir Flipper IR dosyasında yazıldığı gibi onaltılık olarak girin</string>
+    <string name="manual_name_title">Ad</string>
+    <string name="manual_name_default">Cihazım</string>
+    <string name="manual_protocol_title">Protokol</string>
+    <string name="manual_address_title">Adres</string>
+    <string name="manual_power_toggle">Aç/kapat</string>
+    <string name="manual_power_on">Aç</string>
+    <string name="manual_power_off">Kapat</string>
+    <string name="manual_volume_up">Sesi artır</string>
+    <string name="manual_volume_down">Sesi azalt</string>
+    <string name="manual_not_set">Ayarlanmadı</string>
+    <string name="manual_save">Kaydet</string>
+    <string name="manual_error_address">Adresi onaltılık olarak girin</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: komutu onaltılık olarak girin</string>
+    <string name="manual_error_empty">En az bir düğmenin komutunu girin</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (kodlar <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Güç</string>
+    <string name="function_volume">Ses</string>
+    <string name="function_mute">Sessiz</string>
+    <string name="function_input">Giriş</string>
+</resources>

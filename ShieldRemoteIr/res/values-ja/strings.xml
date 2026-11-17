@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD リモコン</string>
+    <string name="remote_ir_title">"リモコンボタンのセットアップ"</string>
+    <string name="remote_ir_unreachable">リモコンに接続できませんでした。リモコンのボタンをどれか押してから、もう一度お試しください。</string>
+    <string name="remote_ir_sending">リモコンにコードを送信しています…</string>
+    <string name="volume_control_title">音量調節</string>
+    <string name="volume_control_cec_summary">SHIELD が HDMI 経由でテレビや AV アンプの音量を変更します</string>
+    <string name="volume_control_ir_title">赤外線（IR）</string>
+    <string name="volume_control_ir_summary">リモコンが赤外線で音量を変更します。テレビや AV アンプに向けてください</string>
+    <string name="power_infrared_title">赤外線で電源をオン/オフ</string>
+    <string name="power_infrared_summary">SHIELD のスリープ解除時やスリープ時に、HDMI-CEC に加えて、リモコンが赤外線でデバイスの電源をオン/オフします。リモコンはデバイスに向けたままにしてください</string>
+    <string name="power_toggle_summary">このデバイスには電源オン/オフ共通のコードしかありません。リモコンは、HDMI-CEC がデバイスに届かない場合にのみこのコードを使用します</string>
+    <string name="devices_category_title">赤外線デバイス</string>
+    <string name="second_power_title">電源（2 台目のデバイス）</string>
+    <string name="device_none">なし</string>
+    <string name="test_title">テスト</string>
+    <string name="test_volume_summary">リモコンをデバイスに向けてください。音量が上がってから元に戻ります</string>
+    <string name="test_power_summary">リモコンをデバイスに向けてください。電源が切れ、約 10 秒後にまた入ります</string>
+    <string name="test_input_summary">リモコンをテレビに向けてください。入力が切り替わります。SHIELD に戻るには、ホームボタンを押してください</string>
+    <string name="detected_category_title">検出済み</string>
+    <string name="detected_summary">HDMI で接続</string>
+    <string name="types_category_title">種類別</string>
+    <string name="device_type_tv">テレビ</string>
+    <string name="device_type_receiver">AV アンプ</string>
+    <string name="device_type_soundbar">サウンドバー</string>
+    <string name="device_type_projector">プロジェクター</string>
+    <string name="device_type_custom">カスタム</string>
+    <string name="several_sets_summary">複数のコードセット: 試してください</string>
+    <string name="trial_intro">各コードセットを試して、デバイスが反応したものを使用してください</string>
+    <string name="trial_sent">コード <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> を送信しました。デバイスが反応した場合はこのコードを使用し、反応しなかった場合は次のコードを試してください</string>
+    <string name="try_title">コード <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> を試す</string>
+    <string name="use_title">コード <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> を使用</string>
+    <string name="custom_category_title">マイコード</string>
+    <string name="custom_add_title">コードを追加</string>
+    <string name="custom_add_summary">.ir ファイルから、または手動で</string>
+    <string name="custom_files_category">見つかったファイル</string>
+    <string name="custom_files_none">.ir ファイルが見つかりません</string>
+    <string name="custom_files_hint">Flipper 形式の .ir ファイルを USB ドライブまたは「ダウンロード」フォルダにコピーしてください</string>
+    <string name="custom_location_usb">USB ドライブ</string>
+    <string name="custom_location_downloads">「ダウンロード」フォルダ</string>
+    <string name="custom_devices_category">マイデバイス</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> を追加しました。リモコンで操作する項目に選択してください</string>
+    <string name="custom_import_failed"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> にリモコンで使用できるコードがありません</string>
+    <string name="custom_delete_title">削除</string>
+    <string name="manual_add_title">コードを入力</string>
+    <string name="manual_add_summary">各ボタンのプロトコル、アドレス、コマンド</string>
+    <string name="manual_guidance">リストにないデバイス用です。プロトコルを入力してから、Flipper の IR ファイルに記載されているとおりに各ボタンのアドレスとコマンドを 16 進数で入力してください</string>
+    <string name="manual_name_title">名前</string>
+    <string name="manual_name_default">マイデバイス</string>
+    <string name="manual_protocol_title">プロトコル</string>
+    <string name="manual_address_title">アドレス</string>
+    <string name="manual_power_toggle">電源オン/オフ</string>
+    <string name="manual_power_on">電源オン</string>
+    <string name="manual_power_off">電源オフ</string>
+    <string name="manual_volume_up">音量を上げる</string>
+    <string name="manual_volume_down">音量を下げる</string>
+    <string name="manual_not_set">未設定</string>
+    <string name="manual_save">保存</string>
+    <string name="manual_error_address">アドレスを 16 進数で入力してください</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: コマンドを 16 進数で入力してください</string>
+    <string name="manual_error_empty">1 つ以上のボタンのコマンドを入力してください</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>（コード <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>）</string>
+    <string name="function_power">電源</string>
+    <string name="function_volume">音量</string>
+    <string name="function_mute">ミュート</string>
+    <string name="function_input">入力</string>
+</resources>

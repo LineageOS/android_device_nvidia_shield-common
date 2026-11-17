@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD-afstandsbediening</string>
+    <string name="remote_ir_title">"Afstandsbedieningsknoppen instellen"</string>
+    <string name="remote_ir_unreachable">Kan de afstandsbediening niet bereiken. Druk op een willekeurige knop en probeer het opnieuw.</string>
+    <string name="remote_ir_sending">Codes naar de afstandsbediening sturen…</string>
+    <string name="volume_control_title">Volumeregeling</string>
+    <string name="volume_control_cec_summary">De SHIELD past het volume van je tv of receiver aan via HDMI</string>
+    <string name="volume_control_ir_title">Infrarood (IR)</string>
+    <string name="volume_control_ir_summary">De afstandsbediening past het volume aan via infrarood. Richt hem op je tv of receiver</string>
+    <string name="power_infrared_title">In- en uitschakelen via infrarood</string>
+    <string name="power_infrared_summary">Wanneer de SHIELD ontwaakt of in slaapstand gaat, schakelt de afstandsbediening je apparaten via infrarood in en uit, naast HDMI-CEC. Laat hem op de apparaten gericht</string>
+    <string name="power_toggle_summary">Dit apparaat heeft maar één aan/uit-code. De afstandsbediening gebruikt die alleen als HDMI-CEC het apparaat niet kan bereiken</string>
+    <string name="devices_category_title">Infraroodapparaten</string>
+    <string name="second_power_title">Aan/uit, tweede apparaat</string>
+    <string name="device_none">Geen</string>
+    <string name="test_title">Testen</string>
+    <string name="test_volume_summary">Richt de afstandsbediening op je apparaat. Het volume moet omhoog gaan en daarna weer omlaag</string>
+    <string name="test_power_summary">Richt de afstandsbediening op je apparaat. Het moet uitgaan en na ongeveer tien seconden weer aangaan</string>
+    <string name="test_input_summary">Richt de afstandsbediening op je tv. Die moet van ingang wisselen. Druk op Home om terug te gaan naar de SHIELD</string>
+    <string name="detected_category_title">Gedetecteerd</string>
+    <string name="detected_summary">Verbonden via HDMI</string>
+    <string name="types_category_title">Op type</string>
+    <string name="device_type_tv">Tv</string>
+    <string name="device_type_receiver">Receiver</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Projector</string>
+    <string name="device_type_custom">Eigen</string>
+    <string name="several_sets_summary">Meerdere codesets: probeer ze uit</string>
+    <string name="trial_intro">Probeer elke codeset en gebruik de set waarop je apparaat reageert</string>
+    <string name="trial_sent">Codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> verzonden. Als je apparaat reageerde, gebruik ze; probeer anders de volgende</string>
+    <string name="try_title">Codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> proberen</string>
+    <string name="use_title">Codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> gebruiken</string>
+    <string name="custom_category_title">Je codes</string>
+    <string name="custom_add_title">Codes toevoegen</string>
+    <string name="custom_add_summary">Vanuit een .ir-bestand of handmatig</string>
+    <string name="custom_files_category">Gevonden bestanden</string>
+    <string name="custom_files_none">Geen .ir-bestand gevonden</string>
+    <string name="custom_files_hint">Kopieer .ir-bestanden in Flipper-indeling naar een USB-stick of naar de map Downloads</string>
+    <string name="custom_location_usb">USB-stick</string>
+    <string name="custom_location_downloads">Map Downloads</string>
+    <string name="custom_devices_category">Je apparaten</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> toegevoegd. Kies het voor wat de afstandsbediening moet bedienen</string>
+    <string name="custom_import_failed">Geen bruikbare code voor de afstandsbediening in <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Verwijderen</string>
+    <string name="manual_add_title">Codes invoeren</string>
+    <string name="manual_add_summary">Het protocol, het adres en de opdracht van elke knop</string>
+    <string name="manual_guidance">Voor een apparaat dat niet in de lijst staat. Voer het protocol in, en daarna het adres en de opdracht van elke knop in hexadecimaal, zoals in een Flipper-IR-bestand</string>
+    <string name="manual_name_title">Naam</string>
+    <string name="manual_name_default">Mijn apparaat</string>
+    <string name="manual_protocol_title">Protocol</string>
+    <string name="manual_address_title">Adres</string>
+    <string name="manual_power_toggle">Aan/uit</string>
+    <string name="manual_power_on">Aanzetten</string>
+    <string name="manual_power_off">Uitzetten</string>
+    <string name="manual_volume_up">Volume omhoog</string>
+    <string name="manual_volume_down">Volume omlaag</string>
+    <string name="manual_not_set">Niet ingesteld</string>
+    <string name="manual_save">Opslaan</string>
+    <string name="manual_error_address">Voer het adres in hexadecimaal in</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: voer de opdracht in hexadecimaal in</string>
+    <string name="manual_error_empty">Voer de opdracht van ten minste één knop in</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Aan/uit</string>
+    <string name="function_volume">Volume</string>
+    <string name="function_mute">Dempen</string>
+    <string name="function_input">Ingang</string>
+</resources>

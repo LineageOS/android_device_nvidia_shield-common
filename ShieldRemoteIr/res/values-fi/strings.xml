@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD-kaukosäädin</string>
+    <string name="remote_ir_title">"Valitse kaukosäätimen painikkeet"</string>
+    <string name="remote_ir_unreachable">Kaukosäätimeen ei saatu yhteyttä. Paina jotain sen painiketta ja yritä uudelleen.</string>
+    <string name="remote_ir_sending">Lähetetään koodeja kaukosäätimeen…</string>
+    <string name="volume_control_title">Äänenvoimakkuuden säätö</string>
+    <string name="volume_control_cec_summary">SHIELD muuttaa television tai vahvistimen äänenvoimakkuutta HDMI:n kautta</string>
+    <string name="volume_control_ir_title">Infrapuna (IR)</string>
+    <string name="volume_control_ir_summary">Kaukosäädin muuttaa äänenvoimakkuutta infrapunalla. Osoita sillä televisiota tai vahvistinta</string>
+    <string name="power_infrared_title">Käynnistä ja sammuta infrapunalla</string>
+    <string name="power_infrared_summary">Kun SHIELD herää tai siirtyy lepotilaan, kaukosäädin käynnistää ja sammuttaa laitteesi infrapunalla HDMI-CEC:n lisäksi. Jätä se osoittamaan laitteita</string>
+    <string name="power_toggle_summary">Tällä laitteella on vain yksi virtakoodi. Kaukosäädin käyttää sitä vain, jos HDMI-CEC ei tavoita laitetta</string>
+    <string name="devices_category_title">Infrapunalaitteet</string>
+    <string name="second_power_title">Virta, toinen laite</string>
+    <string name="device_none">Ei mitään</string>
+    <string name="test_title">Testaa</string>
+    <string name="test_volume_summary">Osoita kaukosäätimellä laitetta. Äänenvoimakkuuden pitäisi nousta ja sitten laskea takaisin</string>
+    <string name="test_power_summary">Osoita kaukosäätimellä laitetta. Sen pitäisi sammua ja käynnistyä uudelleen noin kymmenen sekunnin kuluttua</string>
+    <string name="test_input_summary">Osoita kaukosäätimellä televisiota. Sen pitäisi vaihtaa tuloa. Palaa SHIELDiin painamalla aloituspainiketta</string>
+    <string name="detected_category_title">Havaitut</string>
+    <string name="detected_summary">Yhdistetty HDMI:llä</string>
+    <string name="types_category_title">Tyypin mukaan</string>
+    <string name="device_type_tv">Televisio</string>
+    <string name="device_type_receiver">Vahvistin</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Projektori</string>
+    <string name="device_type_custom">Oma</string>
+    <string name="several_sets_summary">Useita koodisarjoja: kokeile niitä</string>
+    <string name="trial_intro">Kokeile jokaista koodisarjaa ja käytä sitä, johon laite reagoi</string>
+    <string name="trial_sent">Koodit <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> lähetetty. Jos laite reagoi, käytä niitä; muuten kokeile seuraavia</string>
+    <string name="try_title">Kokeile koodeja <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Käytä koodeja <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Omat koodit</string>
+    <string name="custom_add_title">Lisää koodeja</string>
+    <string name="custom_add_summary">.ir-tiedostosta tai käsin</string>
+    <string name="custom_files_category">Löydetyt tiedostot</string>
+    <string name="custom_files_none">.ir-tiedostoja ei löytynyt</string>
+    <string name="custom_files_hint">Kopioi Flipper-muotoisia .ir-tiedostoja USB-tikulle tai Lataukset-kansioon</string>
+    <string name="custom_location_usb">USB-tikku</string>
+    <string name="custom_location_downloads">Lataukset-kansio</string>
+    <string name="custom_devices_category">Omat laitteet</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> lisätty. Valitse se sille, mitä kaukosäätimen pitää ohjata</string>
+    <string name="custom_import_failed">Kohteessa <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> ei ole kaukosäätimelle sopivia koodeja</string>
+    <string name="custom_delete_title">Poista</string>
+    <string name="manual_add_title">Syötä koodit</string>
+    <string name="manual_add_summary">Kunkin painikkeen protokolla, osoite ja komento</string>
+    <string name="manual_guidance">Laitteelle, jota ei ole luettelossa. Syötä protokolla ja sitten kunkin painikkeen osoite ja komento heksadesimaalimuodossa, kuten Flipperin IR-tiedostossa</string>
+    <string name="manual_name_title">Nimi</string>
+    <string name="manual_name_default">Oma laite</string>
+    <string name="manual_protocol_title">Protokolla</string>
+    <string name="manual_address_title">Osoite</string>
+    <string name="manual_power_toggle">Virta päälle/pois</string>
+    <string name="manual_power_on">Virta päälle</string>
+    <string name="manual_power_off">Virta pois</string>
+    <string name="manual_volume_up">Äänenvoimakkuus ylös</string>
+    <string name="manual_volume_down">Äänenvoimakkuus alas</string>
+    <string name="manual_not_set">Ei asetettu</string>
+    <string name="manual_save">Tallenna</string>
+    <string name="manual_error_address">Syötä osoite heksadesimaalimuodossa</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: syötä komento heksadesimaalimuodossa</string>
+    <string name="manual_error_empty">Syötä vähintään yhden painikkeen komento</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (koodit <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Virta</string>
+    <string name="function_volume">Äänenvoimakkuus</string>
+    <string name="function_mute">Mykistys</string>
+    <string name="function_input">Tulo</string>
+</resources>

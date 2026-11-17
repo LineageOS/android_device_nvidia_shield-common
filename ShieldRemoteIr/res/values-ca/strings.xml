@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Comandament SHIELD</string>
+    <string name="remote_ir_title">"Configura els botons del comandament"</string>
+    <string name="remote_ir_unreachable">No s\'ha pogut connectar amb el comandament. Prem-ne qualsevol botó i torna-ho a provar.</string>
+    <string name="remote_ir_sending">S\'estan enviant els codis al comandament…</string>
+    <string name="volume_control_title">Control del volum</string>
+    <string name="volume_control_cec_summary">La SHIELD canvia el volum del televisor o del receptor per HDMI</string>
+    <string name="volume_control_ir_title">Infraroig (IR)</string>
+    <string name="volume_control_ir_summary">El comandament canvia el volum per infraroig. Apunta\'l cap al televisor o el receptor</string>
+    <string name="power_infrared_title">Encén i apaga per infraroig</string>
+    <string name="power_infrared_summary">Quan la SHIELD es reactiva o entra en repòs, el comandament encén i apaga els teus dispositius per infraroig, a més de per HDMI-CEC. Deixa\'l apuntant-hi</string>
+    <string name="power_toggle_summary">Aquest dispositiu només té un codi d\'engegada/aturada. El comandament només l\'utilitza si HDMI-CEC no pot arribar al dispositiu</string>
+    <string name="devices_category_title">Dispositius per infraroig</string>
+    <string name="second_power_title">Engegada, segon dispositiu</string>
+    <string name="device_none">Cap</string>
+    <string name="test_title">Prova</string>
+    <string name="test_volume_summary">Apunta el comandament cap al dispositiu. El volum hauria de pujar i després tornar a baixar</string>
+    <string name="test_power_summary">Apunta el comandament cap al dispositiu. Hauria d\'apagar-se i tornar a engegar-se al cap d\'uns deu segons</string>
+    <string name="test_input_summary">Apunta el comandament cap al televisor. Hauria de canviar d\'entrada. Prem Inici per tornar a la SHIELD</string>
+    <string name="detected_category_title">Detectats</string>
+    <string name="detected_summary">Connectat per HDMI</string>
+    <string name="types_category_title">Per tipus</string>
+    <string name="device_type_tv">Televisor</string>
+    <string name="device_type_receiver">Receptor</string>
+    <string name="device_type_soundbar">Barra de so</string>
+    <string name="device_type_projector">Projector</string>
+    <string name="device_type_custom">Personalitzat</string>
+    <string name="several_sets_summary">Diversos jocs de codis: prova\'ls</string>
+    <string name="trial_intro">Prova cada joc de codis i fes servir aquell al qual respon el dispositiu</string>
+    <string name="trial_sent">Codis <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> enviats. Si el dispositiu ha respost, fes-los servir; si no, prova els següents</string>
+    <string name="try_title">Prova els codis <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Fes servir els codis <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Els teus codis</string>
+    <string name="custom_add_title">Afegeix codis</string>
+    <string name="custom_add_summary">Des d\'un fitxer .ir o a mà</string>
+    <string name="custom_files_category">Fitxers trobats</string>
+    <string name="custom_files_none">No s\'ha trobat cap fitxer .ir</string>
+    <string name="custom_files_hint">Copia fitxers .ir, en format Flipper, en una memòria USB o a la carpeta Baixades</string>
+    <string name="custom_location_usb">Memòria USB</string>
+    <string name="custom_location_downloads">Carpeta Baixades</string>
+    <string name="custom_devices_category">Els teus dispositius</string>
+    <string name="custom_imported">S\'ha afegit <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>. Tria\'l per al que ha de controlar el comandament</string>
+    <string name="custom_import_failed">Cap codi utilitzable pel comandament a <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Suprimeix</string>
+    <string name="manual_add_title">Introdueix codis</string>
+    <string name="manual_add_summary">El protocol, l\'adreça i l\'ordre de cada botó</string>
+    <string name="manual_guidance">Per a un dispositiu que no és a la llista. Introdueix el protocol i, després, l\'adreça i l\'ordre de cada botó en hexadecimal, tal com apareixen en un fitxer IR de Flipper</string>
+    <string name="manual_name_title">Nom</string>
+    <string name="manual_name_default">El meu dispositiu</string>
+    <string name="manual_protocol_title">Protocol</string>
+    <string name="manual_address_title">Adreça</string>
+    <string name="manual_power_toggle">Engegada/aturada</string>
+    <string name="manual_power_on">Engega</string>
+    <string name="manual_power_off">Atura</string>
+    <string name="manual_volume_up">Apuja el volum</string>
+    <string name="manual_volume_down">Abaixa el volum</string>
+    <string name="manual_not_set">Sense definir</string>
+    <string name="manual_save">Desa</string>
+    <string name="manual_error_address">Introdueix l\'adreça en hexadecimal</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: introdueix l\'ordre en hexadecimal</string>
+    <string name="manual_error_empty">Introdueix l\'ordre d\'almenys un botó</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (codis <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Engegada</string>
+    <string name="function_volume">Volum</string>
+    <string name="function_mute">Silenci</string>
+    <string name="function_input">Entrada</string>
+</resources>

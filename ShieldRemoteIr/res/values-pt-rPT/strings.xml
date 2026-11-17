@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Comando SHIELD</string>
+    <string name="remote_ir_title">"Configure os botões do comando"</string>
+    <string name="remote_ir_unreachable">Não foi possível contactar o comando. Prima qualquer botão do comando e tente novamente.</string>
+    <string name="remote_ir_sending">A enviar os códigos para o comando…</string>
+    <string name="volume_control_title">Controlo do volume</string>
+    <string name="volume_control_cec_summary">A SHIELD altera o volume da TV ou do recetor por HDMI</string>
+    <string name="volume_control_ir_title">Infravermelhos (IV)</string>
+    <string name="volume_control_ir_summary">O comando altera o volume por infravermelhos. Aponte-o para a TV ou o recetor</string>
+    <string name="power_infrared_title">Ligar e desligar por infravermelhos</string>
+    <string name="power_infrared_summary">Quando a SHIELD sai do modo de suspensão ou entra nele, o comando liga e desliga os seus dispositivos por infravermelhos, além do HDMI-CEC. Deixe-o apontado para eles</string>
+    <string name="power_toggle_summary">Este dispositivo tem um único código de ligar/desligar. O comando só o utiliza se o HDMI-CEC não conseguir chegar ao dispositivo</string>
+    <string name="devices_category_title">Dispositivos por infravermelhos</string>
+    <string name="second_power_title">Ligar/desligar, segundo dispositivo</string>
+    <string name="device_none">Nenhum</string>
+    <string name="test_title">Testar</string>
+    <string name="test_volume_summary">Aponte o comando para o dispositivo. O volume deve aumentar e depois voltar a diminuir</string>
+    <string name="test_power_summary">Aponte o comando para o dispositivo. Este deve desligar-se e voltar a ligar-se após cerca de dez segundos</string>
+    <string name="test_input_summary">Aponte o comando para a TV. Esta deve mudar de entrada. Prima Início para voltar à SHIELD</string>
+    <string name="detected_category_title">Detetados</string>
+    <string name="detected_summary">Ligado por HDMI</string>
+    <string name="types_category_title">Por tipo</string>
+    <string name="device_type_tv">TV</string>
+    <string name="device_type_receiver">Recetor</string>
+    <string name="device_type_soundbar">Barra de som</string>
+    <string name="device_type_projector">Projetor</string>
+    <string name="device_type_custom">Personalizado</string>
+    <string name="several_sets_summary">Vários conjuntos de códigos: experimente-os</string>
+    <string name="trial_intro">Experimente cada conjunto de códigos e utilize aquele a que o dispositivo responder</string>
+    <string name="trial_sent">Códigos <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> enviados. Se o dispositivo respondeu, utilize-os; caso contrário, experimente os seguintes</string>
+    <string name="try_title">Experimentar os códigos <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Utilizar os códigos <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Os seus códigos</string>
+    <string name="custom_add_title">Adicionar códigos</string>
+    <string name="custom_add_summary">A partir de um ficheiro .ir ou manualmente</string>
+    <string name="custom_files_category">Ficheiros encontrados</string>
+    <string name="custom_files_none">Nenhum ficheiro .ir encontrado</string>
+    <string name="custom_files_hint">Copie ficheiros .ir, no formato Flipper, para uma pen USB ou para a pasta Transferências</string>
+    <string name="custom_location_usb">Pen USB</string>
+    <string name="custom_location_downloads">Pasta Transferências</string>
+    <string name="custom_devices_category">Os seus dispositivos</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> adicionado. Escolha-o para o que o comando deve controlar</string>
+    <string name="custom_import_failed">Nenhum código utilizável pelo comando em <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Eliminar</string>
+    <string name="manual_add_title">Introduzir códigos</string>
+    <string name="manual_add_summary">O protocolo, o endereço e o comando de cada botão</string>
+    <string name="manual_guidance">Para um dispositivo que não está na lista. Introduza o protocolo e, depois, o endereço e o comando de cada botão em hexadecimal, tal como surgem num ficheiro IR do Flipper</string>
+    <string name="manual_name_title">Nome</string>
+    <string name="manual_name_default">O meu dispositivo</string>
+    <string name="manual_protocol_title">Protocolo</string>
+    <string name="manual_address_title">Endereço</string>
+    <string name="manual_power_toggle">Ligar/desligar</string>
+    <string name="manual_power_on">Ligar</string>
+    <string name="manual_power_off">Desligar</string>
+    <string name="manual_volume_up">Aumentar volume</string>
+    <string name="manual_volume_down">Diminuir volume</string>
+    <string name="manual_not_set">Não definido</string>
+    <string name="manual_save">Guardar</string>
+    <string name="manual_error_address">Introduza o endereço em hexadecimal</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: introduza o comando em hexadecimal</string>
+    <string name="manual_error_empty">Introduza o comando de, pelo menos, um botão</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (códigos <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Ligar/desligar</string>
+    <string name="function_volume">Volume</string>
+    <string name="function_mute">Sem som</string>
+    <string name="function_input">Entrada</string>
+</resources>

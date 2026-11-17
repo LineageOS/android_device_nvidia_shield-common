@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Remote SHIELD</string>
+    <string name="remote_ir_title">"Siapkan tombol remote"</string>
+    <string name="remote_ir_unreachable">Tidak dapat menjangkau remote. Tekan tombol apa saja pada remote, lalu coba lagi.</string>
+    <string name="remote_ir_sending">Mengirim kode ke remote…</string>
+    <string name="volume_control_title">Kontrol volume</string>
+    <string name="volume_control_cec_summary">SHIELD mengubah volume TV atau receiver Anda melalui HDMI</string>
+    <string name="volume_control_ir_title">Inframerah (IR)</string>
+    <string name="volume_control_ir_summary">Remote mengubah volume dengan inframerah. Arahkan ke TV atau receiver Anda</string>
+    <string name="power_infrared_title">Nyalakan dan matikan dengan inframerah</string>
+    <string name="power_infrared_summary">Saat SHIELD aktif kembali atau masuk mode tidur, remote menyalakan dan mematikan perangkat Anda dengan inframerah, selain melalui HDMI-CEC. Biarkan remote mengarah ke perangkat</string>
+    <string name="power_toggle_summary">Perangkat ini hanya memiliki satu kode nyala/mati. Remote hanya menggunakannya jika HDMI-CEC tidak dapat menjangkau perangkat</string>
+    <string name="devices_category_title">Perangkat inframerah</string>
+    <string name="second_power_title">Daya, perangkat kedua</string>
+    <string name="device_none">Tidak ada</string>
+    <string name="test_title">Uji</string>
+    <string name="test_volume_summary">Arahkan remote ke perangkat Anda. Volumenya akan naik, lalu turun lagi</string>
+    <string name="test_power_summary">Arahkan remote ke perangkat Anda. Perangkat akan mati, lalu menyala lagi setelah sekitar sepuluh detik</string>
+    <string name="test_input_summary">Arahkan remote ke TV Anda. TV akan beralih input. Tekan Layar utama untuk kembali ke SHIELD</string>
+    <string name="detected_category_title">Terdeteksi</string>
+    <string name="detected_summary">Terhubung melalui HDMI</string>
+    <string name="types_category_title">Menurut jenis</string>
+    <string name="device_type_tv">TV</string>
+    <string name="device_type_receiver">Receiver</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Proyektor</string>
+    <string name="device_type_custom">Kustom</string>
+    <string name="several_sets_summary">Beberapa set kode: coba semuanya</string>
+    <string name="trial_intro">Coba setiap set kode, lalu gunakan set yang direspons perangkat Anda</string>
+    <string name="trial_sent">Kode <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> telah dikirim. Jika perangkat Anda merespons, gunakan kode ini; jika tidak, coba kode berikutnya</string>
+    <string name="try_title">Coba kode <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Gunakan kode <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Kode Anda</string>
+    <string name="custom_add_title">Tambahkan kode</string>
+    <string name="custom_add_summary">Dari file .ir atau secara manual</string>
+    <string name="custom_files_category">File yang ditemukan</string>
+    <string name="custom_files_none">Tidak ada file .ir yang ditemukan</string>
+    <string name="custom_files_hint">Salin file .ir berformat Flipper ke flash disk USB atau ke folder Download</string>
+    <string name="custom_location_usb">Flash disk USB</string>
+    <string name="custom_location_downloads">Folder Download</string>
+    <string name="custom_devices_category">Perangkat Anda</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> ditambahkan. Pilih perangkat ini untuk hal yang harus dikontrol remote</string>
+    <string name="custom_import_failed">Tidak ada kode yang dapat digunakan remote di <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Hapus</string>
+    <string name="manual_add_title">Masukkan kode</string>
+    <string name="manual_add_summary">Protokol, alamat, dan perintah setiap tombol</string>
+    <string name="manual_guidance">Untuk perangkat yang tidak ada dalam daftar. Masukkan protokol, lalu alamat dan perintah setiap tombol dalam heksadesimal, seperti yang tertulis dalam file IR Flipper</string>
+    <string name="manual_name_title">Nama</string>
+    <string name="manual_name_default">Perangkat saya</string>
+    <string name="manual_protocol_title">Protokol</string>
+    <string name="manual_address_title">Alamat</string>
+    <string name="manual_power_toggle">Nyala/mati</string>
+    <string name="manual_power_on">Nyalakan</string>
+    <string name="manual_power_off">Matikan</string>
+    <string name="manual_volume_up">Naikkan volume</string>
+    <string name="manual_volume_down">Turunkan volume</string>
+    <string name="manual_not_set">Belum disetel</string>
+    <string name="manual_save">Simpan</string>
+    <string name="manual_error_address">Masukkan alamat dalam heksadesimal</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: masukkan perintah dalam heksadesimal</string>
+    <string name="manual_error_empty">Masukkan perintah minimal satu tombol</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (kode <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Daya</string>
+    <string name="function_volume">Volume</string>
+    <string name="function_mute">Bisukan</string>
+    <string name="function_input">Input</string>
+</resources>

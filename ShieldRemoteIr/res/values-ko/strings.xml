@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD 리모컨</string>
+    <string name="remote_ir_title">"리모컨 버튼 설정"</string>
+    <string name="remote_ir_unreachable">리모컨에 연결할 수 없습니다. 리모컨의 아무 버튼이나 누른 후 다시 시도하세요.</string>
+    <string name="remote_ir_sending">리모컨으로 코드를 전송하는 중…</string>
+    <string name="volume_control_title">볼륨 조절</string>
+    <string name="volume_control_cec_summary">SHIELD가 HDMI를 통해 TV 또는 리시버의 볼륨을 조절합니다</string>
+    <string name="volume_control_ir_title">적외선(IR)</string>
+    <string name="volume_control_ir_summary">리모컨이 적외선으로 볼륨을 조절합니다. 리모컨을 TV 또는 리시버 쪽으로 향하게 하세요</string>
+    <string name="power_infrared_title">적외선으로 전원 켜기/끄기</string>
+    <string name="power_infrared_summary">SHIELD가 절전 모드에서 해제되거나 절전 모드로 전환될 때 리모컨이 HDMI-CEC와 함께 적외선으로 기기의 전원을 켜고 끕니다. 리모컨을 기기 쪽으로 향하게 두세요</string>
+    <string name="power_toggle_summary">이 기기에는 전원 켜기/끄기 공용 코드 하나만 있습니다. 리모컨은 HDMI-CEC로 기기에 연결할 수 없을 때만 이 코드를 사용합니다</string>
+    <string name="devices_category_title">적외선 기기</string>
+    <string name="second_power_title">전원, 두 번째 기기</string>
+    <string name="device_none">없음</string>
+    <string name="test_title">테스트</string>
+    <string name="test_volume_summary">리모컨을 기기 쪽으로 향하게 하세요. 볼륨이 올라갔다가 다시 내려갑니다</string>
+    <string name="test_power_summary">리모컨을 기기 쪽으로 향하게 하세요. 기기가 꺼졌다가 약 10초 후에 다시 켜집니다</string>
+    <string name="test_input_summary">리모컨을 TV 쪽으로 향하게 하세요. TV의 입력이 전환됩니다. SHIELD로 돌아가려면 홈 버튼을 누르세요</string>
+    <string name="detected_category_title">감지됨</string>
+    <string name="detected_summary">HDMI로 연결됨</string>
+    <string name="types_category_title">유형별</string>
+    <string name="device_type_tv">TV</string>
+    <string name="device_type_receiver">리시버</string>
+    <string name="device_type_soundbar">사운드바</string>
+    <string name="device_type_projector">프로젝터</string>
+    <string name="device_type_custom">사용자 지정</string>
+    <string name="several_sets_summary">여러 코드 세트: 사용해 보세요</string>
+    <string name="trial_intro">각 코드 세트를 사용해 보고 기기가 반응하는 코드를 사용하세요</string>
+    <string name="trial_sent">코드 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g>을(를) 보냈습니다. 기기가 반응했다면 이 코드를 사용하고, 그렇지 않으면 다음 코드를 사용해 보세요</string>
+    <string name="try_title">코드 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> 사용해 보기</string>
+    <string name="use_title">코드 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> 사용</string>
+    <string name="custom_category_title">내 코드</string>
+    <string name="custom_add_title">코드 추가</string>
+    <string name="custom_add_summary">.ir 파일에서 또는 직접 입력</string>
+    <string name="custom_files_category">찾은 파일</string>
+    <string name="custom_files_none">.ir 파일을 찾을 수 없습니다</string>
+    <string name="custom_files_hint">Flipper 형식의 .ir 파일을 USB 드라이브나 다운로드 폴더에 복사하세요</string>
+    <string name="custom_location_usb">USB 드라이브</string>
+    <string name="custom_location_downloads">다운로드 폴더</string>
+    <string name="custom_devices_category">내 기기</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>을(를) 추가했습니다. 리모컨으로 제어할 항목에 선택하세요</string>
+    <string name="custom_import_failed"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>에 리모컨에서 사용할 수 있는 코드가 없습니다</string>
+    <string name="custom_delete_title">삭제</string>
+    <string name="manual_add_title">코드 입력</string>
+    <string name="manual_add_summary">각 버튼의 프로토콜, 주소, 명령</string>
+    <string name="manual_guidance">목록에 없는 기기용입니다. 프로토콜을 입력한 다음 Flipper IR 파일에 적힌 대로 각 버튼의 주소와 명령을 16진수로 입력하세요</string>
+    <string name="manual_name_title">이름</string>
+    <string name="manual_name_default">내 기기</string>
+    <string name="manual_protocol_title">프로토콜</string>
+    <string name="manual_address_title">주소</string>
+    <string name="manual_power_toggle">전원 켜기/끄기</string>
+    <string name="manual_power_on">전원 켜기</string>
+    <string name="manual_power_off">전원 끄기</string>
+    <string name="manual_volume_up">볼륨 높이기</string>
+    <string name="manual_volume_down">볼륨 낮추기</string>
+    <string name="manual_not_set">설정되지 않음</string>
+    <string name="manual_save">저장</string>
+    <string name="manual_error_address">주소를 16진수로 입력하세요</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: 명령을 16진수로 입력하세요</string>
+    <string name="manual_error_empty">하나 이상의 버튼 명령을 입력하세요</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>(코드 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">전원</string>
+    <string name="function_volume">볼륨</string>
+    <string name="function_mute">음소거</string>
+    <string name="function_input">입력</string>
+</resources>

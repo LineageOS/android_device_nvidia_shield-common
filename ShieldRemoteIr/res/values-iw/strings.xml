@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">השלט של SHIELD</string>
+    <string name="remote_ir_title">"הגדרת הלחצנים בשלט הרחוק"</string>
+    <string name="remote_ir_unreachable">לא ניתן להתחבר לשלט. יש ללחוץ על אחד מהלחצנים שלו ולנסות שוב.</string>
+    <string name="remote_ir_sending">הקודים נשלחים לשלט…</string>
+    <string name="volume_control_title">בקרת עוצמת הקול</string>
+    <string name="volume_control_cec_summary">ה-SHIELD משנה את עוצמת הקול של הטלוויזיה או הרסיבר דרך HDMI</string>
+    <string name="volume_control_ir_title">אינפרה-אדום (IR)</string>
+    <string name="volume_control_ir_summary">השלט משנה את עוצמת הקול באמצעות אינפרה-אדום. יש לכוון אותו אל הטלוויזיה או הרסיבר</string>
+    <string name="power_infrared_title">הפעלה וכיבוי באמצעות אינפרה-אדום</string>
+    <string name="power_infrared_summary">כשה-SHIELD מתעורר או עובר למצב שינה, השלט מפעיל ומכבה את המכשירים שלך באמצעות אינפרה-אדום, בנוסף ל-HDMI-CEC. יש להשאיר אותו מכוון אליהם</string>
+    <string name="power_toggle_summary">למכשיר הזה יש רק קוד אחד להפעלה ולכיבוי. השלט משתמש בו רק אם HDMI-CEC לא מצליח להגיע למכשיר</string>
+    <string name="devices_category_title">מכשירי אינפרה-אדום</string>
+    <string name="second_power_title">הפעלה, מכשיר שני</string>
+    <string name="device_none">ללא</string>
+    <string name="test_title">בדיקה</string>
+    <string name="test_volume_summary">יש לכוון את השלט אל המכשיר. עוצמת הקול אמורה לעלות ואז לרדת שוב</string>
+    <string name="test_power_summary">יש לכוון את השלט אל המכשיר. הוא אמור לכבות ולהידלק שוב אחרי כעשר שניות</string>
+    <string name="test_input_summary">יש לכוון את השלט אל הטלוויזיה. היא אמורה להחליף קלט. כדי לחזור ל-SHIELD, יש ללחוץ על הלחצן הראשי</string>
+    <string name="detected_category_title">זוהו</string>
+    <string name="detected_summary">מחובר דרך HDMI</string>
+    <string name="types_category_title">לפי סוג</string>
+    <string name="device_type_tv">טלוויזיה</string>
+    <string name="device_type_receiver">רסיבר</string>
+    <string name="device_type_soundbar">מקרן קול</string>
+    <string name="device_type_projector">מקרן</string>
+    <string name="device_type_custom">מותאם אישית</string>
+    <string name="several_sets_summary">כמה ערכות קודים: כדאי לנסות אותן</string>
+    <string name="trial_intro">כדאי לנסות כל ערכת קודים ולהשתמש בזו שהמכשיר מגיב אליה</string>
+    <string name="trial_sent">הקודים <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> נשלחו. אם המכשיר הגיב, אפשר להשתמש בהם; אחרת, כדאי לנסות את הבאים</string>
+    <string name="try_title">ניסיון הקודים <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">שימוש בקודים <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">הקודים שלך</string>
+    <string name="custom_add_title">הוספת קודים</string>
+    <string name="custom_add_summary">מקובץ ‎.ir או באופן ידני</string>
+    <string name="custom_files_category">קבצים שנמצאו</string>
+    <string name="custom_files_none">לא נמצא קובץ ‎.ir</string>
+    <string name="custom_files_hint">יש להעתיק קובצי ‎.ir בפורמט Flipper לכונן USB או לתיקייה \'הורדות\'</string>
+    <string name="custom_location_usb">כונן USB</string>
+    <string name="custom_location_downloads">התיקייה \'הורדות\'</string>
+    <string name="custom_devices_category">המכשירים שלך</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> נוסף. אפשר לבחור בו עבור מה שהשלט אמור לשלוט בו</string>
+    <string name="custom_import_failed">אין ב-<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> קוד שהשלט יכול להשתמש בו</string>
+    <string name="custom_delete_title">מחיקה</string>
+    <string name="manual_add_title">הזנת קודים</string>
+    <string name="manual_add_summary">הפרוטוקול, הכתובת והפקודה של כל לחצן</string>
+    <string name="manual_guidance">למכשיר שלא מופיע ברשימה. יש להזין את הפרוטוקול, ואז את הכתובת והפקודה של כל לחצן בבסיס הקסדצימלי, כפי שהם כתובים בקובץ IR של Flipper</string>
+    <string name="manual_name_title">שם</string>
+    <string name="manual_name_default">המכשיר שלי</string>
+    <string name="manual_protocol_title">פרוטוקול</string>
+    <string name="manual_address_title">כתובת</string>
+    <string name="manual_power_toggle">הפעלה/כיבוי</string>
+    <string name="manual_power_on">הפעלה</string>
+    <string name="manual_power_off">כיבוי</string>
+    <string name="manual_volume_up">הגברת עוצמת הקול</string>
+    <string name="manual_volume_down">החלשת עוצמת הקול</string>
+    <string name="manual_not_set">לא הוגדר</string>
+    <string name="manual_save">שמירה</string>
+    <string name="manual_error_address">יש להזין את הכתובת בבסיס הקסדצימלי</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: יש להזין את הפקודה בבסיס הקסדצימלי</string>
+    <string name="manual_error_empty">יש להזין את הפקודה של לחצן אחד לפחות</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (קודים <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">הפעלה</string>
+    <string name="function_volume">עוצמת קול</string>
+    <string name="function_mute">השתקה</string>
+    <string name="function_input">קלט</string>
+</resources>

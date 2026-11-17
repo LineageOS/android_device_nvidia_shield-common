@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD रिमोट</string>
+    <string name="remote_ir_title">"रिमोट के बटन सेट अप करें"</string>
+    <string name="remote_ir_unreachable">रिमोट से संपर्क नहीं हो सका. रिमोट का कोई भी बटन दबाएं और फिर से कोशिश करें.</string>
+    <string name="remote_ir_sending">रिमोट को कोड भेजे जा रहे हैं…</string>
+    <string name="volume_control_title">वॉल्यूम कंट्रोल</string>
+    <string name="volume_control_cec_summary">SHIELD, एचडीएमआई के ज़रिए आपके टीवी या रिसीवर का वॉल्यूम बदलता है</string>
+    <string name="volume_control_ir_title">इन्फ़्रारेड (IR)</string>
+    <string name="volume_control_ir_summary">रिमोट, इन्फ़्रारेड से वॉल्यूम बदलता है. इसे अपने टीवी या रिसीवर की ओर रखें</string>
+    <string name="power_infrared_title">इन्फ़्रारेड से चालू और बंद करें</string>
+    <string name="power_infrared_summary">SHIELD के जागने या स्लीप मोड में जाने पर, रिमोट एचडीएमआई-सीईसी के साथ-साथ इन्फ़्रारेड से भी आपके डिवाइस चालू और बंद करता है. रिमोट को उनकी ओर रखें</string>
+    <string name="power_toggle_summary">इस डिवाइस में चालू/बंद करने के लिए सिर्फ़ एक कोड है. रिमोट इसका इस्तेमाल तभी करता है, जब एचडीएमआई-सीईसी डिवाइस तक नहीं पहुंच पाता</string>
+    <string name="devices_category_title">इन्फ़्रारेड डिवाइस</string>
+    <string name="second_power_title">पावर, दूसरा डिवाइस</string>
+    <string name="device_none">कोई नहीं</string>
+    <string name="test_title">टेस्ट करें</string>
+    <string name="test_volume_summary">रिमोट को अपने डिवाइस की ओर रखें. उसका वॉल्यूम बढ़कर फिर से कम हो जाना चाहिए</string>
+    <string name="test_power_summary">रिमोट को अपने डिवाइस की ओर रखें. डिवाइस बंद होकर करीब दस सेकंड बाद फिर से चालू हो जाना चाहिए</string>
+    <string name="test_input_summary">रिमोट को अपने टीवी की ओर रखें. टीवी का इनपुट बदल जाना चाहिए. SHIELD पर वापस जाने के लिए होम बटन दबाएं</string>
+    <string name="detected_category_title">पहचाने गए डिवाइस</string>
+    <string name="detected_summary">एचडीएमआई से कनेक्ट है</string>
+    <string name="types_category_title">टाइप के हिसाब से</string>
+    <string name="device_type_tv">टीवी</string>
+    <string name="device_type_receiver">रिसीवर</string>
+    <string name="device_type_soundbar">साउंडबार</string>
+    <string name="device_type_projector">प्रोजेक्टर</string>
+    <string name="device_type_custom">कस्टम</string>
+    <string name="several_sets_summary">कोड के कई सेट: इन्हें आज़माएं</string>
+    <string name="trial_intro">कोड का हर सेट आज़माएं और उसे इस्तेमाल करें जिस पर आपका डिवाइस प्रतिक्रिया दे</string>
+    <string name="trial_sent">कोड <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> भेज दिए गए. अगर आपके डिवाइस ने प्रतिक्रिया दी है, तो इन्हें इस्तेमाल करें; नहीं तो अगले कोड आज़माएं</string>
+    <string name="try_title">कोड <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> आज़माएं</string>
+    <string name="use_title">कोड <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> इस्तेमाल करें</string>
+    <string name="custom_category_title">आपके कोड</string>
+    <string name="custom_add_title">कोड जोड़ें</string>
+    <string name="custom_add_summary">किसी .ir फ़ाइल से या मैन्युअल रूप से</string>
+    <string name="custom_files_category">मिली फ़ाइलें</string>
+    <string name="custom_files_none">कोई .ir फ़ाइल नहीं मिली</string>
+    <string name="custom_files_hint">Flipper फ़ॉर्मैट वाली .ir फ़ाइलें किसी यूएसबी ड्राइव या डाउनलोड फ़ोल्डर में कॉपी करें</string>
+    <string name="custom_location_usb">यूएसबी ड्राइव</string>
+    <string name="custom_location_downloads">डाउनलोड फ़ोल्डर</string>
+    <string name="custom_devices_category">आपके डिवाइस</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> जोड़ दिया गया. रिमोट से जिसे कंट्रोल करना है उसके लिए इसे चुनें</string>
+    <string name="custom_import_failed"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> में ऐसा कोई कोड नहीं है जिसे रिमोट इस्तेमाल कर सके</string>
+    <string name="custom_delete_title">मिटाएं</string>
+    <string name="manual_add_title">कोड डालें</string>
+    <string name="manual_add_summary">हर बटन का प्रोटोकॉल, पता, और कमांड</string>
+    <string name="manual_guidance">ऐसे डिवाइस के लिए जो सूची में नहीं है. प्रोटोकॉल डालें, फिर हर बटन का पता और कमांड हेक्साडेसिमल में डालें, जैसा कि Flipper की IR फ़ाइल में लिखा होता है</string>
+    <string name="manual_name_title">नाम</string>
+    <string name="manual_name_default">मेरा डिवाइस</string>
+    <string name="manual_protocol_title">प्रोटोकॉल</string>
+    <string name="manual_address_title">पता</string>
+    <string name="manual_power_toggle">चालू/बंद</string>
+    <string name="manual_power_on">चालू करें</string>
+    <string name="manual_power_off">बंद करें</string>
+    <string name="manual_volume_up">आवाज़ बढ़ाएं</string>
+    <string name="manual_volume_down">आवाज़ कम करें</string>
+    <string name="manual_not_set">सेट नहीं है</string>
+    <string name="manual_save">सेव करें</string>
+    <string name="manual_error_address">पता हेक्साडेसिमल में डालें</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: कमांड हेक्साडेसिमल में डालें</string>
+    <string name="manual_error_empty">कम से कम एक बटन का कमांड डालें</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (कोड <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">पावर</string>
+    <string name="function_volume">वॉल्यूम</string>
+    <string name="function_mute">म्यूट</string>
+    <string name="function_input">इनपुट</string>
+</resources>

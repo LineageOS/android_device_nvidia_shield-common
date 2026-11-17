@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">รีโมต SHIELD</string>
+    <string name="remote_ir_title">"ตั้งค่าปุ่มรีโมต"</string>
+    <string name="remote_ir_unreachable">ติดต่อรีโมตไม่ได้ กดปุ่มใดก็ได้บนรีโมตแล้วลองอีกครั้ง</string>
+    <string name="remote_ir_sending">กำลังส่งรหัสไปยังรีโมต…</string>
+    <string name="volume_control_title">การควบคุมระดับเสียง</string>
+    <string name="volume_control_cec_summary">SHIELD ปรับระดับเสียงของทีวีหรือรีซีฟเวอร์ผ่าน HDMI</string>
+    <string name="volume_control_ir_title">อินฟราเรด (IR)</string>
+    <string name="volume_control_ir_summary">รีโมตปรับระดับเสียงด้วยอินฟราเรด ให้หันรีโมตไปทางทีวีหรือรีซีฟเวอร์</string>
+    <string name="power_infrared_title">เปิดและปิดด้วยอินฟราเรด</string>
+    <string name="power_infrared_summary">เมื่อ SHIELD ตื่นหรือเข้าสู่โหมดสลีป รีโมตจะเปิดและปิดอุปกรณ์ของคุณด้วยอินฟราเรด เพิ่มเติมจาก HDMI-CEC ให้หันรีโมตไปทางอุปกรณ์ไว้</string>
+    <string name="power_toggle_summary">อุปกรณ์นี้มีรหัสเปิด/ปิดเพียงรหัสเดียว รีโมตจะใช้รหัสนี้เฉพาะเมื่อ HDMI-CEC เข้าถึงอุปกรณ์ไม่ได้</string>
+    <string name="devices_category_title">อุปกรณ์อินฟราเรด</string>
+    <string name="second_power_title">เปิด/ปิด อุปกรณ์เครื่องที่ 2</string>
+    <string name="device_none">ไม่มี</string>
+    <string name="test_title">ทดสอบ</string>
+    <string name="test_volume_summary">หันรีโมตไปทางอุปกรณ์ ระดับเสียงควรเพิ่มขึ้นแล้วลดลงอีกครั้ง</string>
+    <string name="test_power_summary">หันรีโมตไปทางอุปกรณ์ อุปกรณ์ควรปิดแล้วเปิดขึ้นอีกครั้งหลังจากประมาณสิบวินาที</string>
+    <string name="test_input_summary">หันรีโมตไปทางทีวี ทีวีควรเปลี่ยนอินพุต กดปุ่มหน้าแรกเพื่อกลับไปที่ SHIELD</string>
+    <string name="detected_category_title">ตรวจพบ</string>
+    <string name="detected_summary">เชื่อมต่อผ่าน HDMI</string>
+    <string name="types_category_title">ตามประเภท</string>
+    <string name="device_type_tv">ทีวี</string>
+    <string name="device_type_receiver">รีซีฟเวอร์</string>
+    <string name="device_type_soundbar">ซาวด์บาร์</string>
+    <string name="device_type_projector">โปรเจ็กเตอร์</string>
+    <string name="device_type_custom">กำหนดเอง</string>
+    <string name="several_sets_summary">มีรหัสหลายชุด: ลองใช้ดู</string>
+    <string name="trial_intro">ลองใช้รหัสแต่ละชุด แล้วใช้ชุดที่อุปกรณ์ตอบสนอง</string>
+    <string name="trial_sent">ส่งรหัสชุดที่ <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> แล้ว หากอุปกรณ์ตอบสนอง ให้ใช้รหัสชุดนี้ หากไม่ตอบสนอง ให้ลองชุดถัดไป</string>
+    <string name="try_title">ลองใช้รหัสชุดที่ <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">ใช้รหัสชุดที่ <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">รหัสของคุณ</string>
+    <string name="custom_add_title">เพิ่มรหัส</string>
+    <string name="custom_add_summary">จากไฟล์ .ir หรือป้อนเอง</string>
+    <string name="custom_files_category">ไฟล์ที่พบ</string>
+    <string name="custom_files_none">ไม่พบไฟล์ .ir</string>
+    <string name="custom_files_hint">คัดลอกไฟล์ .ir ในรูปแบบ Flipper ไปยังไดรฟ์ USB หรือโฟลเดอร์ดาวน์โหลด</string>
+    <string name="custom_location_usb">ไดรฟ์ USB</string>
+    <string name="custom_location_downloads">โฟลเดอร์ดาวน์โหลด</string>
+    <string name="custom_devices_category">อุปกรณ์ของคุณ</string>
+    <string name="custom_imported">เพิ่ม <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> แล้ว เลือกอุปกรณ์นี้สำหรับสิ่งที่รีโมตควรควบคุม</string>
+    <string name="custom_import_failed">ไม่มีรหัสที่รีโมตใช้ได้ใน <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">ลบ</string>
+    <string name="manual_add_title">ป้อนรหัส</string>
+    <string name="manual_add_summary">โปรโตคอล ที่อยู่ และคำสั่งของแต่ละปุ่ม</string>
+    <string name="manual_guidance">สำหรับอุปกรณ์ที่ไม่มีในรายการ ป้อนโปรโตคอล แล้วป้อนที่อยู่และคำสั่งของแต่ละปุ่มเป็นเลขฐานสิบหกตามที่เขียนไว้ในไฟล์ IR ของ Flipper</string>
+    <string name="manual_name_title">ชื่อ</string>
+    <string name="manual_name_default">อุปกรณ์ของฉัน</string>
+    <string name="manual_protocol_title">โปรโตคอล</string>
+    <string name="manual_address_title">ที่อยู่</string>
+    <string name="manual_power_toggle">เปิด/ปิด</string>
+    <string name="manual_power_on">เปิด</string>
+    <string name="manual_power_off">ปิด</string>
+    <string name="manual_volume_up">เพิ่มเสียง</string>
+    <string name="manual_volume_down">ลดเสียง</string>
+    <string name="manual_not_set">ไม่ได้ตั้งค่า</string>
+    <string name="manual_save">บันทึก</string>
+    <string name="manual_error_address">ป้อนที่อยู่เป็นเลขฐานสิบหก</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: ป้อนคำสั่งเป็นเลขฐานสิบหก</string>
+    <string name="manual_error_empty">ป้อนคำสั่งของปุ่มอย่างน้อยหนึ่งปุ่ม</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (รหัส <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">เปิด/ปิด</string>
+    <string name="function_volume">ระดับเสียง</string>
+    <string name="function_mute">ปิดเสียง</string>
+    <string name="function_input">อินพุต</string>
+</resources>

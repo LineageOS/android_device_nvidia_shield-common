@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Điều khiển từ xa SHIELD</string>
+    <string name="remote_ir_title">"Thiết lập các nút trên điều khiển từ xa"</string>
+    <string name="remote_ir_unreachable">Không kết nối được với điều khiển từ xa. Hãy nhấn một nút bất kỳ trên điều khiển rồi thử lại.</string>
+    <string name="remote_ir_sending">Đang gửi mã đến điều khiển từ xa…</string>
+    <string name="volume_control_title">Điều khiển âm lượng</string>
+    <string name="volume_control_cec_summary">SHIELD thay đổi âm lượng của TV hoặc đầu thu qua HDMI</string>
+    <string name="volume_control_ir_title">Hồng ngoại (IR)</string>
+    <string name="volume_control_ir_summary">Điều khiển từ xa thay đổi âm lượng bằng hồng ngoại. Hãy hướng điều khiển về phía TV hoặc đầu thu</string>
+    <string name="power_infrared_title">Bật và tắt bằng hồng ngoại</string>
+    <string name="power_infrared_summary">Khi SHIELD thức dậy hoặc chuyển sang chế độ ngủ, điều khiển từ xa sẽ bật và tắt các thiết bị của bạn bằng hồng ngoại, cùng với HDMI-CEC. Hãy để điều khiển hướng về phía các thiết bị</string>
+    <string name="power_toggle_summary">Thiết bị này chỉ có một mã bật/tắt. Điều khiển từ xa chỉ dùng mã này nếu HDMI-CEC không kết nối được với thiết bị</string>
+    <string name="devices_category_title">Thiết bị hồng ngoại</string>
+    <string name="second_power_title">Nguồn, thiết bị thứ hai</string>
+    <string name="device_none">Không có</string>
+    <string name="test_title">Kiểm tra</string>
+    <string name="test_volume_summary">Hướng điều khiển từ xa về phía thiết bị. Âm lượng sẽ tăng lên rồi giảm xuống lại</string>
+    <string name="test_power_summary">Hướng điều khiển từ xa về phía thiết bị. Thiết bị sẽ tắt rồi bật lại sau khoảng mười giây</string>
+    <string name="test_input_summary">Hướng điều khiển từ xa về phía TV. TV sẽ chuyển đầu vào. Nhấn nút Màn hình chính để quay lại SHIELD</string>
+    <string name="detected_category_title">Đã phát hiện</string>
+    <string name="detected_summary">Đã kết nối qua HDMI</string>
+    <string name="types_category_title">Theo loại</string>
+    <string name="device_type_tv">TV</string>
+    <string name="device_type_receiver">Đầu thu</string>
+    <string name="device_type_soundbar">Loa thanh</string>
+    <string name="device_type_projector">Máy chiếu</string>
+    <string name="device_type_custom">Tùy chỉnh</string>
+    <string name="several_sets_summary">Nhiều bộ mã: hãy thử từng bộ</string>
+    <string name="trial_intro">Hãy thử từng bộ mã và dùng bộ mà thiết bị phản hồi</string>
+    <string name="trial_sent">Đã gửi bộ mã <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g>. Nếu thiết bị đã phản hồi, hãy dùng bộ mã này; nếu không, hãy thử bộ tiếp theo</string>
+    <string name="try_title">Thử bộ mã <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Dùng bộ mã <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Mã của bạn</string>
+    <string name="custom_add_title">Thêm mã</string>
+    <string name="custom_add_summary">Từ tệp .ir hoặc nhập thủ công</string>
+    <string name="custom_files_category">Tệp tìm thấy</string>
+    <string name="custom_files_none">Không tìm thấy tệp .ir nào</string>
+    <string name="custom_files_hint">Sao chép các tệp .ir ở định dạng Flipper vào ổ USB hoặc thư mục Tải xuống</string>
+    <string name="custom_location_usb">Ổ USB</string>
+    <string name="custom_location_downloads">Thư mục Tải xuống</string>
+    <string name="custom_devices_category">Thiết bị của bạn</string>
+    <string name="custom_imported">Đã thêm <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>. Hãy chọn thiết bị này cho những gì điều khiển từ xa cần điều khiển</string>
+    <string name="custom_import_failed">Không có mã nào trong <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> mà điều khiển từ xa có thể dùng</string>
+    <string name="custom_delete_title">Xóa</string>
+    <string name="manual_add_title">Nhập mã</string>
+    <string name="manual_add_summary">Giao thức, địa chỉ và lệnh của từng nút</string>
+    <string name="manual_guidance">Dành cho thiết bị không có trong danh sách. Hãy nhập giao thức, sau đó nhập địa chỉ và lệnh của từng nút ở dạng thập lục phân, như trong tệp IR của Flipper</string>
+    <string name="manual_name_title">Tên</string>
+    <string name="manual_name_default">Thiết bị của tôi</string>
+    <string name="manual_protocol_title">Giao thức</string>
+    <string name="manual_address_title">Địa chỉ</string>
+    <string name="manual_power_toggle">Bật/tắt</string>
+    <string name="manual_power_on">Bật</string>
+    <string name="manual_power_off">Tắt</string>
+    <string name="manual_volume_up">Tăng âm lượng</string>
+    <string name="manual_volume_down">Giảm âm lượng</string>
+    <string name="manual_not_set">Chưa đặt</string>
+    <string name="manual_save">Lưu</string>
+    <string name="manual_error_address">Nhập địa chỉ ở dạng thập lục phân</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: nhập lệnh ở dạng thập lục phân</string>
+    <string name="manual_error_empty">Nhập lệnh của ít nhất một nút</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (mã <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Nguồn</string>
+    <string name="function_volume">Âm lượng</string>
+    <string name="function_mute">Tắt tiếng</string>
+    <string name="function_input">Đầu vào</string>
+</resources>

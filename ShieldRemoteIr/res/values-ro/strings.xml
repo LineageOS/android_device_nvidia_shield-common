@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Telecomandă SHIELD</string>
+    <string name="remote_ir_title">"Configurează butoanele telecomenzii"</string>
+    <string name="remote_ir_unreachable">Nu s-a putut contacta telecomanda. Apasă orice buton de pe ea, apoi încearcă din nou.</string>
+    <string name="remote_ir_sending">Se trimit codurile către telecomandă…</string>
+    <string name="volume_control_title">Controlul volumului</string>
+    <string name="volume_control_cec_summary">SHIELD modifică volumul televizorului sau al receiverului prin HDMI</string>
+    <string name="volume_control_ir_title">Infraroșu (IR)</string>
+    <string name="volume_control_ir_summary">Telecomanda modifică volumul prin infraroșu. Îndreapt-o spre televizor sau receiver</string>
+    <string name="power_infrared_title">Pornește și oprește prin infraroșu</string>
+    <string name="power_infrared_summary">Când SHIELD se activează sau intră în stare de veghe, telecomanda pornește și oprește dispozitivele prin infraroșu, pe lângă HDMI-CEC. Lasă-o îndreptată spre ele</string>
+    <string name="power_toggle_summary">Acest dispozitiv are un singur cod de pornire/oprire. Telecomanda îl folosește doar dacă HDMI-CEC nu poate ajunge la dispozitiv</string>
+    <string name="devices_category_title">Dispozitive cu infraroșu</string>
+    <string name="second_power_title">Alimentare, al doilea dispozitiv</string>
+    <string name="device_none">Niciunul</string>
+    <string name="test_title">Testează</string>
+    <string name="test_volume_summary">Îndreaptă telecomanda spre dispozitiv. Volumul ar trebui să crească, apoi să scadă din nou</string>
+    <string name="test_power_summary">Îndreaptă telecomanda spre dispozitiv. Ar trebui să se oprească, apoi să pornească din nou după aproximativ zece secunde</string>
+    <string name="test_input_summary">Îndreaptă telecomanda spre televizor. Ar trebui să schimbe intrarea. Apasă pe Ecran de pornire pentru a reveni la SHIELD</string>
+    <string name="detected_category_title">Detectate</string>
+    <string name="detected_summary">Conectat prin HDMI</string>
+    <string name="types_category_title">După tip</string>
+    <string name="device_type_tv">Televizor</string>
+    <string name="device_type_receiver">Receiver</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Proiector</string>
+    <string name="device_type_custom">Personalizat</string>
+    <string name="several_sets_summary">Mai multe seturi de coduri: încearcă-le</string>
+    <string name="trial_intro">Încearcă fiecare set de coduri și folosește-l pe cel la care răspunde dispozitivul</string>
+    <string name="trial_sent">Codurile <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> au fost trimise. Dacă dispozitivul a reacționat, folosește-le; altfel, încearcă-le pe următoarele</string>
+    <string name="try_title">Încearcă codurile <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Folosește codurile <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Codurile tale</string>
+    <string name="custom_add_title">Adaugă coduri</string>
+    <string name="custom_add_summary">Dintr-un fișier .ir sau manual</string>
+    <string name="custom_files_category">Fișiere găsite</string>
+    <string name="custom_files_none">Nu s-a găsit niciun fișier .ir</string>
+    <string name="custom_files_hint">Copiază fișiere .ir, în format Flipper, pe o unitate USB sau în dosarul Descărcări</string>
+    <string name="custom_location_usb">Unitate USB</string>
+    <string name="custom_location_downloads">Dosarul Descărcări</string>
+    <string name="custom_devices_category">Dispozitivele tale</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> a fost adăugat. Alege-l pentru ce trebuie să controleze telecomanda</string>
+    <string name="custom_import_failed">Niciun cod utilizabil de telecomandă în <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Șterge</string>
+    <string name="manual_add_title">Introdu coduri</string>
+    <string name="manual_add_summary">Protocolul, adresa și comanda fiecărui buton</string>
+    <string name="manual_guidance">Pentru un dispozitiv care nu este în listă. Introdu protocolul, apoi adresa și comanda fiecărui buton în hexazecimal, așa cum apar într-un fișier IR Flipper</string>
+    <string name="manual_name_title">Nume</string>
+    <string name="manual_name_default">Dispozitivul meu</string>
+    <string name="manual_protocol_title">Protocol</string>
+    <string name="manual_address_title">Adresă</string>
+    <string name="manual_power_toggle">Pornire/oprire</string>
+    <string name="manual_power_on">Pornește</string>
+    <string name="manual_power_off">Oprește</string>
+    <string name="manual_volume_up">Volum mai tare</string>
+    <string name="manual_volume_down">Volum mai încet</string>
+    <string name="manual_not_set">Nesetat</string>
+    <string name="manual_save">Salvează</string>
+    <string name="manual_error_address">Introdu adresa în hexazecimal</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: introdu comanda în hexazecimal</string>
+    <string name="manual_error_empty">Introdu comanda pentru cel puțin un buton</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (coduri <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Alimentare</string>
+    <string name="function_volume">Volum</string>
+    <string name="function_mute">Sunet dezactivat</string>
+    <string name="function_input">Intrare</string>
+</resources>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Τηλεχειριστήριο SHIELD</string>
+    <string name="remote_ir_title">"Ρύθμιση κουμπιών τηλεχειριστηρίου"</string>
+    <string name="remote_ir_unreachable">Δεν ήταν δυνατή η επικοινωνία με το τηλεχειριστήριο. Πατήστε οποιοδήποτε κουμπί του και δοκιμάστε ξανά.</string>
+    <string name="remote_ir_sending">Αποστολή των κωδικών στο τηλεχειριστήριο…</string>
+    <string name="volume_control_title">Έλεγχος έντασης ήχου</string>
+    <string name="volume_control_cec_summary">Το SHIELD αλλάζει την ένταση της τηλεόρασης ή του δέκτη μέσω HDMI</string>
+    <string name="volume_control_ir_title">Υπέρυθρες (IR)</string>
+    <string name="volume_control_ir_summary">Το τηλεχειριστήριο αλλάζει την ένταση με υπέρυθρες. Στρέψτε το προς την τηλεόραση ή τον δέκτη</string>
+    <string name="power_infrared_title">Ενεργοποίηση και απενεργοποίηση με υπέρυθρες</string>
+    <string name="power_infrared_summary">Όταν το SHIELD ξυπνά ή μπαίνει σε αναστολή, το τηλεχειριστήριο ενεργοποιεί και απενεργοποιεί τις συσκευές σας με υπέρυθρες, επιπλέον του HDMI-CEC. Αφήστε το στραμμένο προς αυτές</string>
+    <string name="power_toggle_summary">Αυτή η συσκευή έχει μόνο έναν κωδικό ενεργοποίησης/απενεργοποίησης. Το τηλεχειριστήριο τον χρησιμοποιεί μόνο αν το HDMI-CEC δεν μπορεί να φτάσει στη συσκευή</string>
+    <string name="devices_category_title">Συσκευές υπερύθρων</string>
+    <string name="second_power_title">Λειτουργία, δεύτερη συσκευή</string>
+    <string name="device_none">Καμία</string>
+    <string name="test_title">Δοκιμή</string>
+    <string name="test_volume_summary">Στρέψτε το τηλεχειριστήριο προς τη συσκευή. Η ένταση θα πρέπει να αυξηθεί και μετά να μειωθεί ξανά</string>
+    <string name="test_power_summary">Στρέψτε το τηλεχειριστήριο προς τη συσκευή. Θα πρέπει να απενεργοποιηθεί και να ενεργοποιηθεί ξανά μετά από περίπου δέκα δευτερόλεπτα</string>
+    <string name="test_input_summary">Στρέψτε το τηλεχειριστήριο προς την τηλεόραση. Θα πρέπει να αλλάξει είσοδο. Πατήστε Αρχική για να επιστρέψετε στο SHIELD</string>
+    <string name="detected_category_title">Εντοπίστηκαν</string>
+    <string name="detected_summary">Συνδεδεμένη μέσω HDMI</string>
+    <string name="types_category_title">Ανά τύπο</string>
+    <string name="device_type_tv">Τηλεόραση</string>
+    <string name="device_type_receiver">Δέκτης</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Προβολέας</string>
+    <string name="device_type_custom">Προσαρμοσμένο</string>
+    <string name="several_sets_summary">Πολλά σύνολα κωδικών: δοκιμάστε τα</string>
+    <string name="trial_intro">Δοκιμάστε κάθε σύνολο κωδικών και χρησιμοποιήστε αυτό στο οποίο ανταποκρίνεται η συσκευή</string>
+    <string name="trial_sent">Στάλθηκαν οι κωδικοί <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g>. Αν η συσκευή ανταποκρίθηκε, χρησιμοποιήστε τους· αλλιώς δοκιμάστε τους επόμενους</string>
+    <string name="try_title">Δοκιμή κωδικών <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Χρήση κωδικών <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Οι κωδικοί σας</string>
+    <string name="custom_add_title">Προσθήκη κωδικών</string>
+    <string name="custom_add_summary">Από αρχείο .ir ή χειροκίνητα</string>
+    <string name="custom_files_category">Αρχεία που βρέθηκαν</string>
+    <string name="custom_files_none">Δεν βρέθηκε αρχείο .ir</string>
+    <string name="custom_files_hint">Αντιγράψτε αρχεία .ir, σε μορφή Flipper, σε μονάδα USB ή στον φάκελο Λήψεις</string>
+    <string name="custom_location_usb">Μονάδα USB</string>
+    <string name="custom_location_downloads">Φάκελος Λήψεις</string>
+    <string name="custom_devices_category">Οι συσκευές σας</string>
+    <string name="custom_imported">Προστέθηκε το <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>. Επιλέξτε το για ό,τι πρέπει να ελέγχει το τηλεχειριστήριο</string>
+    <string name="custom_import_failed">Δεν υπάρχει κωδικός που μπορεί να χρησιμοποιήσει το τηλεχειριστήριο στο <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Διαγραφή</string>
+    <string name="manual_add_title">Εισαγωγή κωδικών</string>
+    <string name="manual_add_summary">Το πρωτόκολλο, η διεύθυνση και η εντολή κάθε κουμπιού</string>
+    <string name="manual_guidance">Για συσκευή που δεν υπάρχει στη λίστα. Εισαγάγετε το πρωτόκολλο και, στη συνέχεια, τη διεύθυνση και την εντολή κάθε κουμπιού σε δεκαεξαδική μορφή, όπως εμφανίζονται σε αρχείο IR του Flipper</string>
+    <string name="manual_name_title">Όνομα</string>
+    <string name="manual_name_default">Η συσκευή μου</string>
+    <string name="manual_protocol_title">Πρωτόκολλο</string>
+    <string name="manual_address_title">Διεύθυνση</string>
+    <string name="manual_power_toggle">Ενεργοποίηση/απενεργοποίηση</string>
+    <string name="manual_power_on">Ενεργοποίηση</string>
+    <string name="manual_power_off">Απενεργοποίηση</string>
+    <string name="manual_volume_up">Αύξηση έντασης</string>
+    <string name="manual_volume_down">Μείωση έντασης</string>
+    <string name="manual_not_set">Δεν έχει οριστεί</string>
+    <string name="manual_save">Αποθήκευση</string>
+    <string name="manual_error_address">Εισαγάγετε τη διεύθυνση σε δεκαεξαδική μορφή</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: εισαγάγετε την εντολή σε δεκαεξαδική μορφή</string>
+    <string name="manual_error_empty">Εισαγάγετε την εντολή τουλάχιστον ενός κουμπιού</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (κωδικοί <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Λειτουργία</string>
+    <string name="function_volume">Ένταση</string>
+    <string name="function_mute">Σίγαση</string>
+    <string name="function_input">Είσοδος</string>
+</resources>

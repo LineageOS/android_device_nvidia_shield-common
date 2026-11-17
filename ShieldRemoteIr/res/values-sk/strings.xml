@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Diaľkový ovládač SHIELD</string>
+    <string name="remote_ir_title">"Nastavenie tlačidiel diaľkového ovládania"</string>
+    <string name="remote_ir_unreachable">Diaľkový ovládač nie je dostupný. Stlačte na ňom ľubovoľné tlačidlo a skúste to znova.</string>
+    <string name="remote_ir_sending">Odosielanie kódov do diaľkového ovládača…</string>
+    <string name="volume_control_title">Ovládanie hlasitosti</string>
+    <string name="volume_control_cec_summary">SHIELD mení hlasitosť televízora alebo receivera cez HDMI</string>
+    <string name="volume_control_ir_title">Infračervené (IR)</string>
+    <string name="volume_control_ir_summary">Diaľkový ovládač mení hlasitosť infračerveným signálom. Namierte ho na televízor alebo receiver</string>
+    <string name="power_infrared_title">Zapínať a vypínať infračervene</string>
+    <string name="power_infrared_summary">Keď sa SHIELD prebudí alebo prejde do režimu spánku, diaľkový ovládač zapne a vypne vaše zariadenia infračerveným signálom, popri HDMI-CEC. Nechajte ho namierený na ne</string>
+    <string name="power_toggle_summary">Toto zariadenie má len jeden kód na zapnutie aj vypnutie. Ovládač ho použije, len keď HDMI-CEC zariadenie nedosiahne</string>
+    <string name="devices_category_title">Infračervené zariadenia</string>
+    <string name="second_power_title">Napájanie, druhé zariadenie</string>
+    <string name="device_none">Žiadne</string>
+    <string name="test_title">Vyskúšať</string>
+    <string name="test_volume_summary">Namierte ovládač na zariadenie. Hlasitosť by sa mala zvýšiť a potom znova znížiť</string>
+    <string name="test_power_summary">Namierte ovládač na zariadenie. Malo by sa vypnúť a približne po desiatich sekundách znova zapnúť</string>
+    <string name="test_input_summary">Namierte ovládač na televízor. Mal by prepnúť vstup. Stlačením tlačidla Domov sa vrátite do SHIELD</string>
+    <string name="detected_category_title">Zistené</string>
+    <string name="detected_summary">Pripojené cez HDMI</string>
+    <string name="types_category_title">Podľa typu</string>
+    <string name="device_type_tv">Televízor</string>
+    <string name="device_type_receiver">Receiver</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Projektor</string>
+    <string name="device_type_custom">Vlastné</string>
+    <string name="several_sets_summary">Niekoľko sád kódov: vyskúšajte ich</string>
+    <string name="trial_intro">Vyskúšajte každú sadu kódov a použite tú, na ktorú zariadenie reaguje</string>
+    <string name="trial_sent">Kódy <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> boli odoslané. Ak zariadenie zareagovalo, použite ich; inak vyskúšajte ďalšie</string>
+    <string name="try_title">Vyskúšať kódy <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Použiť kódy <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Vaše kódy</string>
+    <string name="custom_add_title">Pridať kódy</string>
+    <string name="custom_add_summary">Zo súboru .ir alebo ručne</string>
+    <string name="custom_files_category">Nájdené súbory</string>
+    <string name="custom_files_none">Nenašiel sa žiadny súbor .ir</string>
+    <string name="custom_files_hint">Skopírujte súbory .ir vo formáte Flipper na disk USB alebo do priečinka Stiahnuté súbory</string>
+    <string name="custom_location_usb">Disk USB</string>
+    <string name="custom_location_downloads">Priečinok Stiahnuté súbory</string>
+    <string name="custom_devices_category">Vaše zariadenia</string>
+    <string name="custom_imported">Zariadenie <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> bolo pridané. Vyberte ho pre to, čo má diaľkový ovládač ovládať</string>
+    <string name="custom_import_failed">V súbore <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> nie je žiadny kód, ktorý by ovládač mohol použiť</string>
+    <string name="custom_delete_title">Odstrániť</string>
+    <string name="manual_add_title">Zadať kódy</string>
+    <string name="manual_add_summary">Protokol, adresa a príkaz každého tlačidla</string>
+    <string name="manual_guidance">Pre zariadenie, ktoré v zozname nie je. Zadajte protokol a potom adresu a príkaz každého tlačidla v šestnástkovej sústave, ako sú uvedené v súbore IR pre Flipper</string>
+    <string name="manual_name_title">Názov</string>
+    <string name="manual_name_default">Moje zariadenie</string>
+    <string name="manual_protocol_title">Protokol</string>
+    <string name="manual_address_title">Adresa</string>
+    <string name="manual_power_toggle">Zapnúť/vypnúť</string>
+    <string name="manual_power_on">Zapnúť</string>
+    <string name="manual_power_off">Vypnúť</string>
+    <string name="manual_volume_up">Zvýšiť hlasitosť</string>
+    <string name="manual_volume_down">Znížiť hlasitosť</string>
+    <string name="manual_not_set">Nenastavené</string>
+    <string name="manual_save">Uložiť</string>
+    <string name="manual_error_address">Zadajte adresu v šestnástkovej sústave</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: zadajte príkaz v šestnástkovej sústave</string>
+    <string name="manual_error_empty">Zadajte príkaz aspoň jedného tlačidla</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (kódy <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Napájanie</string>
+    <string name="function_volume">Hlasitosť</string>
+    <string name="function_mute">Stlmenie</string>
+    <string name="function_input">Vstup</string>
+</resources>

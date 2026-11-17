@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Controle remoto SHIELD</string>
+    <string name="remote_ir_title">"Configurar botões de controle remoto"</string>
+    <string name="remote_ir_unreachable">Não foi possível acessar o controle remoto. Pressione qualquer botão dele e tente de novo.</string>
+    <string name="remote_ir_sending">Enviando os códigos para o controle remoto…</string>
+    <string name="volume_control_title">Controle de volume</string>
+    <string name="volume_control_cec_summary">O SHIELD altera o volume da TV ou do receiver por HDMI</string>
+    <string name="volume_control_ir_title">Infravermelho (IR)</string>
+    <string name="volume_control_ir_summary">O controle remoto altera o volume por infravermelho. Aponte-o para a TV ou o receiver</string>
+    <string name="power_infrared_title">Ligar e desligar por infravermelho</string>
+    <string name="power_infrared_summary">Quando o SHIELD é ativado ou entra em modo de espera, o controle remoto liga e desliga seus dispositivos por infravermelho, além do HDMI-CEC. Deixe-o apontado para eles</string>
+    <string name="power_toggle_summary">Este dispositivo tem um único código liga/desliga. O controle remoto só o usa se o HDMI-CEC não conseguir alcançar o dispositivo</string>
+    <string name="devices_category_title">Dispositivos por infravermelho</string>
+    <string name="second_power_title">Liga/desliga, segundo dispositivo</string>
+    <string name="device_none">Nenhum</string>
+    <string name="test_title">Testar</string>
+    <string name="test_volume_summary">Aponte o controle remoto para o dispositivo. O volume deve aumentar e depois diminuir de novo</string>
+    <string name="test_power_summary">Aponte o controle remoto para o dispositivo. Ele deve desligar e ligar de novo após uns dez segundos</string>
+    <string name="test_input_summary">Aponte o controle remoto para a TV. Ela deve mudar de entrada. Pressione o botão Início para voltar ao SHIELD</string>
+    <string name="detected_category_title">Detectados</string>
+    <string name="detected_summary">Conectado por HDMI</string>
+    <string name="types_category_title">Por tipo</string>
+    <string name="device_type_tv">TV</string>
+    <string name="device_type_receiver">Receiver</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Projetor</string>
+    <string name="device_type_custom">Personalizado</string>
+    <string name="several_sets_summary">Vários conjuntos de códigos: teste-os</string>
+    <string name="trial_intro">Teste cada conjunto de códigos e use aquele ao qual o dispositivo responder</string>
+    <string name="trial_sent">Códigos <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> enviados. Se o dispositivo respondeu, use-os; caso contrário, teste os próximos</string>
+    <string name="try_title">Testar os códigos <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Usar os códigos <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Seus códigos</string>
+    <string name="custom_add_title">Adicionar códigos</string>
+    <string name="custom_add_summary">De um arquivo .ir ou manualmente</string>
+    <string name="custom_files_category">Arquivos encontrados</string>
+    <string name="custom_files_none">Nenhum arquivo .ir encontrado</string>
+    <string name="custom_files_hint">Copie arquivos .ir, no formato Flipper, para um pen drive ou para a pasta Downloads</string>
+    <string name="custom_location_usb">Pen drive</string>
+    <string name="custom_location_downloads">Pasta Downloads</string>
+    <string name="custom_devices_category">Seus dispositivos</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> adicionado. Escolha-o para o que o controle remoto deve controlar</string>
+    <string name="custom_import_failed">Nenhum código utilizável pelo controle remoto em <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Excluir</string>
+    <string name="manual_add_title">Inserir códigos</string>
+    <string name="manual_add_summary">O protocolo, o endereço e o comando de cada botão</string>
+    <string name="manual_guidance">Para um dispositivo que não está na lista. Insira o protocolo e depois o endereço e o comando de cada botão em hexadecimal, como aparecem em um arquivo IR do Flipper</string>
+    <string name="manual_name_title">Nome</string>
+    <string name="manual_name_default">Meu dispositivo</string>
+    <string name="manual_protocol_title">Protocolo</string>
+    <string name="manual_address_title">Endereço</string>
+    <string name="manual_power_toggle">Liga/desliga</string>
+    <string name="manual_power_on">Ligar</string>
+    <string name="manual_power_off">Desligar</string>
+    <string name="manual_volume_up">Aumentar volume</string>
+    <string name="manual_volume_down">Diminuir volume</string>
+    <string name="manual_not_set">Não definido</string>
+    <string name="manual_save">Salvar</string>
+    <string name="manual_error_address">Insira o endereço em hexadecimal</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: insira o comando em hexadecimal</string>
+    <string name="manual_error_empty">Insira o comando de pelo menos um botão</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (códigos <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Liga/desliga</string>
+    <string name="function_volume">Volume</string>
+    <string name="function_mute">Mudo</string>
+    <string name="function_input">Entrada</string>
+</resources>

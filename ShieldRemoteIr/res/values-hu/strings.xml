@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD távirányító</string>
+    <string name="remote_ir_title">"Távirányító gombjainak beállítása"</string>
+    <string name="remote_ir_unreachable">Nem sikerült elérni a távirányítót. Nyomja meg bármelyik gombját, majd próbálja újra.</string>
+    <string name="remote_ir_sending">Kódok küldése a távirányítónak…</string>
+    <string name="volume_control_title">Hangerőszabályzás</string>
+    <string name="volume_control_cec_summary">A SHIELD HDMI-n keresztül állítja a tévé vagy az erősítő hangerejét</string>
+    <string name="volume_control_ir_title">Infravörös (IR)</string>
+    <string name="volume_control_ir_summary">A távirányító infravörös jellel állítja a hangerőt. Irányítsa a tévére vagy az erősítőre</string>
+    <string name="power_infrared_title">Be- és kikapcsolás infravörössel</string>
+    <string name="power_infrared_summary">Amikor a SHIELD felébred vagy alvó módba lép, a távirányító a HDMI-CEC mellett infravörössel is be- és kikapcsolja az eszközeit. Hagyja rájuk irányítva</string>
+    <string name="power_toggle_summary">Ennek az eszköznek csak egy be-/kikapcsoló kódja van. A távirányító csak akkor használja, ha a HDMI-CEC nem éri el az eszközt</string>
+    <string name="devices_category_title">Infravörös eszközök</string>
+    <string name="second_power_title">Be-/kikapcsolás, második eszköz</string>
+    <string name="device_none">Nincs</string>
+    <string name="test_title">Teszt</string>
+    <string name="test_volume_summary">Irányítsa a távirányítót az eszközre. A hangerőnek nőnie, majd újra csökkennie kell</string>
+    <string name="test_power_summary">Irányítsa a távirányítót az eszközre. Ki kell kapcsolnia, majd körülbelül tíz másodperc múlva újra be</string>
+    <string name="test_input_summary">Irányítsa a távirányítót a tévére. Bemenetet kell váltania. A SHIELD-hez a Kezdőképernyő gombbal térhet vissza</string>
+    <string name="detected_category_title">Észlelt</string>
+    <string name="detected_summary">HDMI-n csatlakoztatva</string>
+    <string name="types_category_title">Típus szerint</string>
+    <string name="device_type_tv">Tévé</string>
+    <string name="device_type_receiver">Erősítő</string>
+    <string name="device_type_soundbar">Hangprojektor</string>
+    <string name="device_type_projector">Projektor</string>
+    <string name="device_type_custom">Egyéni</string>
+    <string name="several_sets_summary">Több kódkészlet: próbálja ki őket</string>
+    <string name="trial_intro">Próbálja ki az összes kódkészletet, és azt használja, amelyikre az eszköz reagál</string>
+    <string name="trial_sent"><xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g>. kódkészlet elküldve. Ha az eszköz reagált, használja; ha nem, próbálja a következőt</string>
+    <string name="try_title"><xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g>. kódkészlet kipróbálása</string>
+    <string name="use_title"><xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g>. kódkészlet használata</string>
+    <string name="custom_category_title">Saját kódok</string>
+    <string name="custom_add_title">Kódok hozzáadása</string>
+    <string name="custom_add_summary">.ir-fájlból vagy kézzel</string>
+    <string name="custom_files_category">Talált fájlok</string>
+    <string name="custom_files_none">Nem található .ir-fájl</string>
+    <string name="custom_files_hint">Másoljon Flipper formátumú .ir-fájlokat egy USB-meghajtóra vagy a Letöltések mappába</string>
+    <string name="custom_location_usb">USB-meghajtó</string>
+    <string name="custom_location_downloads">Letöltések mappa</string>
+    <string name="custom_devices_category">Saját eszközök</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> hozzáadva. Válassza ki ahhoz, amit a távirányítónak vezérelnie kell</string>
+    <string name="custom_import_failed">A(z) <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> nem tartalmaz a távirányító által használható kódot</string>
+    <string name="custom_delete_title">Törlés</string>
+    <string name="manual_add_title">Kódok megadása</string>
+    <string name="manual_add_summary">Az egyes gombok protokollja, címe és parancsa</string>
+    <string name="manual_guidance">A listában nem szereplő eszközhöz. Adja meg a protokollt, majd az egyes gombok címét és parancsát hexadecimálisan, ahogyan egy Flipper IR-fájlban szerepelnek</string>
+    <string name="manual_name_title">Név</string>
+    <string name="manual_name_default">Saját eszköz</string>
+    <string name="manual_protocol_title">Protokoll</string>
+    <string name="manual_address_title">Cím</string>
+    <string name="manual_power_toggle">Be/ki</string>
+    <string name="manual_power_on">Bekapcsolás</string>
+    <string name="manual_power_off">Kikapcsolás</string>
+    <string name="manual_volume_up">Hangerő fel</string>
+    <string name="manual_volume_down">Hangerő le</string>
+    <string name="manual_not_set">Nincs beállítva</string>
+    <string name="manual_save">Mentés</string>
+    <string name="manual_error_address">Adja meg a címet hexadecimálisan</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: adja meg a parancsot hexadecimálisan</string>
+    <string name="manual_error_empty">Adja meg legalább egy gomb parancsát</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (<xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>. kódkészlet)</string>
+    <string name="function_power">Be-/kikapcsolás</string>
+    <string name="function_volume">Hangerő</string>
+    <string name="function_mute">Némítás</string>
+    <string name="function_input">Bemenet</string>
+</resources>

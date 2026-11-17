@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">جهاز التحكم عن بُعد SHIELD</string>
+    <string name="remote_ir_title">"إعداد أزرار جهاز التحكّم عن بُعد"</string>
+    <string name="remote_ir_unreachable">تعذّر الوصول إلى جهاز التحكم عن بُعد. اضغط على أي زر فيه ثم أعِد المحاولة.</string>
+    <string name="remote_ir_sending">جارٍ إرسال الرموز إلى جهاز التحكم عن بُعد…</string>
+    <string name="volume_control_title">التحكم في مستوى الصوت</string>
+    <string name="volume_control_cec_summary">يغيّر SHIELD مستوى صوت التلفزيون أو جهاز الاستقبال عبر HDMI</string>
+    <string name="volume_control_ir_title">الأشعة تحت الحمراء (IR)</string>
+    <string name="volume_control_ir_summary">يغيّر جهاز التحكم عن بُعد مستوى الصوت بالأشعة تحت الحمراء. وجِّهه نحو التلفزيون أو جهاز الاستقبال</string>
+    <string name="power_infrared_title">التشغيل والإيقاف بالأشعة تحت الحمراء</string>
+    <string name="power_infrared_summary">عند تنشيط SHIELD أو دخوله في وضع السكون، يشغّل جهاز التحكم عن بُعد أجهزتك ويوقفها بالأشعة تحت الحمراء، إلى جانب HDMI-CEC. اتركه موجّهًا نحوها</string>
+    <string name="power_toggle_summary">لهذا الجهاز رمز تشغيل وإيقاف واحد فقط. لا يستخدمه جهاز التحكم عن بُعد إلا إذا تعذّر على HDMI-CEC الوصول إلى الجهاز</string>
+    <string name="devices_category_title">أجهزة الأشعة تحت الحمراء</string>
+    <string name="second_power_title">التشغيل، الجهاز الثاني</string>
+    <string name="device_none">بدون</string>
+    <string name="test_title">اختبار</string>
+    <string name="test_volume_summary">وجِّه جهاز التحكم عن بُعد نحو جهازك. من المفترض أن يرتفع مستوى الصوت ثم ينخفض مجددًا</string>
+    <string name="test_power_summary">وجِّه جهاز التحكم عن بُعد نحو جهازك. من المفترض أن يتوقف ثم يعود إلى العمل بعد نحو عشر ثوانٍ</string>
+    <string name="test_input_summary">وجِّه جهاز التحكم عن بُعد نحو التلفزيون. من المفترض أن يغيّر مصدر الإدخال. اضغط على زر الشاشة الرئيسية للعودة إلى SHIELD</string>
+    <string name="detected_category_title">الأجهزة المكتشَفة</string>
+    <string name="detected_summary">متصل عبر HDMI</string>
+    <string name="types_category_title">حسب النوع</string>
+    <string name="device_type_tv">تلفزيون</string>
+    <string name="device_type_receiver">جهاز استقبال</string>
+    <string name="device_type_soundbar">مكبّر صوت شريطي</string>
+    <string name="device_type_projector">جهاز عرض</string>
+    <string name="device_type_custom">مخصص</string>
+    <string name="several_sets_summary">عدة مجموعات من الرموز: جرِّبها</string>
+    <string name="trial_intro">جرِّب كل مجموعة من الرموز، واستخدِم المجموعة التي يستجيب لها جهازك</string>
+    <string name="trial_sent">تم إرسال الرموز <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g>. إذا استجاب جهازك، فاستخدِمها؛ وإلا فجرِّب المجموعة التالية</string>
+    <string name="try_title">تجربة الرموز <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">استخدام الرموز <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">رموزك</string>
+    <string name="custom_add_title">إضافة رموز</string>
+    <string name="custom_add_summary">من ملف ‎.ir أو يدويًا</string>
+    <string name="custom_files_category">الملفات التي تم العثور عليها</string>
+    <string name="custom_files_none">لم يتم العثور على أي ملف ‎.ir</string>
+    <string name="custom_files_hint">انسخ ملفات ‎.ir بتنسيق Flipper إلى محرك أقراص USB أو إلى مجلد التنزيلات</string>
+    <string name="custom_location_usb">محرك أقراص USB</string>
+    <string name="custom_location_downloads">مجلد التنزيلات</string>
+    <string name="custom_devices_category">أجهزتك</string>
+    <string name="custom_imported">تمت إضافة <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>. اختره لما يجب أن يتحكم فيه جهاز التحكم عن بُعد</string>
+    <string name="custom_import_failed">لا يوجد في <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> أي رمز يمكن لجهاز التحكم عن بُعد استخدامه</string>
+    <string name="custom_delete_title">حذف</string>
+    <string name="manual_add_title">إدخال الرموز</string>
+    <string name="manual_add_summary">البروتوكول والعنوان والأمر لكل زر</string>
+    <string name="manual_guidance">لجهاز غير موجود في القائمة. أدخِل البروتوكول، ثم العنوان والأمر لكل زر بالنظام الست عشري، كما هي مكتوبة في ملف IR لجهاز Flipper</string>
+    <string name="manual_name_title">الاسم</string>
+    <string name="manual_name_default">جهازي</string>
+    <string name="manual_protocol_title">البروتوكول</string>
+    <string name="manual_address_title">العنوان</string>
+    <string name="manual_power_toggle">التشغيل/الإيقاف</string>
+    <string name="manual_power_on">تشغيل</string>
+    <string name="manual_power_off">إيقاف</string>
+    <string name="manual_volume_up">رفع الصوت</string>
+    <string name="manual_volume_down">خفض الصوت</string>
+    <string name="manual_not_set">غير محدَّد</string>
+    <string name="manual_save">حفظ</string>
+    <string name="manual_error_address">أدخِل العنوان بالنظام الست عشري</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: أدخِل الأمر بالنظام الست عشري</string>
+    <string name="manual_error_empty">أدخِل أمر زر واحد على الأقل</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (الرموز <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">التشغيل</string>
+    <string name="function_volume">مستوى الصوت</string>
+    <string name="function_mute">كتم الصوت</string>
+    <string name="function_input">الإدخال</string>
+</resources>

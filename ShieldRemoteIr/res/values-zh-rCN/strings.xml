@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD 遥控器</string>
+    <string name="remote_ir_title">"设置遥控器按钮"</string>
+    <string name="remote_ir_unreachable">无法连接遥控器。请按遥控器上的任意按钮，然后重试。</string>
+    <string name="remote_ir_sending">正在向遥控器发送代码…</string>
+    <string name="volume_control_title">音量控制</string>
+    <string name="volume_control_cec_summary">SHIELD 通过 HDMI 调节电视或功放的音量</string>
+    <string name="volume_control_ir_title">红外线 (IR)</string>
+    <string name="volume_control_ir_summary">遥控器通过红外线调节音量。请将遥控器对准电视或功放</string>
+    <string name="power_infrared_title">通过红外线开关机</string>
+    <string name="power_infrared_summary">当 SHIELD 唤醒或进入休眠时，遥控器会在 HDMI-CEC 之外，再通过红外线打开或关闭您的设备。请让遥控器对准这些设备</string>
+    <string name="power_toggle_summary">此设备只有一个开/关机共用代码。仅当 HDMI-CEC 无法连接到该设备时，遥控器才会使用此代码</string>
+    <string name="devices_category_title">红外线设备</string>
+    <string name="second_power_title">电源（第二台设备）</string>
+    <string name="device_none">无</string>
+    <string name="test_title">测试</string>
+    <string name="test_volume_summary">请将遥控器对准您的设备。设备音量应先调高，再调回原值</string>
+    <string name="test_power_summary">请将遥控器对准您的设备。设备应先关闭，约 10 秒后重新开启</string>
+    <string name="test_input_summary">请将遥控器对准电视。电视应切换输入源。按主屏幕按钮可返回 SHIELD</string>
+    <string name="detected_category_title">已检测到</string>
+    <string name="detected_summary">已通过 HDMI 连接</string>
+    <string name="types_category_title">按类型</string>
+    <string name="device_type_tv">电视</string>
+    <string name="device_type_receiver">功放</string>
+    <string name="device_type_soundbar">条形音箱</string>
+    <string name="device_type_projector">投影仪</string>
+    <string name="device_type_custom">自定义</string>
+    <string name="several_sets_summary">多组代码：请逐一试用</string>
+    <string name="trial_intro">请试用每组代码，并使用设备有反应的那一组</string>
+    <string name="trial_sent">已发送第 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> 组代码。如果设备有反应，请使用这组代码；否则请试用下一组</string>
+    <string name="try_title">试用第 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> 组代码</string>
+    <string name="use_title">使用第 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> 组代码</string>
+    <string name="custom_category_title">我的代码</string>
+    <string name="custom_add_title">添加代码</string>
+    <string name="custom_add_summary">通过 .ir 文件添加或手动添加</string>
+    <string name="custom_files_category">找到的文件</string>
+    <string name="custom_files_none">未找到 .ir 文件</string>
+    <string name="custom_files_hint">请将 Flipper 格式的 .ir 文件复制到 U 盘或“下载”文件夹中</string>
+    <string name="custom_location_usb">U 盘</string>
+    <string name="custom_location_downloads">“下载”文件夹</string>
+    <string name="custom_devices_category">我的设备</string>
+    <string name="custom_imported">已添加“<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>”。请为遥控器要控制的功能选择该设备</string>
+    <string name="custom_import_failed">“<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>”中没有遥控器可用的代码</string>
+    <string name="custom_delete_title">删除</string>
+    <string name="manual_add_title">输入代码</string>
+    <string name="manual_add_summary">每个按钮的协议、地址和命令</string>
+    <string name="manual_guidance">适用于列表中没有的设备。请输入协议，然后按 Flipper IR 文件中的写法，以十六进制输入每个按钮的地址和命令</string>
+    <string name="manual_name_title">名称</string>
+    <string name="manual_name_default">我的设备</string>
+    <string name="manual_protocol_title">协议</string>
+    <string name="manual_address_title">地址</string>
+    <string name="manual_power_toggle">开/关机</string>
+    <string name="manual_power_on">开机</string>
+    <string name="manual_power_off">关机</string>
+    <string name="manual_volume_up">调高音量</string>
+    <string name="manual_volume_down">调低音量</string>
+    <string name="manual_not_set">未设置</string>
+    <string name="manual_save">保存</string>
+    <string name="manual_error_address">请以十六进制输入地址</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>：请以十六进制输入命令</string>
+    <string name="manual_error_empty">请至少输入一个按钮的命令</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>（代码 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>）</string>
+    <string name="function_power">电源</string>
+    <string name="function_volume">音量</string>
+    <string name="function_mute">静音</string>
+    <string name="function_input">输入源</string>
+</resources>

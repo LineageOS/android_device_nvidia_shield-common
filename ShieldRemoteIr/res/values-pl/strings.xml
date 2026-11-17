@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Pilot SHIELD</string>
+    <string name="remote_ir_title">"Skonfiguruj przyciski pilota"</string>
+    <string name="remote_ir_unreachable">Nie udało się połączyć z pilotem. Naciśnij dowolny przycisk na pilocie i spróbuj ponownie.</string>
+    <string name="remote_ir_sending">Wysyłanie kodów do pilota…</string>
+    <string name="volume_control_title">Sterowanie głośnością</string>
+    <string name="volume_control_cec_summary">SHIELD zmienia głośność telewizora lub amplitunera przez HDMI</string>
+    <string name="volume_control_ir_title">Podczerwień (IR)</string>
+    <string name="volume_control_ir_summary">Pilot zmienia głośność za pomocą podczerwieni. Skieruj go na telewizor lub amplituner</string>
+    <string name="power_infrared_title">Włączaj i wyłączaj podczerwienią</string>
+    <string name="power_infrared_summary">Gdy SHIELD wybudza się lub przechodzi w tryb uśpienia, pilot włącza i wyłącza urządzenia podczerwienią, oprócz HDMI-CEC. Zostaw go skierowanego na nie</string>
+    <string name="power_toggle_summary">To urządzenie ma tylko jeden kod włączania/wyłączania. Pilot używa go tylko wtedy, gdy HDMI-CEC nie może dotrzeć do urządzenia</string>
+    <string name="devices_category_title">Urządzenia na podczerwień</string>
+    <string name="second_power_title">Zasilanie, drugie urządzenie</string>
+    <string name="device_none">Brak</string>
+    <string name="test_title">Testuj</string>
+    <string name="test_volume_summary">Skieruj pilota na urządzenie. Głośność powinna wzrosnąć, a potem spaść</string>
+    <string name="test_power_summary">Skieruj pilota na urządzenie. Powinno się wyłączyć i włączyć ponownie po około dziesięciu sekundach</string>
+    <string name="test_input_summary">Skieruj pilota na telewizor. Powinien zmienić wejście. Naciśnij Ekran główny, aby wrócić do SHIELD</string>
+    <string name="detected_category_title">Wykryte</string>
+    <string name="detected_summary">Połączono przez HDMI</string>
+    <string name="types_category_title">Według typu</string>
+    <string name="device_type_tv">Telewizor</string>
+    <string name="device_type_receiver">Amplituner</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Projektor</string>
+    <string name="device_type_custom">Własne</string>
+    <string name="several_sets_summary">Kilka zestawów kodów: wypróbuj je</string>
+    <string name="trial_intro">Wypróbuj każdy zestaw kodów i użyj tego, na który reaguje urządzenie</string>
+    <string name="trial_sent">Wysłano kody <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g>. Jeśli urządzenie zareagowało, użyj ich; w przeciwnym razie wypróbuj następne</string>
+    <string name="try_title">Wypróbuj kody <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Użyj kodów <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Twoje kody</string>
+    <string name="custom_add_title">Dodaj kody</string>
+    <string name="custom_add_summary">Z pliku .ir lub ręcznie</string>
+    <string name="custom_files_category">Znalezione pliki</string>
+    <string name="custom_files_none">Nie znaleziono pliku .ir</string>
+    <string name="custom_files_hint">Skopiuj pliki .ir w formacie Flipper na pendrive’a lub do folderu Pobrane</string>
+    <string name="custom_location_usb">Pendrive</string>
+    <string name="custom_location_downloads">Folder Pobrane</string>
+    <string name="custom_devices_category">Twoje urządzenia</string>
+    <string name="custom_imported">Dodano: <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>. Wybierz to urządzenie do tego, czym ma sterować pilot</string>
+    <string name="custom_import_failed">Brak kodów, których pilot mógłby użyć, w pliku <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Usuń</string>
+    <string name="manual_add_title">Wpisz kody</string>
+    <string name="manual_add_summary">Protokół, adres i polecenie każdego przycisku</string>
+    <string name="manual_guidance">Dla urządzenia, którego nie ma na liście. Wpisz protokół, a następnie adres i polecenie każdego przycisku w zapisie szesnastkowym, tak jak w pliku IR Flippera</string>
+    <string name="manual_name_title">Nazwa</string>
+    <string name="manual_name_default">Moje urządzenie</string>
+    <string name="manual_protocol_title">Protokół</string>
+    <string name="manual_address_title">Adres</string>
+    <string name="manual_power_toggle">Włącz/wyłącz</string>
+    <string name="manual_power_on">Włącz</string>
+    <string name="manual_power_off">Wyłącz</string>
+    <string name="manual_volume_up">Głośniej</string>
+    <string name="manual_volume_down">Ciszej</string>
+    <string name="manual_not_set">Nie ustawiono</string>
+    <string name="manual_save">Zapisz</string>
+    <string name="manual_error_address">Wpisz adres w zapisie szesnastkowym</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: wpisz polecenie w zapisie szesnastkowym</string>
+    <string name="manual_error_empty">Wpisz polecenie co najmniej jednego przycisku</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (kody <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Zasilanie</string>
+    <string name="function_volume">Głośność</string>
+    <string name="function_mute">Wyciszenie</string>
+    <string name="function_input">Wejście</string>
+</resources>

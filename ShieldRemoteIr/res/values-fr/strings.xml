@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Télécommande SHIELD</string>
+    <string name="remote_ir_title">"Configurer la télécommande"</string>
+    <string name="remote_ir_unreachable">Impossible de joindre la télécommande. Appuyez sur l\'un de ses boutons, puis réessayez.</string>
+    <string name="remote_ir_sending">Envoi des codes à la télécommande…</string>
+    <string name="volume_control_title">Contrôle du volume</string>
+    <string name="volume_control_cec_summary">La SHIELD règle le volume de votre téléviseur ou de votre récepteur par HDMI</string>
+    <string name="volume_control_ir_title">Infrarouge (IR)</string>
+    <string name="volume_control_ir_summary">La télécommande règle le volume par infrarouge. Pointez-la vers votre téléviseur ou votre récepteur</string>
+    <string name="power_infrared_title">Allumer et éteindre par infrarouge</string>
+    <string name="power_infrared_summary">Quand la SHIELD se réveille ou se met en veille, la télécommande allume et éteint vos appareils par infrarouge, en plus du HDMI-CEC. Laissez-la pointée vers eux</string>
+    <string name="power_toggle_summary">Cet appareil n\'a qu\'un code marche/arrêt. La télécommande ne l\'utilise que si le HDMI-CEC ne peut pas joindre l\'appareil</string>
+    <string name="devices_category_title">Appareils infrarouges</string>
+    <string name="second_power_title">Alimentation, second appareil</string>
+    <string name="device_none">Aucun</string>
+    <string name="test_title">Tester</string>
+    <string name="test_volume_summary">Pointez la télécommande vers votre appareil. Son volume devrait monter, puis redescendre</string>
+    <string name="test_power_summary">Pointez la télécommande vers votre appareil. Il devrait s\'éteindre, puis se rallumer après une dizaine de secondes</string>
+    <string name="test_input_summary">Pointez la télécommande vers votre téléviseur. Il devrait changer d\'entrée. Appuyez sur Accueil pour revenir à la SHIELD</string>
+    <string name="detected_category_title">Détectés</string>
+    <string name="detected_summary">Connecté par HDMI</string>
+    <string name="types_category_title">Par type</string>
+    <string name="device_type_tv">Téléviseur</string>
+    <string name="device_type_receiver">Récepteur</string>
+    <string name="device_type_soundbar">Barre de son</string>
+    <string name="device_type_projector">Projecteur</string>
+    <string name="device_type_custom">Personnel</string>
+    <string name="several_sets_summary">Plusieurs jeux de codes : essayez-les</string>
+    <string name="trial_intro">Essayez chaque jeu de codes, et utilisez celui auquel votre appareil répond</string>
+    <string name="trial_sent">Codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> envoyés. Si votre appareil a réagi, utilisez-les ; sinon, essayez les suivants</string>
+    <string name="try_title">Essayer les codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Utiliser les codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Vos codes</string>
+    <string name="custom_add_title">Ajouter des codes</string>
+    <string name="custom_add_summary">Depuis un fichier .ir, ou à la main</string>
+    <string name="custom_files_category">Fichiers trouvés</string>
+    <string name="custom_files_none">Aucun fichier .ir trouvé</string>
+    <string name="custom_files_hint">Copiez des fichiers .ir, au format Flipper, sur une clé USB ou dans le dossier Téléchargements</string>
+    <string name="custom_location_usb">Clé USB</string>
+    <string name="custom_location_downloads">Dossier Téléchargements</string>
+    <string name="custom_devices_category">Vos appareils</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> ajouté. Choisissez-le pour ce que la télécommande doit commander</string>
+    <string name="custom_import_failed">Aucun code utilisable par la télécommande dans <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Supprimer</string>
+    <string name="manual_add_title">Saisir des codes</string>
+    <string name="manual_add_summary">Le protocole, l\'adresse et la commande de chaque touche</string>
+    <string name="manual_guidance">Pour un appareil absent de la liste. Indiquez le protocole, puis l\'adresse et la commande de chaque touche en hexadécimal, tels qu\'ils figurent dans un fichier IR Flipper</string>
+    <string name="manual_name_title">Nom</string>
+    <string name="manual_name_default">Mon appareil</string>
+    <string name="manual_protocol_title">Protocole</string>
+    <string name="manual_address_title">Adresse</string>
+    <string name="manual_power_toggle">Marche/arrêt</string>
+    <string name="manual_power_on">Allumer</string>
+    <string name="manual_power_off">Éteindre</string>
+    <string name="manual_volume_up">Volume +</string>
+    <string name="manual_volume_down">Volume −</string>
+    <string name="manual_not_set">Non défini</string>
+    <string name="manual_save">Enregistrer</string>
+    <string name="manual_error_address">Saisissez l\'adresse en hexadécimal</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> : saisissez la commande en hexadécimal</string>
+    <string name="manual_error_empty">Saisissez la commande d\'au moins une touche</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Alimentation</string>
+    <string name="function_volume">Volume</string>
+    <string name="function_mute">Sourdine</string>
+    <string name="function_input">Entrée</string>
+</resources>

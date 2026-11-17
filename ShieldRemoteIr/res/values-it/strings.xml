@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Telecomando SHIELD</string>
+    <string name="remote_ir_title">"Configura tasti telecomando"</string>
+    <string name="remote_ir_unreachable">Impossibile raggiungere il telecomando. Premi un tasto qualsiasi e riprova.</string>
+    <string name="remote_ir_sending">Invio dei codici al telecomando…</string>
+    <string name="volume_control_title">Controllo del volume</string>
+    <string name="volume_control_cec_summary">SHIELD regola il volume della TV o del ricevitore tramite HDMI</string>
+    <string name="volume_control_ir_title">Infrarossi (IR)</string>
+    <string name="volume_control_ir_summary">Il telecomando regola il volume tramite infrarossi. Puntalo verso la TV o il ricevitore</string>
+    <string name="power_infrared_title">Accendi e spegni tramite infrarossi</string>
+    <string name="power_infrared_summary">Quando SHIELD si riattiva o va in standby, il telecomando accende e spegne i dispositivi tramite infrarossi, oltre che tramite HDMI-CEC. Lascialo puntato verso di loro</string>
+    <string name="power_toggle_summary">Questo dispositivo ha un solo codice di accensione/spegnimento. Il telecomando lo usa solo se HDMI-CEC non riesce a raggiungere il dispositivo</string>
+    <string name="devices_category_title">Dispositivi a infrarossi</string>
+    <string name="second_power_title">Accensione, secondo dispositivo</string>
+    <string name="device_none">Nessuno</string>
+    <string name="test_title">Prova</string>
+    <string name="test_volume_summary">Punta il telecomando verso il dispositivo. Il volume dovrebbe aumentare e poi diminuire di nuovo</string>
+    <string name="test_power_summary">Punta il telecomando verso il dispositivo. Dovrebbe spegnersi e riaccendersi dopo una decina di secondi</string>
+    <string name="test_input_summary">Punta il telecomando verso la TV. Dovrebbe cambiare ingresso. Premi Home per tornare a SHIELD</string>
+    <string name="detected_category_title">Rilevati</string>
+    <string name="detected_summary">Collegato tramite HDMI</string>
+    <string name="types_category_title">Per tipo</string>
+    <string name="device_type_tv">TV</string>
+    <string name="device_type_receiver">Ricevitore</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Proiettore</string>
+    <string name="device_type_custom">Personalizzato</string>
+    <string name="several_sets_summary">Più set di codici: provali</string>
+    <string name="trial_intro">Prova ogni set di codici e usa quello a cui risponde il dispositivo</string>
+    <string name="trial_sent">Codici <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> inviati. Se il dispositivo ha risposto, usali; altrimenti prova i successivi</string>
+    <string name="try_title">Prova i codici <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Usa i codici <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">I tuoi codici</string>
+    <string name="custom_add_title">Aggiungi codici</string>
+    <string name="custom_add_summary">Da un file .ir o manualmente</string>
+    <string name="custom_files_category">File trovati</string>
+    <string name="custom_files_none">Nessun file .ir trovato</string>
+    <string name="custom_files_hint">Copia file .ir, in formato Flipper, su una chiavetta USB o nella cartella Download</string>
+    <string name="custom_location_usb">Chiavetta USB</string>
+    <string name="custom_location_downloads">Cartella Download</string>
+    <string name="custom_devices_category">I tuoi dispositivi</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> aggiunto. Sceglilo per ciò che il telecomando deve controllare</string>
+    <string name="custom_import_failed">Nessun codice utilizzabile dal telecomando in <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Elimina</string>
+    <string name="manual_add_title">Inserisci codici</string>
+    <string name="manual_add_summary">Protocollo, indirizzo e comando di ciascun tasto</string>
+    <string name="manual_guidance">Per un dispositivo non presente nell\'elenco. Inserisci il protocollo, poi l\'indirizzo e il comando di ciascun tasto in esadecimale, come riportati in un file IR di Flipper</string>
+    <string name="manual_name_title">Nome</string>
+    <string name="manual_name_default">Il mio dispositivo</string>
+    <string name="manual_protocol_title">Protocollo</string>
+    <string name="manual_address_title">Indirizzo</string>
+    <string name="manual_power_toggle">Accensione/spegnimento</string>
+    <string name="manual_power_on">Accendi</string>
+    <string name="manual_power_off">Spegni</string>
+    <string name="manual_volume_up">Volume su</string>
+    <string name="manual_volume_down">Volume giù</string>
+    <string name="manual_not_set">Non impostato</string>
+    <string name="manual_save">Salva</string>
+    <string name="manual_error_address">Inserisci l\'indirizzo in esadecimale</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: inserisci il comando in esadecimale</string>
+    <string name="manual_error_empty">Inserisci il comando di almeno un tasto</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (codici <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Accensione</string>
+    <string name="function_volume">Volume</string>
+    <string name="function_mute">Disattivazione audio</string>
+    <string name="function_input">Ingresso</string>
+</resources>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Пульт SHIELD</string>
+    <string name="remote_ir_title">"Настройка кнопок на пульте ДУ"</string>
+    <string name="remote_ir_unreachable">Не удалось связаться с пультом. Нажмите на нём любую кнопку и повторите попытку.</string>
+    <string name="remote_ir_sending">Отправка кодов на пульт…</string>
+    <string name="volume_control_title">Управление громкостью</string>
+    <string name="volume_control_cec_summary">SHIELD изменяет громкость телевизора или ресивера через HDMI</string>
+    <string name="volume_control_ir_title">Инфракрасный порт (ИК)</string>
+    <string name="volume_control_ir_summary">Пульт изменяет громкость с помощью ИК-сигнала. Направьте его на телевизор или ресивер</string>
+    <string name="power_infrared_title">Включать и выключать по ИК</string>
+    <string name="power_infrared_summary">Когда SHIELD выходит из спящего режима или переходит в него, пульт включает и выключает ваши устройства по ИК-сигналу в дополнение к HDMI-CEC. Оставьте его направленным на них</string>
+    <string name="power_toggle_summary">У этого устройства только один код включения и выключения. Пульт использует его, только если HDMI-CEC не может связаться с устройством</string>
+    <string name="devices_category_title">ИК-устройства</string>
+    <string name="second_power_title">Питание, второе устройство</string>
+    <string name="device_none">Нет</string>
+    <string name="test_title">Проверить</string>
+    <string name="test_volume_summary">Направьте пульт на устройство. Громкость должна увеличиться, а затем снова уменьшиться</string>
+    <string name="test_power_summary">Направьте пульт на устройство. Оно должно выключиться, а примерно через десять секунд снова включиться</string>
+    <string name="test_input_summary">Направьте пульт на телевизор. Он должен переключить вход. Чтобы вернуться в SHIELD, нажмите кнопку главного экрана</string>
+    <string name="detected_category_title">Обнаружены</string>
+    <string name="detected_summary">Подключено через HDMI</string>
+    <string name="types_category_title">По типу</string>
+    <string name="device_type_tv">Телевизор</string>
+    <string name="device_type_receiver">Ресивер</string>
+    <string name="device_type_soundbar">Саундбар</string>
+    <string name="device_type_projector">Проектор</string>
+    <string name="device_type_custom">Пользовательское</string>
+    <string name="several_sets_summary">Несколько наборов кодов: попробуйте их</string>
+    <string name="trial_intro">Попробуйте каждый набор кодов и используйте тот, на который реагирует устройство</string>
+    <string name="trial_sent">Коды <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> отправлены. Если устройство отреагировало, используйте их, если нет – попробуйте следующие</string>
+    <string name="try_title">Попробовать коды <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Использовать коды <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Ваши коды</string>
+    <string name="custom_add_title">Добавить коды</string>
+    <string name="custom_add_summary">Из файла .ir или вручную</string>
+    <string name="custom_files_category">Найденные файлы</string>
+    <string name="custom_files_none">Файлы .ir не найдены</string>
+    <string name="custom_files_hint">Скопируйте файлы .ir в формате Flipper на USB-накопитель или в папку «Загрузки»</string>
+    <string name="custom_location_usb">USB-накопитель</string>
+    <string name="custom_location_downloads">Папка «Загрузки»</string>
+    <string name="custom_devices_category">Ваши устройства</string>
+    <string name="custom_imported">Устройство «<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>» добавлено. Выберите его для того, чем должен управлять пульт</string>
+    <string name="custom_import_failed">В «<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>» нет кодов, которые может использовать пульт</string>
+    <string name="custom_delete_title">Удалить</string>
+    <string name="manual_add_title">Ввести коды</string>
+    <string name="manual_add_summary">Протокол, адрес и команда каждой кнопки</string>
+    <string name="manual_guidance">Для устройства, которого нет в списке. Введите протокол, затем адрес и команду каждой кнопки в шестнадцатеричном виде, как в ИК-файле Flipper</string>
+    <string name="manual_name_title">Название</string>
+    <string name="manual_name_default">Моё устройство</string>
+    <string name="manual_protocol_title">Протокол</string>
+    <string name="manual_address_title">Адрес</string>
+    <string name="manual_power_toggle">Вкл./выкл.</string>
+    <string name="manual_power_on">Включить</string>
+    <string name="manual_power_off">Выключить</string>
+    <string name="manual_volume_up">Громкость +</string>
+    <string name="manual_volume_down">Громкость −</string>
+    <string name="manual_not_set">Не задано</string>
+    <string name="manual_save">Сохранить</string>
+    <string name="manual_error_address">Введите адрес в шестнадцатеричном виде</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: введите команду в шестнадцатеричном виде</string>
+    <string name="manual_error_empty">Введите команду хотя бы для одной кнопки</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (коды <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Питание</string>
+    <string name="function_volume">Громкость</string>
+    <string name="function_mute">Без звука</string>
+    <string name="function_input">Вход</string>
+</resources>

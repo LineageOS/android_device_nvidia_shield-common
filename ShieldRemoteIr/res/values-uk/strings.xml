@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Пульт SHIELD</string>
+    <string name="remote_ir_title">"Налаштування кнопок дистанційного керування"</string>
+    <string name="remote_ir_unreachable">Не вдалося зв\'язатися з пультом. Натисніть на ньому будь-яку кнопку й повторіть спробу.</string>
+    <string name="remote_ir_sending">Надсилання кодів на пульт…</string>
+    <string name="volume_control_title">Керування гучністю</string>
+    <string name="volume_control_cec_summary">SHIELD змінює гучність телевізора або ресивера через HDMI</string>
+    <string name="volume_control_ir_title">Інфрачервоний порт (ІЧ)</string>
+    <string name="volume_control_ir_summary">Пульт змінює гучність за допомогою ІЧ-сигналу. Спрямуйте його на телевізор або ресивер</string>
+    <string name="power_infrared_title">Вмикати й вимикати через ІЧ</string>
+    <string name="power_infrared_summary">Коли SHIELD виходить зі сплячого режиму або переходить у нього, пульт вмикає й вимикає ваші пристрої ІЧ-сигналом на додачу до HDMI-CEC. Залиште його спрямованим на них</string>
+    <string name="power_toggle_summary">Цей пристрій має лише один код увімкнення й вимкнення. Пульт використовує його, лише якщо HDMI-CEC не може зв\'язатися з пристроєм</string>
+    <string name="devices_category_title">ІЧ-пристрої</string>
+    <string name="second_power_title">Живлення, другий пристрій</string>
+    <string name="device_none">Немає</string>
+    <string name="test_title">Перевірити</string>
+    <string name="test_volume_summary">Спрямуйте пульт на пристрій. Гучність має збільшитися, а потім знову зменшитися</string>
+    <string name="test_power_summary">Спрямуйте пульт на пристрій. Він має вимкнутися, а приблизно за десять секунд знову ввімкнутися</string>
+    <string name="test_input_summary">Спрямуйте пульт на телевізор. Він має перемкнути вхід. Щоб повернутися до SHIELD, натисніть кнопку головного екрана</string>
+    <string name="detected_category_title">Виявлено</string>
+    <string name="detected_summary">Підключено через HDMI</string>
+    <string name="types_category_title">За типом</string>
+    <string name="device_type_tv">Телевізор</string>
+    <string name="device_type_receiver">Ресивер</string>
+    <string name="device_type_soundbar">Саундбар</string>
+    <string name="device_type_projector">Проєктор</string>
+    <string name="device_type_custom">Власний</string>
+    <string name="several_sets_summary">Кілька наборів кодів: спробуйте їх</string>
+    <string name="trial_intro">Спробуйте кожен набір кодів і використовуйте той, на який реагує пристрій</string>
+    <string name="trial_sent">Коди <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> надіслано. Якщо пристрій відреагував, використовуйте їх, якщо ні – спробуйте наступні</string>
+    <string name="try_title">Спробувати коди <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Використовувати коди <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Ваші коди</string>
+    <string name="custom_add_title">Додати коди</string>
+    <string name="custom_add_summary">З файлу .ir або вручну</string>
+    <string name="custom_files_category">Знайдені файли</string>
+    <string name="custom_files_none">Файли .ir не знайдено</string>
+    <string name="custom_files_hint">Скопіюйте файли .ir у форматі Flipper на USB-накопичувач або в папку «Завантаження»</string>
+    <string name="custom_location_usb">USB-накопичувач</string>
+    <string name="custom_location_downloads">Папка «Завантаження»</string>
+    <string name="custom_devices_category">Ваші пристрої</string>
+    <string name="custom_imported">Пристрій «<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>» додано. Виберіть його для того, чим має керувати пульт</string>
+    <string name="custom_import_failed">У «<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>» немає кодів, які може використати пульт</string>
+    <string name="custom_delete_title">Видалити</string>
+    <string name="manual_add_title">Ввести коди</string>
+    <string name="manual_add_summary">Протокол, адреса й команда кожної кнопки</string>
+    <string name="manual_guidance">Для пристрою, якого немає в списку. Введіть протокол, а потім адресу й команду кожної кнопки в шістнадцятковому вигляді, як у ІЧ-файлі Flipper</string>
+    <string name="manual_name_title">Назва</string>
+    <string name="manual_name_default">Мій пристрій</string>
+    <string name="manual_protocol_title">Протокол</string>
+    <string name="manual_address_title">Адреса</string>
+    <string name="manual_power_toggle">Увімк./вимк.</string>
+    <string name="manual_power_on">Увімкнути</string>
+    <string name="manual_power_off">Вимкнути</string>
+    <string name="manual_volume_up">Гучність +</string>
+    <string name="manual_volume_down">Гучність −</string>
+    <string name="manual_not_set">Не вказано</string>
+    <string name="manual_save">Зберегти</string>
+    <string name="manual_error_address">Введіть адресу в шістнадцятковому вигляді</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: введіть команду в шістнадцятковому вигляді</string>
+    <string name="manual_error_empty">Введіть команду принаймні для однієї кнопки</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (коди <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Живлення</string>
+    <string name="function_volume">Гучність</string>
+    <string name="function_mute">Без звуку</string>
+    <string name="function_input">Вхід</string>
+</resources>

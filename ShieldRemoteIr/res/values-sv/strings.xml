@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD-fjärrkontroll</string>
+    <string name="remote_ir_title">"Konfigurera fjärrkontrollsknappar"</string>
+    <string name="remote_ir_unreachable">Det gick inte att nå fjärrkontrollen. Tryck på valfri knapp på den och försök igen.</string>
+    <string name="remote_ir_sending">Skickar koderna till fjärrkontrollen…</string>
+    <string name="volume_control_title">Volymkontroll</string>
+    <string name="volume_control_cec_summary">SHIELD ändrar volymen på din tv eller receiver via HDMI</string>
+    <string name="volume_control_ir_title">Infrarött (IR)</string>
+    <string name="volume_control_ir_summary">Fjärrkontrollen ändrar volymen med infrarött. Rikta den mot din tv eller receiver</string>
+    <string name="power_infrared_title">Slå på och av med infrarött</string>
+    <string name="power_infrared_summary">När SHIELD vaknar eller går i viloläge slår fjärrkontrollen på och av dina enheter med infrarött, utöver HDMI-CEC. Låt den vara riktad mot dem</string>
+    <string name="power_toggle_summary">Den här enheten har bara en kod för på/av. Fjärrkontrollen använder den bara om HDMI-CEC inte når enheten</string>
+    <string name="devices_category_title">Infraröda enheter</string>
+    <string name="second_power_title">Ström, andra enheten</string>
+    <string name="device_none">Ingen</string>
+    <string name="test_title">Testa</string>
+    <string name="test_volume_summary">Rikta fjärrkontrollen mot enheten. Volymen bör höjas och sedan sänkas igen</string>
+    <string name="test_power_summary">Rikta fjärrkontrollen mot enheten. Den bör stängas av och sättas på igen efter ungefär tio sekunder</string>
+    <string name="test_input_summary">Rikta fjärrkontrollen mot tv:n. Den bör byta ingång. Tryck på Start för att gå tillbaka till SHIELD</string>
+    <string name="detected_category_title">Upptäckta</string>
+    <string name="detected_summary">Ansluten via HDMI</string>
+    <string name="types_category_title">Efter typ</string>
+    <string name="device_type_tv">Tv</string>
+    <string name="device_type_receiver">Receiver</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Projektor</string>
+    <string name="device_type_custom">Egen</string>
+    <string name="several_sets_summary">Flera koduppsättningar: testa dem</string>
+    <string name="trial_intro">Testa varje koduppsättning och använd den som enheten svarar på</string>
+    <string name="trial_sent">Koder <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> har skickats. Om enheten reagerade, använd dem; annars testar du nästa</string>
+    <string name="try_title">Testa koder <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Använd koder <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Dina koder</string>
+    <string name="custom_add_title">Lägg till koder</string>
+    <string name="custom_add_summary">Från en .ir-fil eller manuellt</string>
+    <string name="custom_files_category">Hittade filer</string>
+    <string name="custom_files_none">Ingen .ir-fil hittades</string>
+    <string name="custom_files_hint">Kopiera .ir-filer i Flipper-format till ett USB-minne eller till mappen Nedladdningar</string>
+    <string name="custom_location_usb">USB-minne</string>
+    <string name="custom_location_downloads">Mappen Nedladdningar</string>
+    <string name="custom_devices_category">Dina enheter</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> har lagts till. Välj den för det som fjärrkontrollen ska styra</string>
+    <string name="custom_import_failed">Ingen kod som fjärrkontrollen kan använda i <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Ta bort</string>
+    <string name="manual_add_title">Ange koder</string>
+    <string name="manual_add_summary">Protokoll, adress och kommando för varje knapp</string>
+    <string name="manual_guidance">För en enhet som inte finns i listan. Ange protokollet och sedan adressen och kommandot för varje knapp i hexadecimal form, som i en IR-fil för Flipper</string>
+    <string name="manual_name_title">Namn</string>
+    <string name="manual_name_default">Min enhet</string>
+    <string name="manual_protocol_title">Protokoll</string>
+    <string name="manual_address_title">Adress</string>
+    <string name="manual_power_toggle">På/av</string>
+    <string name="manual_power_on">Slå på</string>
+    <string name="manual_power_off">Stäng av</string>
+    <string name="manual_volume_up">Höj volymen</string>
+    <string name="manual_volume_down">Sänk volymen</string>
+    <string name="manual_not_set">Inte inställd</string>
+    <string name="manual_save">Spara</string>
+    <string name="manual_error_address">Ange adressen i hexadecimal form</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: ange kommandot i hexadecimal form</string>
+    <string name="manual_error_empty">Ange kommandot för minst en knapp</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (koder <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Ström</string>
+    <string name="function_volume">Volym</string>
+    <string name="function_mute">Ljud av</string>
+    <string name="function_input">Ingång</string>
+</resources>

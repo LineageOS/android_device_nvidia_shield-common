@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Дистанционно SHIELD</string>
+    <string name="remote_ir_title">"Настройване на бутоните на дистанционното управление"</string>
+    <string name="remote_ir_unreachable">Няма връзка с дистанционното. Натиснете някой от бутоните му и опитайте отново.</string>
+    <string name="remote_ir_sending">Кодовете се изпращат към дистанционното…</string>
+    <string name="volume_control_title">Управление на силата на звука</string>
+    <string name="volume_control_cec_summary">SHIELD променя силата на звука на телевизора или ресийвъра през HDMI</string>
+    <string name="volume_control_ir_title">Инфрачервено (IR)</string>
+    <string name="volume_control_ir_summary">Дистанционното променя силата на звука с инфрачервен сигнал. Насочете го към телевизора или ресийвъра</string>
+    <string name="power_infrared_title">Включване и изключване с инфрачервен сигнал</string>
+    <string name="power_infrared_summary">Когато SHIELD се събуди или премине в режим на сън, дистанционното включва и изключва устройствата ви с инфрачервен сигнал в допълнение към HDMI-CEC. Оставете го насочено към тях</string>
+    <string name="power_toggle_summary">Това устройство има само един код за включване/изключване. Дистанционното го използва само ако HDMI-CEC не може да достигне до устройството</string>
+    <string name="devices_category_title">Инфрачервени устройства</string>
+    <string name="second_power_title">Захранване, второ устройство</string>
+    <string name="device_none">Няма</string>
+    <string name="test_title">Тест</string>
+    <string name="test_volume_summary">Насочете дистанционното към устройството. Силата на звука трябва да се увеличи, а след това да намалее</string>
+    <string name="test_power_summary">Насочете дистанционното към устройството. То трябва да се изключи и да се включи отново след около десет секунди</string>
+    <string name="test_input_summary">Насочете дистанционното към телевизора. Той трябва да смени входа. Натиснете „Начало“, за да се върнете в SHIELD</string>
+    <string name="detected_category_title">Открити</string>
+    <string name="detected_summary">Свързано през HDMI</string>
+    <string name="types_category_title">По тип</string>
+    <string name="device_type_tv">Телевизор</string>
+    <string name="device_type_receiver">Ресийвър</string>
+    <string name="device_type_soundbar">Саундбар</string>
+    <string name="device_type_projector">Проектор</string>
+    <string name="device_type_custom">Персонализирано</string>
+    <string name="several_sets_summary">Няколко набора кодове: изпробвайте ги</string>
+    <string name="trial_intro">Изпробвайте всеки набор кодове и използвайте този, на който устройството реагира</string>
+    <string name="trial_sent">Кодовете <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> са изпратени. Ако устройството реагира, използвайте ги; в противен случай изпробвайте следващите</string>
+    <string name="try_title">Изпробване на кодовете <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Използване на кодовете <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="custom_category_title">Вашите кодове</string>
+    <string name="custom_add_title">Добавяне на кодове</string>
+    <string name="custom_add_summary">От файл .ir или ръчно</string>
+    <string name="custom_files_category">Намерени файлове</string>
+    <string name="custom_files_none">Не е намерен файл .ir</string>
+    <string name="custom_files_hint">Копирайте файлове .ir във формат Flipper на USB устройство или в папката „Изтегляния“</string>
+    <string name="custom_location_usb">USB устройство</string>
+    <string name="custom_location_downloads">Папка „Изтегляния“</string>
+    <string name="custom_devices_category">Вашите устройства</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> е добавено. Изберете го за това, което дистанционното трябва да управлява</string>
+    <string name="custom_import_failed">В <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> няма код, който дистанционното може да използва</string>
+    <string name="custom_delete_title">Изтриване</string>
+    <string name="manual_add_title">Въвеждане на кодове</string>
+    <string name="manual_add_summary">Протоколът, адресът и командата на всеки бутон</string>
+    <string name="manual_guidance">За устройство, което не е в списъка. Въведете протокола, след това адреса и командата на всеки бутон в шестнадесетичен вид, както са записани във файл IR за Flipper</string>
+    <string name="manual_name_title">Име</string>
+    <string name="manual_name_default">Моето устройство</string>
+    <string name="manual_protocol_title">Протокол</string>
+    <string name="manual_address_title">Адрес</string>
+    <string name="manual_power_toggle">Включване/изключване</string>
+    <string name="manual_power_on">Включване</string>
+    <string name="manual_power_off">Изключване</string>
+    <string name="manual_volume_up">Увеличаване на звука</string>
+    <string name="manual_volume_down">Намаляване на звука</string>
+    <string name="manual_not_set">Не е зададено</string>
+    <string name="manual_save">Запазване</string>
+    <string name="manual_error_address">Въведете адреса в шестнадесетичен вид</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: въведете командата в шестнадесетичен вид</string>
+    <string name="manual_error_empty">Въведете командата на поне един бутон</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (кодове <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Захранване</string>
+    <string name="function_volume">Сила на звука</string>
+    <string name="function_mute">Без звук</string>
+    <string name="function_input">Вход</string>
+</resources>

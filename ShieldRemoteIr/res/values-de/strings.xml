@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD-Fernbedienung</string>
+    <string name="remote_ir_title">"Tasten der Fernbedienung einrichten"</string>
+    <string name="remote_ir_unreachable">Die Fernbedienung ist nicht erreichbar. Drücke eine beliebige Taste darauf und versuche es dann noch einmal.</string>
+    <string name="remote_ir_sending">Codes werden an die Fernbedienung gesendet…</string>
+    <string name="volume_control_title">Lautstärkeregelung</string>
+    <string name="volume_control_cec_summary">Das SHIELD ändert die Lautstärke deines Fernsehers oder Receivers über HDMI</string>
+    <string name="volume_control_ir_title">Infrarot (IR)</string>
+    <string name="volume_control_ir_summary">Die Fernbedienung ändert die Lautstärke per Infrarot. Richte sie auf deinen Fernseher oder Receiver</string>
+    <string name="power_infrared_title">Per Infrarot ein- und ausschalten</string>
+    <string name="power_infrared_summary">Wenn das SHIELD aufwacht oder in den Ruhemodus wechselt, schaltet die Fernbedienung deine Geräte zusätzlich zu HDMI-CEC per Infrarot ein und aus. Lass sie auf die Geräte gerichtet</string>
+    <string name="power_toggle_summary">Dieses Gerät hat nur einen Ein/Aus-Code. Die Fernbedienung verwendet ihn nur, wenn HDMI-CEC das Gerät nicht erreicht</string>
+    <string name="devices_category_title">Infrarotgeräte</string>
+    <string name="second_power_title">Ein/Aus, zweites Gerät</string>
+    <string name="device_none">Keines</string>
+    <string name="test_title">Testen</string>
+    <string name="test_volume_summary">Richte die Fernbedienung auf dein Gerät. Die Lautstärke sollte steigen und dann wieder sinken</string>
+    <string name="test_power_summary">Richte die Fernbedienung auf dein Gerät. Es sollte sich ausschalten und nach etwa zehn Sekunden wieder einschalten</string>
+    <string name="test_input_summary">Richte die Fernbedienung auf deinen Fernseher. Er sollte den Eingang wechseln. Drücke die Startbildschirmtaste, um zum SHIELD zurückzukehren</string>
+    <string name="detected_category_title">Erkannt</string>
+    <string name="detected_summary">Über HDMI verbunden</string>
+    <string name="types_category_title">Nach Typ</string>
+    <string name="device_type_tv">Fernseher</string>
+    <string name="device_type_receiver">Receiver</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Projektor</string>
+    <string name="device_type_custom">Eigene</string>
+    <string name="several_sets_summary">Mehrere Codesätze: probiere sie aus</string>
+    <string name="trial_intro">Probiere jeden Codesatz aus und verwende den, auf den dein Gerät reagiert</string>
+    <string name="trial_sent">Codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> gesendet. Wenn dein Gerät reagiert hat, verwende sie; probiere sonst die nächsten aus</string>
+    <string name="try_title">Codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> ausprobieren</string>
+    <string name="use_title">Codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> verwenden</string>
+    <string name="custom_category_title">Deine Codes</string>
+    <string name="custom_add_title">Codes hinzufügen</string>
+    <string name="custom_add_summary">Aus einer .ir-Datei oder von Hand</string>
+    <string name="custom_files_category">Gefundene Dateien</string>
+    <string name="custom_files_none">Keine .ir-Datei gefunden</string>
+    <string name="custom_files_hint">Kopiere .ir-Dateien im Flipper-Format auf einen USB-Stick oder in den Ordner „Download“</string>
+    <string name="custom_location_usb">USB-Stick</string>
+    <string name="custom_location_downloads">Ordner „Download“</string>
+    <string name="custom_devices_category">Deine Geräte</string>
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> hinzugefügt. Wähle es für das aus, was die Fernbedienung steuern soll</string>
+    <string name="custom_import_failed">Kein für die Fernbedienung nutzbarer Code in <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <string name="custom_delete_title">Löschen</string>
+    <string name="manual_add_title">Codes eingeben</string>
+    <string name="manual_add_summary">Protokoll, Adresse und Befehl jeder Taste</string>
+    <string name="manual_guidance">Für ein Gerät, das nicht in der Liste steht. Gib das Protokoll ein, dann die Adresse und den Befehl jeder Taste in Hexadezimal, wie in einer Flipper-IR-Datei</string>
+    <string name="manual_name_title">Name</string>
+    <string name="manual_name_default">Mein Gerät</string>
+    <string name="manual_protocol_title">Protokoll</string>
+    <string name="manual_address_title">Adresse</string>
+    <string name="manual_power_toggle">Ein/Aus</string>
+    <string name="manual_power_on">Einschalten</string>
+    <string name="manual_power_off">Ausschalten</string>
+    <string name="manual_volume_up">Lauter</string>
+    <string name="manual_volume_down">Leiser</string>
+    <string name="manual_not_set">Nicht festgelegt</string>
+    <string name="manual_save">Speichern</string>
+    <string name="manual_error_address">Gib die Adresse in Hexadezimal ein</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: Gib den Befehl in Hexadezimal ein</string>
+    <string name="manual_error_empty">Gib den Befehl mindestens einer Taste ein</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (Codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+    <string name="function_power">Ein/Aus</string>
+    <string name="function_volume">Lautstärke</string>
+    <string name="function_mute">Stummschaltung</string>
+    <string name="function_input">Eingang</string>
+</resources>

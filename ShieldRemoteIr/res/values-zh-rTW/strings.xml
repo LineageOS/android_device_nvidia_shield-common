@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">SHIELD 遙控器</string>
+    <string name="remote_ir_title">"設定遙控器按鈕"</string>
+    <string name="remote_ir_unreachable">無法連線到遙控器。請按遙控器上的任一按鈕，然後再試一次。</string>
+    <string name="remote_ir_sending">正在將代碼傳送到遙控器…</string>
+    <string name="volume_control_title">音量控制</string>
+    <string name="volume_control_cec_summary">SHIELD 透過 HDMI 調整電視或擴大機的音量</string>
+    <string name="volume_control_ir_title">紅外線 (IR)</string>
+    <string name="volume_control_ir_summary">遙控器透過紅外線調整音量。請將遙控器對準電視或擴大機</string>
+    <string name="power_infrared_title">透過紅外線開關機</string>
+    <string name="power_infrared_summary">當 SHIELD 喚醒或進入休眠時，遙控器會在 HDMI-CEC 之外，再透過紅外線開啟或關閉你的裝置。請讓遙控器對準這些裝置</string>
+    <string name="power_toggle_summary">這部裝置只有一個開關機共用代碼。只有在 HDMI-CEC 無法連到裝置時，遙控器才會使用這個代碼</string>
+    <string name="devices_category_title">紅外線裝置</string>
+    <string name="second_power_title">電源（第二部裝置）</string>
+    <string name="device_none">無</string>
+    <string name="test_title">測試</string>
+    <string name="test_volume_summary">請將遙控器對準你的裝置。裝置音量應該會先調高，再調回原本的音量</string>
+    <string name="test_power_summary">請將遙控器對準你的裝置。裝置應該會先關閉，約 10 秒後重新開啟</string>
+    <string name="test_input_summary">請將遙控器對準電視。電視應該會切換輸入來源。按下主畫面按鈕即可返回 SHIELD</string>
+    <string name="detected_category_title">已偵測到</string>
+    <string name="detected_summary">已透過 HDMI 連線</string>
+    <string name="types_category_title">依類型</string>
+    <string name="device_type_tv">電視</string>
+    <string name="device_type_receiver">擴大機</string>
+    <string name="device_type_soundbar">聲霸</string>
+    <string name="device_type_projector">投影機</string>
+    <string name="device_type_custom">自訂</string>
+    <string name="several_sets_summary">多組代碼：請逐一試用</string>
+    <string name="trial_intro">請試用每組代碼，並使用裝置有反應的那一組</string>
+    <string name="trial_sent">已傳送第 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> 組代碼。如果裝置有反應，請使用這組代碼；否則請試用下一組</string>
+    <string name="try_title">試用第 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> 組代碼</string>
+    <string name="use_title">使用第 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> 組代碼</string>
+    <string name="custom_category_title">我的代碼</string>
+    <string name="custom_add_title">新增代碼</string>
+    <string name="custom_add_summary">透過 .ir 檔案新增或手動新增</string>
+    <string name="custom_files_category">找到的檔案</string>
+    <string name="custom_files_none">找不到 .ir 檔案</string>
+    <string name="custom_files_hint">請將 Flipper 格式的 .ir 檔案複製到 USB 隨身碟或「下載」資料夾</string>
+    <string name="custom_location_usb">USB 隨身碟</string>
+    <string name="custom_location_downloads">「下載」資料夾</string>
+    <string name="custom_devices_category">我的裝置</string>
+    <string name="custom_imported">已新增「<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>」。請為遙控器要控制的功能選擇這部裝置</string>
+    <string name="custom_import_failed">「<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>」中沒有遙控器可用的代碼</string>
+    <string name="custom_delete_title">刪除</string>
+    <string name="manual_add_title">輸入代碼</string>
+    <string name="manual_add_summary">每個按鈕的通訊協定、位址和指令</string>
+    <string name="manual_guidance">適用於清單中沒有的裝置。請輸入通訊協定，然後依照 Flipper IR 檔案中的寫法，以十六進位輸入每個按鈕的位址和指令</string>
+    <string name="manual_name_title">名稱</string>
+    <string name="manual_name_default">我的裝置</string>
+    <string name="manual_protocol_title">通訊協定</string>
+    <string name="manual_address_title">位址</string>
+    <string name="manual_power_toggle">開關機</string>
+    <string name="manual_power_on">開機</string>
+    <string name="manual_power_off">關機</string>
+    <string name="manual_volume_up">調高音量</string>
+    <string name="manual_volume_down">調低音量</string>
+    <string name="manual_not_set">未設定</string>
+    <string name="manual_save">儲存</string>
+    <string name="manual_error_address">請以十六進位輸入位址</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>：請以十六進位輸入指令</string>
+    <string name="manual_error_empty">請至少輸入一個按鈕的指令</string>
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>（代碼 <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>）</string>
+    <string name="function_power">電源</string>
+    <string name="function_volume">音量</string>
+    <string name="function_mute">靜音</string>
+    <string name="function_input">輸入來源</string>
+</resources>
