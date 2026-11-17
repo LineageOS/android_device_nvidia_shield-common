@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Name of the app, only seen in the list of system apps. [CHAR LIMIT=30] -->
+    <string name="app_name">SHIELD Remote</string>
+
+    <!-- Title of the page for the infrared functions of the remote. [CHAR LIMIT=40] -->
+    <string name="remote_ir_title">Set up remote buttons</string>
+    <!-- Shown under a page title when the last change could not be sent to the remote. [CHAR LIMIT=120] -->
+    <string name="remote_ir_unreachable">Couldn\'t reach the remote. Press any button on it, then try again.</string>
+    <!-- Shown under a page title while infrared codes are being sent to the remote. [CHAR LIMIT=80] -->
+    <string name="remote_ir_sending">Sending the codes to the remote…</string>
+
+    <!-- Category for choosing what the volume buttons of the remote act through. [CHAR LIMIT=30] -->
+    <string name="volume_control_title">Volume control</string>
+    <!-- Volume is changed by the SHIELD over the HDMI cable. [CHAR LIMIT=40] -->
+    <string name="volume_control_cec_title">HDMI-CEC</string>
+    <string name="volume_control_cec_summary">The SHIELD changes the volume of your TV or receiver over HDMI</string>
+    <!-- Volume is changed by the remote with its infrared emitter. [CHAR LIMIT=40] -->
+    <string name="volume_control_ir_title">Infrared (IR)</string>
+    <string name="volume_control_ir_summary">The remote changes the volume with infrared. Point it at your TV or receiver</string>
+
+    <!-- Switch: the remote also turns the devices on and off with infrared. [CHAR LIMIT=40] -->
+    <string name="power_infrared_title">Power on and off with infrared</string>
+    <string name="power_infrared_summary">When the SHIELD wakes up or goes to sleep, the remote turns your devices on and off with infrared, along with HDMI-CEC. Leave it pointed at them</string>
+    <!-- Shown for a device that only has one code to turn it both on and off. [CHAR LIMIT=160] -->
+    <string name="power_toggle_summary">This device has a single on/off code. The remote only uses it if HDMI-CEC cannot reach the device</string>
+
+    <!-- Category for the devices the remote controls with infrared, one row for each thing it
+         can do: volume, power, power of a second device, input. [CHAR LIMIT=30] -->
+    <string name="devices_category_title">Infrared devices</string>
+    <!-- Power of a second device, such as a receiver that is turned on along with the TV. [CHAR LIMIT=40] -->
+    <string name="second_power_title">Power, second device</string>
+    <!-- Choice of having no device for something the remote can do with infrared. [CHAR LIMIT=40] -->
+    <string name="device_none">None</string>
+    <!-- Row that makes the remote send test codes to the device chosen for a role. [CHAR LIMIT=40] -->
+    <string name="test_title">Test</string>
+    <!-- What the user should see during the test, for the volume, the power and the input. [CHAR LIMIT=160] -->
+    <string name="test_volume_summary">Point the remote at your device. Its volume should go up, then back down</string>
+    <string name="test_power_summary">Point the remote at your device. It should turn off, then back on after about ten seconds</string>
+    <string name="test_input_summary">Point the remote at your TV. It should switch input. Press Home to come back to the SHIELD</string>
+
+    <!-- Category listing the devices recognised on the HDMI connection. [CHAR LIMIT=30] -->
+    <string name="detected_category_title">Detected</string>
+    <!-- Shown under a detected device that does not announce a name. [CHAR LIMIT=40] -->
+    <string name="detected_summary">Connected over HDMI</string>
+    <!-- Category listing the kinds of devices, to pick a brand by hand. [CHAR LIMIT=30] -->
+    <string name="types_category_title">By type</string>
+
+    <!-- Kinds of devices the remote can control. [CHAR LIMIT=30] -->
+    <string name="device_type_tv">TV</string>
+    <string name="device_type_receiver">Receiver</string>
+    <string name="device_type_soundbar">Soundbar</string>
+    <string name="device_type_projector">Projector</string>
+    <!-- Kind of a device whose codes the user added. [CHAR LIMIT=30] -->
+    <string name="device_type_custom">Custom</string>
+
+    <!-- Under a brand that has several sets of codes, before one is chosen. [CHAR LIMIT=60] -->
+    <string name="several_sets_summary">Several sets of codes: try them</string>
+    <!-- Under the title of the page to try the sets of codes of a brand. [CHAR LIMIT=120] -->
+    <string name="trial_intro">Try each set of codes, and use the one your device responds to</string>
+    <!-- Under the same title, once a set of codes has been tried; the number of the set. [CHAR LIMIT=120] -->
+    <string name="trial_sent">Codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g> sent. If your device responded, use them; otherwise, try the next ones</string>
+    <!-- Rows of that page, with the number of the set of codes. [CHAR LIMIT=40] -->
+    <string name="try_title">Try codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <string name="use_title">Use codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$d</xliff:g></string>
+    <!-- Codes the user adds for a device that is not in the list: category, and row to add them. [CHAR LIMIT=40] -->
+    <string name="custom_category_title">Your codes</string>
+    <string name="custom_add_title">Add codes</string>
+    <string name="custom_add_summary">From a .ir file, or by hand</string>
+    <!-- Category listing the .ir files found, which can be imported. [CHAR LIMIT=30] -->
+    <string name="custom_files_category">Files found</string>
+    <string name="custom_files_none">No .ir file found</string>
+    <string name="custom_files_hint">Copy .ir files, in the Flipper format, to a USB drive or to the Download folder</string>
+    <!-- Where a .ir file was found. [CHAR LIMIT=30] -->
+    <string name="custom_location_usb">USB drive</string>
+    <string name="custom_location_downloads">Download folder</string>
+    <!-- Category listing the devices the user added. [CHAR LIMIT=30] -->
+    <string name="custom_devices_category">Your devices</string>
+    <!-- After importing a file: the name of the device it was added as. [CHAR LIMIT=120] -->
+    <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> added. Choose it for what the remote should control</string>
+    <string name="custom_import_failed">No code the remote can use in <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <!-- Row, and title of the form, to enter codes by hand. [CHAR LIMIT=40] -->
+    <string name="manual_add_title">Enter codes</string>
+    <string name="manual_add_summary">The protocol, address and command of each button</string>
+    <!-- Explanation at the side of the form. [CHAR LIMIT=300] -->
+    <string name="manual_guidance">For a device that is not in the list. Enter the protocol, then the address and the command of each button in hexadecimal, as written in a Flipper IR file</string>
+    <!-- Rows of the form. [CHAR LIMIT=40] -->
+    <string name="manual_name_title">Name</string>
+    <string name="manual_name_default">My device</string>
+    <string name="manual_protocol_title">Protocol</string>
+    <string name="manual_address_title">Address</string>
+    <string name="manual_power_toggle">Power on/off</string>
+    <string name="manual_power_on">Power on</string>
+    <string name="manual_power_off">Power off</string>
+    <string name="manual_volume_up">Volume up</string>
+    <string name="manual_volume_down">Volume down</string>
+    <!-- Under a row of the form that has not been filled in. [CHAR LIMIT=40] -->
+    <string name="manual_not_set">Not set</string>
+    <!-- Button that saves the codes entered. [CHAR LIMIT=30] -->
+    <string name="manual_save">Save</string>
+    <!-- Errors shown when saving. [CHAR LIMIT=100] -->
+    <string name="manual_error_address">Enter the address in hexadecimal</string>
+    <string name="manual_error_command"><xliff:g id="button" example="Volume up" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>: enter the command in hexadecimal</string>
+    <string name="manual_error_empty">Enter the command of at least one button</string>
+    <!-- Row that deletes a device the user added. [CHAR LIMIT=30] -->
+    <string name="custom_delete_title">Delete</string>
+
+    <!-- A brand that has several sets of codes: brand name, then the number of the set. [CHAR LIMIT=40] -->
+    <string name="code_set_title"><xliff:g id="brand" example="Philips" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> (codes <xliff:g id="number" example="2" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%2$d</xliff:g>)</string>
+
+    <!-- What the remote can do on a device. Listed for each set of codes, and used as the name
+         of the rows and pages where the device for each is chosen. [CHAR LIMIT=20] -->
+    <string name="function_power">Power</string>
+    <string name="function_volume">Volume</string>
+    <string name="function_mute">Mute</string>
+    <string name="function_input">Input</string>
+</resources>

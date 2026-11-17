@@ -1,0 +1,67 @@
+//
+// SPDX-FileCopyrightText: 2026 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "ShieldRemoteIr",
+
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+
+    static_libs: [
+        "TvSliceLib",
+        "androidx.leanback_leanback",
+    ],
+
+    platform_apis: true,
+    // The platform signature lets it read why the system went to sleep (DEVICE_POWER).
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+
+    required: [
+        "default-permissions_org.lineageos.shieldremote",
+        "privapp-permissions_org.lineageos.shieldremote",
+    ],
+}
+
+// The infrared code: protocols, code format, checksum and the bundled tables.
+// Run with: atest --host ShieldRemoteIrTests
+java_test_host {
+    name: "ShieldRemoteIrTests",
+    srcs: [
+        "src/org/lineageos/shieldremote/ir/*.java",
+        "tests/src/**/*.java",
+    ],
+    java_resource_dirs: ["res/raw"],
+    static_libs: ["junit"],
+    test_options: {
+        unit_test: true,
+    },
+}
+
+prebuilt_etc {
+    name: "privapp-permissions_org.lineageos.shieldremote",
+    src: "permissions/privapp-permissions_org.lineageos.shieldremote.xml",
+    filename_from_src: true,
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "default-permissions_org.lineageos.shieldremote",
+    src: "permissions/default-permissions_org.lineageos.shieldremote.xml",
+    filename_from_src: true,
+    sub_dir: "default-permissions",
+    system_ext_specific: true,
+}
+
+// Points the "Set up remote buttons" entry of TvSettings at this app.
+runtime_resource_overlay {
+    name: "ShieldRemoteIrTvSettingsOverlay",
+    manifest: "overlay/TvSettings/AndroidManifest.xml",
+    resource_dirs: ["overlay/TvSettings/res"],
+    sdk_version: "current",
+    vendor: true,
+}

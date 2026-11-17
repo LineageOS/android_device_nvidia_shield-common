@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.lineageos.shieldremote">
+
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.HDMI_CEC" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- To read .ir files the user puts on a USB drive or in the download folder. -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <!-- To tell the user putting the system to sleep from it falling asleep on its own. -->
+    <uses-permission android:name="android.permission.DEVICE_POWER" />
+
+    <!-- Persistent: going to sleep, waking up and remotes connecting can only be followed by a
+         running process. -->
+    <application
+        android:name=".RemoteIrApplication"
+        android:label="@string/app_name"
+        android:persistent="true">
+
+        <!-- The settings pages shown by TvSettings under "Remotes & accessories". -->
+        <provider
+            android:name=".RemoteIrSliceProvider"
+            android:authorities="org.lineageos.shieldremote.slices"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.app.slice.category.SLICE" />
+            </intent-filter>
+        </provider>
+
+        <receiver
+            android:name=".RemoteIrReceiver"
+            android:exported="false" />
+
+        <!-- The form to enter codes by hand, opened from the settings pages. -->
+        <activity
+            android:name=".CustomCodesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Leanback.GuidedStep" />
+
+    </application>
+</manifest>

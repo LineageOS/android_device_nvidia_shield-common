@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Uri to be overlaid by partner to show remote control infrared settings. -->
+    <string name="bluetooth_ir_entry_slice_uri" translatable="false">content://org.lineageos.shieldremote.slices/ir</string>
+</resources>

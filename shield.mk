@@ -29,6 +29,11 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     keylayout_data_shield
 
+# Infrared remote
+PRODUCT_PACKAGES += \
+    ShieldRemoteIr \
+    ShieldRemoteIrTvSettingsOverlay
+
 # Shield Specific Permission files
 PRODUCT_PACKAGES += \
     com.nvidia.shield.xml \
