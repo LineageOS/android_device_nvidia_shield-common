@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> hinzugefügt. Wähle es für das aus, was die Fernbedienung steuern soll</string>
     <string name="custom_import_failed">Kein für die Fernbedienung nutzbarer Code in <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
     <string name="custom_delete_title">Löschen</string>
+    <string name="menu_button_category">Menütaste ≡</string>
+    <string name="menu_button_summary">Was die Menütaste ≡ der Fernbedienung tut</string>
+    <string name="menu_gesture_press">Drücken</string>
+    <string name="menu_gesture_long_press">Gedrückt halten</string>
+    <string name="menu_gesture_double_press">Zweimal drücken</string>
+    <string name="menu_action_default">Standard</string>
+    <string name="menu_action_input">Eingang wechseln</string>
+    <string name="menu_action_mute">Stummschalten</string>
+    <string name="menu_action_default_summary">Was das System mit der Taste tut</string>
+    <string name="menu_action_input_summary">Die Fernbedienung sendet den Eingangscode des für den Eingang gewählten Geräts</string>
+    <string name="menu_action_input_missing">Wähle zuerst ein Gerät für den Eingang aus</string>
+    <string name="menu_action_mute_summary">Bei Lautstärke per Infrarot sendet die Fernbedienung den Stummschaltcode, sonst schaltet das System den Ton stumm</string>
     <string name="manual_add_title">Codes eingeben</string>
     <string name="manual_add_summary">Protokoll, Adresse und Befehl jeder Taste</string>
     <string name="manual_guidance">Für ein Gerät, das nicht in der Liste steht. Gib das Protokoll ein, dann die Adresse und den Befehl jeder Taste in Hexadezimal, wie in einer Flipper-IR-Datei</string>

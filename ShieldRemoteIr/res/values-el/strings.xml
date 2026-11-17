@@ -47,6 +47,18 @@
     <string name="custom_imported">Προστέθηκε το <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>. Επιλέξτε το για ό,τι πρέπει να ελέγχει το τηλεχειριστήριο</string>
     <string name="custom_import_failed">Δεν υπάρχει κωδικός που μπορεί να χρησιμοποιήσει το τηλεχειριστήριο στο <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
     <string name="custom_delete_title">Διαγραφή</string>
+    <string name="menu_button_category">Κουμπί μενού ≡</string>
+    <string name="menu_button_summary">Τι κάνει το κουμπί μενού ≡ του τηλεχειριστηρίου</string>
+    <string name="menu_gesture_press">Πάτημα</string>
+    <string name="menu_gesture_long_press">Παρατεταμένο πάτημα</string>
+    <string name="menu_gesture_double_press">Διπλό πάτημα</string>
+    <string name="menu_action_default">Προεπιλογή</string>
+    <string name="menu_action_input">Αλλαγή εισόδου</string>
+    <string name="menu_action_mute">Σίγαση</string>
+    <string name="menu_action_default_summary">Ό,τι κάνει το σύστημα με το κουμπί</string>
+    <string name="menu_action_input_summary">Το τηλεχειριστήριο στέλνει τον κωδικό εισόδου της συσκευής που επιλέχθηκε για την είσοδο</string>
+    <string name="menu_action_input_missing">Επιλέξτε πρώτα μια συσκευή για την είσοδο</string>
+    <string name="menu_action_mute_summary">Με την ένταση μέσω υπερύθρων, το τηλεχειριστήριο στέλνει τον κωδικό σίγασης· διαφορετικά το σύστημα κάνει σίγαση του ήχου</string>
     <string name="manual_add_title">Εισαγωγή κωδικών</string>
     <string name="manual_add_summary">Το πρωτόκολλο, η διεύθυνση και η εντολή κάθε κουμπιού</string>
     <string name="manual_guidance">Για συσκευή που δεν υπάρχει στη λίστα. Εισαγάγετε το πρωτόκολλο και, στη συνέχεια, τη διεύθυνση και την εντολή κάθε κουμπιού σε δεκαεξαδική μορφή, όπως εμφανίζονται σε αρχείο IR του Flipper</string>

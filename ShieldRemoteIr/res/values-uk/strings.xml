@@ -47,6 +47,18 @@
     <string name="custom_imported">Пристрій «<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>» додано. Виберіть його для того, чим має керувати пульт</string>
     <string name="custom_import_failed">У «<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>» немає кодів, які може використати пульт</string>
     <string name="custom_delete_title">Видалити</string>
+    <string name="menu_button_category">Кнопка меню ≡</string>
+    <string name="menu_button_summary">Дія кнопки меню ≡ на пульті</string>
+    <string name="menu_gesture_press">Натискання</string>
+    <string name="menu_gesture_long_press">Довге натискання</string>
+    <string name="menu_gesture_double_press">Подвійне натискання</string>
+    <string name="menu_action_default">За замовчуванням</string>
+    <string name="menu_action_input">Змінити вхід</string>
+    <string name="menu_action_mute">Вимкнути звук</string>
+    <string name="menu_action_default_summary">Дія системи за замовчуванням</string>
+    <string name="menu_action_input_summary">Пульт надсилає код входу пристрою, вибраного для входу</string>
+    <string name="menu_action_input_missing">Спочатку виберіть пристрій для входу</string>
+    <string name="menu_action_mute_summary">Якщо гучність керується через ІЧ, пульт надсилає код вимкнення звуку; інакше звук вимикає система</string>
     <string name="manual_add_title">Ввести коди</string>
     <string name="manual_add_summary">Протокол, адреса й команда кожної кнопки</string>
     <string name="manual_guidance">Для пристрою, якого немає в списку. Введіть протокол, а потім адресу й команду кожної кнопки в шістнадцятковому вигляді, як у ІЧ-файлі Flipper</string>

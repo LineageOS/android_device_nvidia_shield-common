@@ -32,6 +32,7 @@ PRODUCT_PACKAGES += \
 # Infrared remote
 PRODUCT_PACKAGES += \
     ShieldRemoteIr \
+    ShieldRemoteIrLineageSdkOverlay \
     ShieldRemoteIrTvSettingsOverlay
 
 # Shield Specific Permission files

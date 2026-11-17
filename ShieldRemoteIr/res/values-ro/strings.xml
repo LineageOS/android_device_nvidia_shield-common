@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> a fost adăugat. Alege-l pentru ce trebuie să controleze telecomanda</string>
     <string name="custom_import_failed">Niciun cod utilizabil de telecomandă în <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
     <string name="custom_delete_title">Șterge</string>
+    <string name="menu_button_category">Butonul de meniu ≡</string>
+    <string name="menu_button_summary">Ce face butonul de meniu ≡ al telecomenzii</string>
+    <string name="menu_gesture_press">Apăsare</string>
+    <string name="menu_gesture_long_press">Apăsare lungă</string>
+    <string name="menu_gesture_double_press">Apăsare dublă</string>
+    <string name="menu_action_default">Prestabilit</string>
+    <string name="menu_action_input">Schimbă intrarea</string>
+    <string name="menu_action_mute">Dezactivează sunetul</string>
+    <string name="menu_action_default_summary">Ce face sistemul cu butonul</string>
+    <string name="menu_action_input_summary">Telecomanda trimite codul de intrare al dispozitivului ales pentru intrare</string>
+    <string name="menu_action_input_missing">Alege mai întâi un dispozitiv pentru intrare</string>
+    <string name="menu_action_mute_summary">Cu volumul prin infraroșu, telecomanda trimite codul de dezactivare a sunetului; altfel, sistemul dezactivează sunetul</string>
     <string name="manual_add_title">Introdu coduri</string>
     <string name="manual_add_summary">Protocolul, adresa și comanda fiecărui buton</string>
     <string name="manual_guidance">Pentru un dispozitiv care nu este în listă. Introdu protocolul, apoi adresa și comanda fiecărui buton în hexazecimal, așa cum apar într-un fișier IR Flipper</string>

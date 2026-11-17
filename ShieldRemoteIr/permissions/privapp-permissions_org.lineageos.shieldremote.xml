@@ -6,5 +6,6 @@
 <permissions>
     <privapp-permissions package="org.lineageos.shieldremote">
         <permission name="android.permission.HDMI_CEC" />
+        <permission name="android.permission.WRITE_SECURE_SETTINGS" />
     </privapp-permissions>
 </permissions>

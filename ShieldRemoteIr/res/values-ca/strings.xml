@@ -47,6 +47,18 @@
     <string name="custom_imported">S\'ha afegit <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>. Tria\'l per al que ha de controlar el comandament</string>
     <string name="custom_import_failed">Cap codi utilitzable pel comandament a <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
     <string name="custom_delete_title">Suprimeix</string>
+    <string name="menu_button_category">Botó de menú ≡</string>
+    <string name="menu_button_summary">El que fa el botó de menú ≡ del comandament</string>
+    <string name="menu_gesture_press">Prémer</string>
+    <string name="menu_gesture_long_press">Mantenir premut</string>
+    <string name="menu_gesture_double_press">Prémer dues vegades</string>
+    <string name="menu_action_default">Predeterminat</string>
+    <string name="menu_action_input">Canvia d\'entrada</string>
+    <string name="menu_action_mute">Silencia</string>
+    <string name="menu_action_default_summary">El que fa el sistema amb el botó</string>
+    <string name="menu_action_input_summary">El comandament envia el codi d\'entrada del dispositiu triat per a l\'entrada</string>
+    <string name="menu_action_input_missing">Tria primer un dispositiu per a l\'entrada</string>
+    <string name="menu_action_mute_summary">Amb el volum per infraroigs, el comandament envia el codi de silenci; si no, el sistema silencia el so</string>
     <string name="manual_add_title">Introdueix codis</string>
     <string name="manual_add_summary">El protocol, l\'adreça i l\'ordre de cada botó</string>
     <string name="manual_guidance">Per a un dispositiu que no és a la llista. Introdueix el protocol i, després, l\'adreça i l\'ordre de cada botó en hexadecimal, tal com apareixen en un fitxer IR de Flipper</string>

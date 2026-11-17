@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> ditambahkan. Pilih perangkat ini untuk hal yang harus dikontrol remote</string>
     <string name="custom_import_failed">Tidak ada kode yang dapat digunakan remote di <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
     <string name="custom_delete_title">Hapus</string>
+    <string name="menu_button_category">Tombol menu ≡</string>
+    <string name="menu_button_summary">Fungsi tombol menu ≡ pada remote</string>
+    <string name="menu_gesture_press">Tekan</string>
+    <string name="menu_gesture_long_press">Tekan lama</string>
+    <string name="menu_gesture_double_press">Tekan dua kali</string>
+    <string name="menu_action_default">Default</string>
+    <string name="menu_action_input">Ganti input</string>
+    <string name="menu_action_mute">Bisukan</string>
+    <string name="menu_action_default_summary">Fungsi tombol dari sistem</string>
+    <string name="menu_action_input_summary">Remote mengirim kode input dari perangkat yang dipilih untuk input</string>
+    <string name="menu_action_input_missing">Pilih perangkat untuk input terlebih dahulu</string>
+    <string name="menu_action_mute_summary">Jika volume dikontrol dengan inframerah, remote mengirim kode bisukan; jika tidak, sistem membisukan suara</string>
     <string name="manual_add_title">Masukkan kode</string>
     <string name="manual_add_summary">Protokol, alamat, dan perintah setiap tombol</string>
     <string name="manual_guidance">Untuk perangkat yang tidak ada dalam daftar. Masukkan protokol, lalu alamat dan perintah setiap tombol dalam heksadesimal, seperti yang tertulis dalam file IR Flipper</string>

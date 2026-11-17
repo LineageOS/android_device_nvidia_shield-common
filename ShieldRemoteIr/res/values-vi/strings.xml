@@ -47,6 +47,18 @@
     <string name="custom_imported">Đã thêm <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>. Hãy chọn thiết bị này cho những gì điều khiển từ xa cần điều khiển</string>
     <string name="custom_import_failed">Không có mã nào trong <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> mà điều khiển từ xa có thể dùng</string>
     <string name="custom_delete_title">Xóa</string>
+    <string name="menu_button_category">Nút trình đơn ≡</string>
+    <string name="menu_button_summary">Chức năng của nút trình đơn ≡ trên điều khiển</string>
+    <string name="menu_gesture_press">Nhấn</string>
+    <string name="menu_gesture_long_press">Nhấn giữ</string>
+    <string name="menu_gesture_double_press">Nhấn hai lần</string>
+    <string name="menu_action_default">Mặc định</string>
+    <string name="menu_action_input">Chuyển đầu vào</string>
+    <string name="menu_action_mute">Tắt tiếng</string>
+    <string name="menu_action_default_summary">Chức năng hệ thống dành cho nút này</string>
+    <string name="menu_action_input_summary">Điều khiển gửi mã đầu vào của thiết bị được chọn cho đầu vào</string>
+    <string name="menu_action_input_missing">Hãy chọn thiết bị cho đầu vào trước</string>
+    <string name="menu_action_mute_summary">Khi âm lượng được điều khiển bằng hồng ngoại, điều khiển gửi mã tắt tiếng; nếu không, hệ thống sẽ tắt tiếng</string>
     <string name="manual_add_title">Nhập mã</string>
     <string name="manual_add_summary">Giao thức, địa chỉ và lệnh của từng nút</string>
     <string name="manual_guidance">Dành cho thiết bị không có trong danh sách. Hãy nhập giao thức, sau đó nhập địa chỉ và lệnh của từng nút ở dạng thập lục phân, như trong tệp IR của Flipper</string>

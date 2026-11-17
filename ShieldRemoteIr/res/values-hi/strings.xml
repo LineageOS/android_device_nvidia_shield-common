@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> जोड़ दिया गया. रिमोट से जिसे कंट्रोल करना है उसके लिए इसे चुनें</string>
     <string name="custom_import_failed"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> में ऐसा कोई कोड नहीं है जिसे रिमोट इस्तेमाल कर सके</string>
     <string name="custom_delete_title">मिटाएं</string>
+    <string name="menu_button_category">मेन्यू बटन ≡</string>
+    <string name="menu_button_summary">रिमोट का मेन्यू बटन ≡ क्या करता है</string>
+    <string name="menu_gesture_press">दबाएं</string>
+    <string name="menu_gesture_long_press">दबाकर रखें</string>
+    <string name="menu_gesture_double_press">दो बार दबाएं</string>
+    <string name="menu_action_default">डिफ़ॉल्ट</string>
+    <string name="menu_action_input">इनपुट बदलें</string>
+    <string name="menu_action_mute">म्यूट करें</string>
+    <string name="menu_action_default_summary">सिस्टम इस बटन से जो करता है</string>
+    <string name="menu_action_input_summary">रिमोट, इनपुट के लिए चुने गए डिवाइस का इनपुट कोड भेजता है</string>
+    <string name="menu_action_input_missing">पहले इनपुट के लिए कोई डिवाइस चुनें</string>
+    <string name="menu_action_mute_summary">इन्फ़्रारेड से आवाज़ कंट्रोल होने पर रिमोट म्यूट कोड भेजता है; नहीं तो सिस्टम आवाज़ म्यूट करता है</string>
     <string name="manual_add_title">कोड डालें</string>
     <string name="manual_add_summary">हर बटन का प्रोटोकॉल, पता, और कमांड</string>
     <string name="manual_guidance">ऐसे डिवाइस के लिए जो सूची में नहीं है. प्रोटोकॉल डालें, फिर हर बटन का पता और कमांड हेक्साडेसिमल में डालें, जैसा कि Flipper की IR फ़ाइल में लिखा होता है</string>

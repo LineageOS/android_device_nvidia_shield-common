@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> har lagts till. Välj den för det som fjärrkontrollen ska styra</string>
     <string name="custom_import_failed">Ingen kod som fjärrkontrollen kan använda i <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
     <string name="custom_delete_title">Ta bort</string>
+    <string name="menu_button_category">Menyknapp ≡</string>
+    <string name="menu_button_summary">Vad fjärrkontrollens menyknapp ≡ gör</string>
+    <string name="menu_gesture_press">Tryck</string>
+    <string name="menu_gesture_long_press">Tryck och håll</string>
+    <string name="menu_gesture_double_press">Dubbeltryck</string>
+    <string name="menu_action_default">Standard</string>
+    <string name="menu_action_input">Byt ingång</string>
+    <string name="menu_action_mute">Ljud av</string>
+    <string name="menu_action_default_summary">Det som systemet gör med knappen</string>
+    <string name="menu_action_input_summary">Fjärrkontrollen skickar ingångskoden för enheten som valts för ingången</string>
+    <string name="menu_action_input_missing">Välj först en enhet för ingången</string>
+    <string name="menu_action_mute_summary">Med volym via infrarött skickar fjärrkontrollen ljud av-koden, annars stänger systemet av ljudet</string>
     <string name="manual_add_title">Ange koder</string>
     <string name="manual_add_summary">Protokoll, adress och kommando för varje knapp</string>
     <string name="manual_guidance">För en enhet som inte finns i listan. Ange protokollet och sedan adressen och kommandot för varje knapp i hexadecimal form, som i en IR-fil för Flipper</string>

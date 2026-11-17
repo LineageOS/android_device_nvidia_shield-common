@@ -47,6 +47,18 @@
     <string name="custom_imported">Zariadenie <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> bolo pridané. Vyberte ho pre to, čo má diaľkový ovládač ovládať</string>
     <string name="custom_import_failed">V súbore <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> nie je žiadny kód, ktorý by ovládač mohol použiť</string>
     <string name="custom_delete_title">Odstrániť</string>
+    <string name="menu_button_category">Tlačidlo ponuky ≡</string>
+    <string name="menu_button_summary">Čo robí tlačidlo ponuky ≡ na diaľkovom ovládači</string>
+    <string name="menu_gesture_press">Stlačenie</string>
+    <string name="menu_gesture_long_press">Podržanie</string>
+    <string name="menu_gesture_double_press">Dvojité stlačenie</string>
+    <string name="menu_action_default">Predvolené</string>
+    <string name="menu_action_input">Prepnúť vstup</string>
+    <string name="menu_action_mute">Stlmiť</string>
+    <string name="menu_action_default_summary">To, čo systém s tlačidlom robí</string>
+    <string name="menu_action_input_summary">Ovládač odošle kód vstupu zariadenia vybraného pre vstup</string>
+    <string name="menu_action_input_missing">Najprv vyberte zariadenie pre vstup</string>
+    <string name="menu_action_mute_summary">Pri hlasitosti cez infračervené rozhranie ovládač odošle kód stlmenia, inak zvuk stlmí systém</string>
     <string name="manual_add_title">Zadať kódy</string>
     <string name="manual_add_summary">Protokol, adresa a príkaz každého tlačidla</string>
     <string name="manual_guidance">Pre zariadenie, ktoré v zozname nie je. Zadajte protokol a potom adresu a príkaz každého tlačidla v šestnástkovej sústave, ako sú uvedené v súbore IR pre Flipper</string>

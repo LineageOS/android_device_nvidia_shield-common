@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> adicionado. Escolha-o para o que o controle remoto deve controlar</string>
     <string name="custom_import_failed">Nenhum código utilizável pelo controle remoto em <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
     <string name="custom_delete_title">Excluir</string>
+    <string name="menu_button_category">Botão de menu ≡</string>
+    <string name="menu_button_summary">O que o botão de menu ≡ do controle remoto faz</string>
+    <string name="menu_gesture_press">Pressionar</string>
+    <string name="menu_gesture_long_press">Manter pressionado</string>
+    <string name="menu_gesture_double_press">Pressionar duas vezes</string>
+    <string name="menu_action_default">Padrão</string>
+    <string name="menu_action_input">Mudar de entrada</string>
+    <string name="menu_action_mute">Silenciar</string>
+    <string name="menu_action_default_summary">O que o sistema faz com o botão</string>
+    <string name="menu_action_input_summary">O controle remoto envia o código de entrada do dispositivo escolhido para a entrada</string>
+    <string name="menu_action_input_missing">Escolha primeiro um dispositivo para a entrada</string>
+    <string name="menu_action_mute_summary">Com o volume por infravermelho, o controle remoto envia o código de silenciar; caso contrário, o sistema silencia o som</string>
     <string name="manual_add_title">Inserir códigos</string>
     <string name="manual_add_summary">O protocolo, o endereço e o comando de cada botão</string>
     <string name="manual_guidance">Para um dispositivo que não está na lista. Insira o protocolo e depois o endereço e o comando de cada botão em hexadecimal, como aparecem em um arquivo IR do Flipper</string>

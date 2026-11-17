@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> נוסף. אפשר לבחור בו עבור מה שהשלט אמור לשלוט בו</string>
     <string name="custom_import_failed">אין ב-<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> קוד שהשלט יכול להשתמש בו</string>
     <string name="custom_delete_title">מחיקה</string>
+    <string name="menu_button_category">לחצן התפריט ≡</string>
+    <string name="menu_button_summary">מה לחצן התפריט ≡ בשלט עושה</string>
+    <string name="menu_gesture_press">לחיצה</string>
+    <string name="menu_gesture_long_press">לחיצה ארוכה</string>
+    <string name="menu_gesture_double_press">לחיצה כפולה</string>
+    <string name="menu_action_default">ברירת מחדל</string>
+    <string name="menu_action_input">החלפת מקור</string>
+    <string name="menu_action_mute">השתקה</string>
+    <string name="menu_action_default_summary">מה שהמערכת עושה עם הלחצן</string>
+    <string name="menu_action_input_summary">השלט שולח את קוד המקור של המכשיר שנבחר עבור המקור</string>
+    <string name="menu_action_input_missing">יש לבחור קודם מכשיר עבור המקור</string>
+    <string name="menu_action_mute_summary">כשעוצמת הקול נשלטת באינפרה-אדום, השלט שולח את קוד ההשתקה; אחרת המערכת משתיקה את הצליל</string>
     <string name="manual_add_title">הזנת קודים</string>
     <string name="manual_add_summary">הפרוטוקול, הכתובת והפקודה של כל לחצן</string>
     <string name="manual_guidance">למכשיר שלא מופיע ברשימה. יש להזין את הפרוטוקול, ואז את הכתובת והפקודה של כל לחצן בבסיס הקסדצימלי, כפי שהם כתובים בקובץ IR של Flipper</string>

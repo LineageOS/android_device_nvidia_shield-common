@@ -47,6 +47,18 @@
     <string name="custom_imported">已新增「<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>」。請為遙控器要控制的功能選擇這部裝置</string>
     <string name="custom_import_failed">「<xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>」中沒有遙控器可用的代碼</string>
     <string name="custom_delete_title">刪除</string>
+    <string name="menu_button_category">選單按鈕 ≡</string>
+    <string name="menu_button_summary">遙控器選單按鈕 ≡ 的功能</string>
+    <string name="menu_gesture_press">按下</string>
+    <string name="menu_gesture_long_press">長按</string>
+    <string name="menu_gesture_double_press">按兩下</string>
+    <string name="menu_action_default">預設</string>
+    <string name="menu_action_input">切換輸入來源</string>
+    <string name="menu_action_mute">靜音</string>
+    <string name="menu_action_default_summary">系統對這個按鈕的預設操作</string>
+    <string name="menu_action_input_summary">遙控器會傳送為輸入來源所選裝置的輸入來源代碼</string>
+    <string name="menu_action_input_missing">請先為輸入來源選擇裝置</string>
+    <string name="menu_action_mute_summary">如果透過紅外線控制音量，遙控器會傳送靜音代碼；否則由系統靜音</string>
     <string name="manual_add_title">輸入代碼</string>
     <string name="manual_add_summary">每個按鈕的通訊協定、位址和指令</string>
     <string name="manual_guidance">適用於清單中沒有的裝置。請輸入通訊協定，然後依照 Flipper IR 檔案中的寫法，以十六進位輸入每個按鈕的位址和指令</string>

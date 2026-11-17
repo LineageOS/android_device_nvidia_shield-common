@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> е добавено. Изберете го за това, което дистанционното трябва да управлява</string>
     <string name="custom_import_failed">В <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> няма код, който дистанционното може да използва</string>
     <string name="custom_delete_title">Изтриване</string>
+    <string name="menu_button_category">Бутон за меню ≡</string>
+    <string name="menu_button_summary">Какво прави бутонът за меню ≡ на дистанционното</string>
+    <string name="menu_gesture_press">Натискане</string>
+    <string name="menu_gesture_long_press">Задържане</string>
+    <string name="menu_gesture_double_press">Двукратно натискане</string>
+    <string name="menu_action_default">По подразбиране</string>
+    <string name="menu_action_input">Смяна на входа</string>
+    <string name="menu_action_mute">Заглушаване</string>
+    <string name="menu_action_default_summary">Това, което системата прави с бутона</string>
+    <string name="menu_action_input_summary">Дистанционното изпраща кода за вход на устройството, избрано за входа</string>
+    <string name="menu_action_input_missing">Първо изберете устройство за входа</string>
+    <string name="menu_action_mute_summary">При сила на звука чрез инфрачервен сигнал дистанционното изпраща кода за заглушаване; иначе системата заглушава звука</string>
     <string name="manual_add_title">Въвеждане на кодове</string>
     <string name="manual_add_summary">Протоколът, адресът и командата на всеки бутон</string>
     <string name="manual_guidance">За устройство, което не е в списъка. Въведете протокола, след това адреса и командата на всеки бутон в шестнадесетичен вид, както са записани във файл IR за Flipper</string>

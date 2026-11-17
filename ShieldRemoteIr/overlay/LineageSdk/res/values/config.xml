@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- The handler of the keys of the SHIELD remote, then those of Android TV. It comes first:
+         the Android TV one acts on the key the menu button sends, and would take it. -->
+    <string-array name="config_deviceKeyHandlerLibs" translatable="false">
+        <item>/system_ext/priv-app/ShieldRemoteIr/ShieldRemoteIr.apk</item>
+        <item>/system_ext/priv-app/LineageParts/LineageParts.apk</item>
+        <item>/system_ext/priv-app/LineageParts/LineageParts.apk</item>
+    </string-array>
+    <string-array name="config_deviceKeyHandlerClasses" translatable="false">
+        <item>org.lineageos.shieldremote.RemoteKeyHandler</item>
+        <item>org.lineageos.lineageparts.gestures.KeyHandler</item>
+        <item>org.lineageos.lineageparts.atv.KeyHandler</item>
+    </string-array>
+</resources>

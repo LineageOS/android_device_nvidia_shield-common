@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>을(를) 추가했습니다. 리모컨으로 제어할 항목에 선택하세요</string>
     <string name="custom_import_failed"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>에 리모컨에서 사용할 수 있는 코드가 없습니다</string>
     <string name="custom_delete_title">삭제</string>
+    <string name="menu_button_category">메뉴 버튼 ≡</string>
+    <string name="menu_button_summary">리모컨 메뉴 버튼 ≡의 동작</string>
+    <string name="menu_gesture_press">누르기</string>
+    <string name="menu_gesture_long_press">길게 누르기</string>
+    <string name="menu_gesture_double_press">두 번 누르기</string>
+    <string name="menu_action_default">기본값</string>
+    <string name="menu_action_input">입력 전환</string>
+    <string name="menu_action_mute">음소거</string>
+    <string name="menu_action_default_summary">시스템이 버튼으로 하는 기본 동작</string>
+    <string name="menu_action_input_summary">리모컨이 입력용으로 선택한 기기의 입력 코드를 보냅니다</string>
+    <string name="menu_action_input_missing">먼저 입력용 기기를 선택하세요</string>
+    <string name="menu_action_mute_summary">볼륨을 적외선으로 제어하면 리모컨이 음소거 코드를 보내고, 그렇지 않으면 시스템이 소리를 음소거합니다</string>
     <string name="manual_add_title">코드 입력</string>
     <string name="manual_add_summary">각 버튼의 프로토콜, 주소, 명령</string>
     <string name="manual_guidance">목록에 없는 기기용입니다. 프로토콜을 입력한 다음 Flipper IR 파일에 적힌 대로 각 버튼의 주소와 명령을 16진수로 입력하세요</string>

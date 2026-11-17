@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> añadido. Elígelo para lo que deba controlar el mando</string>
     <string name="custom_import_failed">Ningún código utilizable por el mando en <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
     <string name="custom_delete_title">Eliminar</string>
+    <string name="menu_button_category">Botón de menú ≡</string>
+    <string name="menu_button_summary">Lo que hace el botón de menú ≡ del mando</string>
+    <string name="menu_gesture_press">Pulsar</string>
+    <string name="menu_gesture_long_press">Mantener pulsado</string>
+    <string name="menu_gesture_double_press">Pulsar dos veces</string>
+    <string name="menu_action_default">Predeterminado</string>
+    <string name="menu_action_input">Cambiar de entrada</string>
+    <string name="menu_action_mute">Silenciar</string>
+    <string name="menu_action_default_summary">Lo que hace el sistema con el botón</string>
+    <string name="menu_action_input_summary">El mando envía el código de entrada del dispositivo elegido para la entrada</string>
+    <string name="menu_action_input_missing">Elige primero un dispositivo para la entrada</string>
+    <string name="menu_action_mute_summary">Con el volumen por infrarrojos, el mando envía el código de silencio; si no, el sistema silencia el sonido</string>
     <string name="manual_add_title">Introducir códigos</string>
     <string name="manual_add_summary">El protocolo, la dirección y el comando de cada botón</string>
     <string name="manual_guidance">Para un dispositivo que no está en la lista. Introduce el protocolo y, después, la dirección y el comando de cada botón en hexadecimal, tal como aparecen en un archivo IR de Flipper</string>

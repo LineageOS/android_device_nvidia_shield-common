@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> hozzáadva. Válassza ki ahhoz, amit a távirányítónak vezérelnie kell</string>
     <string name="custom_import_failed">A(z) <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> nem tartalmaz a távirányító által használható kódot</string>
     <string name="custom_delete_title">Törlés</string>
+    <string name="menu_button_category">Menügomb ≡</string>
+    <string name="menu_button_summary">Mit csinál a távirányító ≡ menügombja</string>
+    <string name="menu_gesture_press">Megnyomás</string>
+    <string name="menu_gesture_long_press">Nyomva tartás</string>
+    <string name="menu_gesture_double_press">Dupla megnyomás</string>
+    <string name="menu_action_default">Alapértelmezett</string>
+    <string name="menu_action_input">Bemenet váltása</string>
+    <string name="menu_action_mute">Némítás</string>
+    <string name="menu_action_default_summary">Amit a rendszer a gombbal csinál</string>
+    <string name="menu_action_input_summary">A távirányító elküldi a bemenethez kiválasztott eszköz bemenetkódját</string>
+    <string name="menu_action_input_missing">Előbb válasszon eszközt a bemenethez</string>
+    <string name="menu_action_mute_summary">Infravörös hangerő-szabályozásnál a távirányító elküldi a némítási kódot, egyébként a rendszer némítja a hangot</string>
     <string name="manual_add_title">Kódok megadása</string>
     <string name="manual_add_summary">Az egyes gombok protokollja, címe és parancsa</string>
     <string name="manual_guidance">A listában nem szereplő eszközhöz. Adja meg a protokollt, majd az egyes gombok címét és parancsát hexadecimálisan, ahogyan egy Flipper IR-fájlban szerepelnek</string>

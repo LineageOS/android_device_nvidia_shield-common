@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> を追加しました。リモコンで操作する項目に選択してください</string>
     <string name="custom_import_failed"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> にリモコンで使用できるコードがありません</string>
     <string name="custom_delete_title">削除</string>
+    <string name="menu_button_category">メニューボタン ≡</string>
+    <string name="menu_button_summary">リモコンのメニューボタン ≡ の動作</string>
+    <string name="menu_gesture_press">押す</string>
+    <string name="menu_gesture_long_press">長押し</string>
+    <string name="menu_gesture_double_press">2 回押す</string>
+    <string name="menu_action_default">デフォルト</string>
+    <string name="menu_action_input">入力切替</string>
+    <string name="menu_action_mute">ミュート</string>
+    <string name="menu_action_default_summary">システムによるボタンの通常の動作</string>
+    <string name="menu_action_input_summary">入力用に選択したデバイスの入力切替コードをリモコンが送信します</string>
+    <string name="menu_action_input_missing">先に入力用のデバイスを選択してください</string>
+    <string name="menu_action_mute_summary">音量を赤外線で操作している場合はリモコンがミュートコードを送信し、それ以外の場合はシステムが消音します</string>
     <string name="manual_add_title">コードを入力</string>
     <string name="manual_add_summary">各ボタンのプロトコル、アドレス、コマンド</string>
     <string name="manual_guidance">リストにないデバイス用です。プロトコルを入力してから、Flipper の IR ファイルに記載されているとおりに各ボタンのアドレスとコマンドを 16 進数で入力してください</string>

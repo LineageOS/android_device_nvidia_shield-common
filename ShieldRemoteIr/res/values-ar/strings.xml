@@ -47,6 +47,18 @@
     <string name="custom_imported">تمت إضافة <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>. اختره لما يجب أن يتحكم فيه جهاز التحكم عن بُعد</string>
     <string name="custom_import_failed">لا يوجد في <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> أي رمز يمكن لجهاز التحكم عن بُعد استخدامه</string>
     <string name="custom_delete_title">حذف</string>
+    <string name="menu_button_category">زر القائمة ≡</string>
+    <string name="menu_button_summary">وظيفة زر القائمة ≡ في جهاز التحكم عن بُعد</string>
+    <string name="menu_gesture_press">ضغطة</string>
+    <string name="menu_gesture_long_press">ضغطة مطوّلة</string>
+    <string name="menu_gesture_double_press">ضغطتان</string>
+    <string name="menu_action_default">الإعداد التلقائي</string>
+    <string name="menu_action_input">تبديل الإدخال</string>
+    <string name="menu_action_mute">كتم الصوت</string>
+    <string name="menu_action_default_summary">ما يفعله النظام بالزر</string>
+    <string name="menu_action_input_summary">يرسل جهاز التحكم عن بُعد رمز الإدخال للجهاز المختار للإدخال</string>
+    <string name="menu_action_input_missing">اختر جهازًا للإدخال أولاً</string>
+    <string name="menu_action_mute_summary">عند التحكم في مستوى الصوت بالأشعة تحت الحمراء، يرسل جهاز التحكم عن بُعد رمز كتم الصوت، وإلا يكتم النظام الصوت</string>
     <string name="manual_add_title">إدخال الرموز</string>
     <string name="manual_add_summary">البروتوكول والعنوان والأمر لكل زر</string>
     <string name="manual_guidance">لجهاز غير موجود في القائمة. أدخِل البروتوكول، ثم العنوان والأمر لكل زر بالنظام الست عشري، كما هي مكتوبة في ملف IR لجهاز Flipper</string>

@@ -47,6 +47,18 @@
     <string name="custom_imported">Dodano: <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g>. Wybierz to urządzenie do tego, czym ma sterować pilot</string>
     <string name="custom_import_failed">Brak kodów, których pilot mógłby użyć, w pliku <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
     <string name="custom_delete_title">Usuń</string>
+    <string name="menu_button_category">Przycisk menu ≡</string>
+    <string name="menu_button_summary">Działanie przycisku menu ≡ na pilocie</string>
+    <string name="menu_gesture_press">Naciśnięcie</string>
+    <string name="menu_gesture_long_press">Przytrzymanie</string>
+    <string name="menu_gesture_double_press">Dwukrotne naciśnięcie</string>
+    <string name="menu_action_default">Domyślne</string>
+    <string name="menu_action_input">Zmień wejście</string>
+    <string name="menu_action_mute">Wycisz</string>
+    <string name="menu_action_default_summary">To, co system robi z przyciskiem</string>
+    <string name="menu_action_input_summary">Pilot wysyła kod wejścia urządzenia wybranego dla wejścia</string>
+    <string name="menu_action_input_missing">Najpierw wybierz urządzenie dla wejścia</string>
+    <string name="menu_action_mute_summary">Przy głośności przez podczerwień pilot wysyła kod wyciszenia; w przeciwnym razie system wycisza dźwięk</string>
     <string name="manual_add_title">Wpisz kody</string>
     <string name="manual_add_summary">Protokół, adres i polecenie każdego przycisku</string>
     <string name="manual_guidance">Dla urządzenia, którego nie ma na liście. Wpisz protokół, a następnie adres i polecenie każdego przycisku w zapisie szesnastkowym, tak jak w pliku IR Flippera</string>

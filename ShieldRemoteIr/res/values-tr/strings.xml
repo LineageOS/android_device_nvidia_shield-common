@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> eklendi. Kumandanın kontrol etmesi gereken şey için bunu seçin</string>
     <string name="custom_import_failed"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> içinde kumandanın kullanabileceği kod yok</string>
     <string name="custom_delete_title">Sil</string>
+    <string name="menu_button_category">Menü düğmesi ≡</string>
+    <string name="menu_button_summary">Kumandanın ≡ menü düğmesinin işlevi</string>
+    <string name="menu_gesture_press">Basma</string>
+    <string name="menu_gesture_long_press">Basılı tutma</string>
+    <string name="menu_gesture_double_press">Çift basma</string>
+    <string name="menu_action_default">Varsayılan</string>
+    <string name="menu_action_input">Girişi değiştir</string>
+    <string name="menu_action_mute">Sesi kapat</string>
+    <string name="menu_action_default_summary">Sistemin düğmeyle yaptığı işlem</string>
+    <string name="menu_action_input_summary">Kumanda, giriş için seçilen cihazın giriş kodunu gönderir</string>
+    <string name="menu_action_input_missing">Önce giriş için bir cihaz seçin</string>
+    <string name="menu_action_mute_summary">Ses kızılötesiyle kontrol ediliyorsa kumanda sessiz kodunu gönderir; aksi takdirde sistem sesi kapatır</string>
     <string name="manual_add_title">Kod gir</string>
     <string name="manual_add_summary">Her düğmenin protokolü, adresi ve komutu</string>
     <string name="manual_guidance">Listede olmayan bir cihaz için. Protokolü, ardından her düğmenin adresini ve komutunu bir Flipper IR dosyasında yazıldığı gibi onaltılık olarak girin</string>

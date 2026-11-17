@@ -47,6 +47,18 @@
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> toegevoegd. Kies het voor wat de afstandsbediening moet bedienen</string>
     <string name="custom_import_failed">Geen bruikbare code voor de afstandsbediening in <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
     <string name="custom_delete_title">Verwijderen</string>
+    <string name="menu_button_category">Menuknop ≡</string>
+    <string name="menu_button_summary">Wat de menuknop ≡ van de afstandsbediening doet</string>
+    <string name="menu_gesture_press">Indrukken</string>
+    <string name="menu_gesture_long_press">Ingedrukt houden</string>
+    <string name="menu_gesture_double_press">Twee keer indrukken</string>
+    <string name="menu_action_default">Standaard</string>
+    <string name="menu_action_input">Andere ingang</string>
+    <string name="menu_action_mute">Dempen</string>
+    <string name="menu_action_default_summary">Wat het systeem met de knop doet</string>
+    <string name="menu_action_input_summary">De afstandsbediening stuurt de ingangscode van het apparaat dat voor de ingang is gekozen</string>
+    <string name="menu_action_input_missing">Kies eerst een apparaat voor de ingang</string>
+    <string name="menu_action_mute_summary">Met volume via infrarood stuurt de afstandsbediening de dempcode; anders dempt het systeem het geluid</string>
     <string name="manual_add_title">Codes invoeren</string>
     <string name="manual_add_summary">Het protocol, het adres en de opdracht van elke knop</string>
     <string name="manual_guidance">Voor een apparaat dat niet in de lijst staat. Voer het protocol in, en daarna het adres en de opdracht van elke knop in hexadecimaal, zoals in een Flipper-IR-bestand</string>

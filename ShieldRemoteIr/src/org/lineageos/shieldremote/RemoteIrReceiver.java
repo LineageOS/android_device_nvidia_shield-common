@@ -10,7 +10,10 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 
-/** Carries out, off the main thread, what the rows of the settings pages fire. */
+/**
+ * Carries out, off the main thread, what the rows of the settings pages fire, and the actions of
+ * the key handler.
+ */
 public class RemoteIrReceiver extends BroadcastReceiver {
     private static final String ACTION_SET_VOLUME_CONTROL =
             "org.lineageos.shieldremote.action.SET_VOLUME_CONTROL";
@@ -22,6 +25,9 @@ public class RemoteIrReceiver extends BroadcastReceiver {
     private static final String ACTION_TRY = "org.lineageos.shieldremote.action.TRY";
     private static final String ACTION_IMPORT = "org.lineageos.shieldremote.action.IMPORT";
     private static final String ACTION_DELETE = "org.lineageos.shieldremote.action.DELETE";
+    private static final String ACTION_SET_MENU_ACTION =
+            "org.lineageos.shieldremote.action.SET_MENU_ACTION";
+    private static final String EXTRA_GESTURE = "gesture";
     private static final String EXTRA_PATH = "path";
     private static final String EXTRA_INFRARED = "infrared";
     private static final String EXTRA_ROLE = "role";
@@ -36,6 +42,7 @@ public class RemoteIrReceiver extends BroadcastReceiver {
     private static final int REQUEST_FIRST_TRY = 100_000;
     private static final int REQUEST_FIRST_IMPORT = 200_000;
     private static final int REQUEST_FIRST_DELETE = 300_000;
+    private static final int REQUEST_FIRST_MENU_ACTION = 400_000;
     private static final int REQUEST_FIRST_DEVICE = 1000;
     private static final int REQUESTS_PER_ROLE = 1000;
 
@@ -93,6 +100,15 @@ public class RemoteIrReceiver extends BroadcastReceiver {
         return broadcast(context, REQUEST_FIRST_DELETE + codeSet, intent);
     }
 
+    static PendingIntent menuActionIntent(Context context, int gesture, int action) {
+        Intent intent = new Intent(context, RemoteIrReceiver.class)
+                .setAction(ACTION_SET_MENU_ACTION)
+                .putExtra(EXTRA_GESTURE, gesture)
+                .putExtra(MenuButton.EXTRA_ACTION, MenuButton.ACTIONS[action]);
+        return broadcast(context,
+                REQUEST_FIRST_MENU_ACTION + gesture * MenuButton.ACTIONS.length + action, intent);
+    }
+
     private static PendingIntent broadcast(Context context, int requestCode, Intent intent) {
         return PendingIntent.getBroadcast(context, requestCode, intent,
                 PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
@@ -125,6 +141,19 @@ public class RemoteIrReceiver extends BroadcastReceiver {
         } else if (ACTION_DELETE.equals(action)) {
             int codeSet = intent.getIntExtra(EXTRA_CODE_SET, -1);
             work = () -> ir.deleteCustomCodeSet(codeSet);
+        } else if (MenuButton.INTENT_REMOTE_USED.equals(action)) {
+            // Noted now, before the power codes of this press are sent.
+            ir.setLastRemote(intent.getStringExtra(MenuButton.EXTRA_ADDRESS));
+            return;
+        } else if (MenuButton.INTENT_ACTION.equals(action)) {
+            // Sent by the key handler, in the system server: the receiver is not exported.
+            String menuAction = intent.getStringExtra(MenuButton.EXTRA_ACTION);
+            String address = intent.getStringExtra(MenuButton.EXTRA_ADDRESS);
+            work = () -> ir.onMenuButton(menuAction, address);
+        } else if (ACTION_SET_MENU_ACTION.equals(action)) {
+            int gesture = intent.getIntExtra(EXTRA_GESTURE, -1);
+            String menuAction = intent.getStringExtra(MenuButton.EXTRA_ACTION);
+            work = () -> ir.setMenuAction(gesture, menuAction);
         } else if (ACTION_TRY.equals(action)) {
             int role = intent.getIntExtra(EXTRA_ROLE, -1);
             int codeSet = intent.getIntExtra(EXTRA_CODE_SET, -1);
