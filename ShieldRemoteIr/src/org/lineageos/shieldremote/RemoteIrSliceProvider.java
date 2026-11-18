@@ -60,6 +60,9 @@ public class RemoteIrSliceProvider extends SliceProvider {
     private static final String KEY_NO_FILE = "no_file";
     private static final String KEY_DELETE = "delete";
     private static final String KEY_MANUAL = "manual";
+    private static final String KEY_MENU_CATEGORY = "menu_button";
+    private static final String KEY_MENU_PREFIX = "menu_";
+    private static final String KEY_MENU_ACTION_PREFIX = "menu_action_";
 
     private static final Uri ROLE_SLICE_URI =
             Uri.withAppendedPath(RemoteIrController.ROOT_SLICE_URI, "role");
@@ -114,9 +117,22 @@ public class RemoteIrSliceProvider extends SliceProvider {
             return builder.setNotReady().buildForSettings();
         }
 
-        // ir, ir/custom, ir/custom/<code set>, ir/role/<role>,
+        // ir, ir/menu/<gesture>, ir/custom, ir/custom/<code set>, ir/role/<role>,
         // ir/role/<role>/<type> and ir/role/<role>/<type>/<first code set of a brand>.
         List<String> path = sliceUri.getPathSegments();
+        if (path.size() == 3 && path.get(1).equals("menu")) {
+            int gesture;
+            try {
+                gesture = Integer.parseInt(path.get(2));
+            } catch (NumberFormatException e) {
+                return null;
+            }
+            if (gesture < 0 || gesture >= MenuButton.GESTURE_COUNT) {
+                return null;
+            }
+            bindMenuGesture(context, builder, gesture);
+            return builder.buildForSettings();
+        }
         if (path.size() >= 2 && path.get(1).equals("custom")) {
             if (path.size() == 2) {
                 for (long delay : DETECTION_DELAYS_MS) {
@@ -220,6 +236,72 @@ public class RemoteIrSliceProvider extends SliceProvider {
                     .setTargetSliceUri(roleUri(role).toString()));
         }
 
+        builder.addPreferenceCategory(new RowBuilder()
+                .setKey(KEY_MENU_CATEGORY)
+                .setTitle(context.getString(R.string.menu_button_category)));
+        for (int gesture = 0; gesture < MenuButton.GESTURE_COUNT; gesture++) {
+            String action = mController.getMenuAction(gesture);
+            builder.addPreference(new RowBuilder()
+                    .setKey(KEY_MENU_PREFIX + gesture)
+                    .setTitle(gestureLabel(context, gesture))
+                    .setSubtitle(menuActionLabel(context, action))
+                    .setTargetSliceUri(Uri.withAppendedPath(RemoteIrController.ROOT_SLICE_URI,
+                            "menu/" + gesture).toString()));
+        }
+    }
+
+    /** The page to choose what a gesture of the menu button does. */
+    private void bindMenuGesture(Context context, PreferenceSliceBuilder builder, int gesture) {
+        builder.addScreenTitle(new RowBuilder()
+                .setTitle(gestureLabel(context, gesture))
+                .setSubtitle(context.getString(R.string.menu_button_summary)));
+        String selected = mController.getMenuAction(gesture);
+        for (int i = 0; i < MenuButton.ACTIONS.length; i++) {
+            String action = MenuButton.ACTIONS[i];
+            builder.addPreference(new RowBuilder()
+                    .setKey(KEY_MENU_ACTION_PREFIX + i)
+                    .setTitle(menuActionLabel(context, action))
+                    .setSubtitle(menuActionSummary(context, action))
+                    .setRadioGroup(KEY_CHOICE_GROUP)
+                    .addRadioButton(RemoteIrReceiver.menuActionIntent(context, gesture, i),
+                            action.equals(selected)));
+        }
+    }
+
+    private static String gestureLabel(Context context, int gesture) {
+        switch (gesture) {
+            case MenuButton.GESTURE_LONG_PRESS:
+                return context.getString(R.string.menu_gesture_long_press);
+            case MenuButton.GESTURE_DOUBLE_PRESS:
+                return context.getString(R.string.menu_gesture_double_press);
+            default:
+                return context.getString(R.string.menu_gesture_press);
+        }
+    }
+
+    private static String menuActionLabel(Context context, String action) {
+        switch (action) {
+            case MenuButton.ACTION_INPUT:
+                return context.getString(R.string.menu_action_input);
+            case MenuButton.ACTION_MUTE:
+                return context.getString(R.string.menu_action_mute);
+            default:
+                return context.getString(R.string.menu_action_default);
+        }
+    }
+
+    private String menuActionSummary(Context context, String action) {
+        switch (action) {
+            case MenuButton.ACTION_INPUT:
+                return context.getString(
+                        mController.getCodeSet(Roles.INPUT) >= 0
+                                ? R.string.menu_action_input_summary
+                                : R.string.menu_action_input_missing);
+            case MenuButton.ACTION_MUTE:
+                return context.getString(R.string.menu_action_mute_summary);
+            default:
+                return context.getString(R.string.menu_action_default_summary);
+        }
     }
 
     /** The page to choose the device of a role: none, one found on HDMI, or by type and brand. */

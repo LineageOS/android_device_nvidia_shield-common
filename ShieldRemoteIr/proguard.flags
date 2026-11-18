@@ -1,0 +1,5 @@
+# The handler of the menu button is loaded by the system server, by its name: keep it whole.
+-keep public class * implements com.android.internal.os.DeviceKeyHandler {
+    public <init>(android.content.Context);
+    public *;
+}

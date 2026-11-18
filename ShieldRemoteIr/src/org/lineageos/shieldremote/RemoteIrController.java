@@ -8,8 +8,9 @@ package org.lineageos.shieldremote;
 import android.bluetooth.BluetoothDevice;
 import android.content.Context;
 import android.content.SharedPreferences;
-import android.hardware.hdmi.HdmiControlManager;
+import android.media.AudioManager;
 import android.net.Uri;
+import android.provider.Settings;
 import android.util.Log;
 
 import org.lineageos.shieldremote.ir.CustomCodes;
@@ -106,6 +107,9 @@ final class RemoteIrController {
         mHdmi.load();
         mVolumeInfrared = mPreferences.contains(KEY_VOLUME_INFRARED)
                 ? mPreferences.getBoolean(KEY_VOLUME_INFRARED, false) : null;
+        if (mVolumeInfrared != null) {
+            publishVolumeInfrared(mVolumeInfrared);
+        }
         mPowerInfrared = mPreferences.getBoolean(KEY_POWER_INFRARED, false);
         int[] roles = new int[Roles.COUNT];
         for (int role = 0; role < Roles.COUNT; role++) {
@@ -174,6 +178,10 @@ final class RemoteIrController {
         return mImportFailed;
     }
 
+    String getMenuAction(int gesture) {
+        return MenuActions.get(mContext, gesture);
+    }
+
     /** Brings the remotes up to date, and notes the devices on HDMI-CEC before they are needed. */
     void onStart() {
         load();
@@ -195,8 +203,9 @@ final class RemoteIrController {
     }
 
     /**
-     * Makes the volume keys act through either infrared, sent by the remote itself, or HDMI-CEC,
-     * as both would move the volume twice. Nothing changes if no remote can be reached.
+     * Makes the volume keys act through either infrared, sent by the remote itself, or the system.
+     * With infrared, the key handler keeps the keys from the system, which would change its own
+     * volume or that of HDMI-CEC as well. Nothing changes if no remote can be reached.
      */
     void setVolumeInfrared(boolean infrared) {
         load();
@@ -205,17 +214,18 @@ final class RemoteIrController {
         boolean reached = mRemotes.syncAll(table(), infrared, false);
         mUnreachable = !reached;
         if (reached) {
-            HdmiControlManager hdmi = mContext.getSystemService(HdmiControlManager.class);
-            if (hdmi != null) {
-                hdmi.setHdmiCecVolumeControlEnabled(infrared
-                        ? HdmiControlManager.VOLUME_CONTROL_DISABLED
-                        : HdmiControlManager.VOLUME_CONTROL_ENABLED);
-            }
+            publishVolumeInfrared(infrared);
             mPreferences.edit().putBoolean(KEY_VOLUME_INFRARED, infrared).apply();
         } else {
             mVolumeInfrared = previous;
         }
         notifyChange();
+    }
+
+    /** Tells the key handler, in the system server, whether to keep the volume keys. */
+    private void publishVolumeInfrared(boolean infrared) {
+        Settings.Secure.putInt(mContext.getContentResolver(),
+                RemoteKeyHandler.SETTING_VOLUME_INFRARED, infrared ? 1 : 0);
     }
 
     /** Has the remote power the devices as the system wakes up and sleeps, on top of HDMI-CEC. */
@@ -327,6 +337,52 @@ final class RemoteIrController {
         } catch (IOException | SecurityException e) {
             Log.w(TAG, "Could not make the remote send the power codes", e);
             mUnreachable = true;
+        }
+    }
+
+    void setLastRemote(String address) {
+        mRemotes.setLastUsed(address);
+    }
+
+    void setMenuAction(int gesture, String action) {
+        MenuActions.set(mContext, gesture, action);
+        notifyChange();
+    }
+
+    /**
+     * Carries out an action of the menu button, as stock does: the remote pressed sends the input
+     * code, or the mute code with infrared for the volume. Otherwise the system mutes the sound.
+     *
+     * @param address Bluetooth address of the remote pressed, possibly null
+     */
+    void onMenuButton(String action, String address) {
+        load();
+        int[] roles = mRoles;
+        int slot;
+        if (MenuButton.ACTION_INPUT.equals(action)) {
+            if (roles[Roles.INPUT] < 0) {
+                Log.i(TAG, "No device chosen for the input: nothing to switch");
+                return;
+            }
+            slot = RemoteCodeTable.SLOT_INPUT;
+        } else if (MenuButton.ACTION_MUTE.equals(action)) {
+            if (!isVolumeInfrared() || roles[Roles.VOLUME] < 0 || !mLibrary.getSets()
+                    .get(roles[Roles.VOLUME]).hasSlot(RemoteCodeTable.SLOT_MUTE)) {
+                Log.i(TAG, "Menu button: muting through the system");
+                mContext.getSystemService(AudioManager.class).adjustSuggestedStreamVolume(
+                        AudioManager.ADJUST_TOGGLE_MUTE, AudioManager.USE_DEFAULT_STREAM_TYPE,
+                        AudioManager.FLAG_SHOW_UI);
+                return;
+            }
+            slot = RemoteCodeTable.SLOT_MUTE;
+        } else {
+            return;
+        }
+        try (RemoteConnection connection = mRemotes.connect(address)) {
+            Log.i(TAG, "Menu button: sending the code of slot " + slot);
+            connection.emit(slot);
+        } catch (IOException | SecurityException e) {
+            Log.w(TAG, "Could not make the remote send the code of the menu button", e);
         }
     }
 

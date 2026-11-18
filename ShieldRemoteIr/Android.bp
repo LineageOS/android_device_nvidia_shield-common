@@ -14,6 +14,10 @@ android_app {
         "androidx.leanback_leanback",
     ],
 
+    optimize: {
+        proguard_flags_files: ["proguard.flags"],
+    },
+
     platform_apis: true,
     // The platform signature lets it read why the system went to sleep (DEVICE_POWER).
     certificate: "platform",
@@ -54,6 +58,17 @@ prebuilt_etc {
     src: "permissions/default-permissions_org.lineageos.shieldremote.xml",
     filename_from_src: true,
     sub_dir: "default-permissions",
+    system_ext_specific: true,
+}
+
+// Has the system load the handler of the keys of the remote, next to those of LineageParts. On
+// system_ext, as the overlay of Android TV that sets the same handlers is on product, which
+// takes precedence over vendor.
+runtime_resource_overlay {
+    name: "ShieldRemoteIrLineageSdkOverlay",
+    manifest: "overlay/LineageSdk/AndroidManifest.xml",
+    resource_dirs: ["overlay/LineageSdk/res"],
+    sdk_version: "current",
     system_ext_specific: true,
 }
 
