@@ -13,6 +13,8 @@
     <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
     <!-- To tell the user putting the system to sleep from it falling asleep on its own. -->
     <uses-permission android:name="android.permission.DEVICE_POWER" />
+    <!-- Keep what the menu button does where the system server can read it. -->
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
 
     <!-- Persistent: going to sleep, waking up and remotes connecting can only be followed by a
          running process. -->

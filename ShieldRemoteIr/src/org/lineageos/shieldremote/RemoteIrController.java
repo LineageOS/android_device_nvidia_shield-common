@@ -9,6 +9,7 @@ import android.bluetooth.BluetoothDevice;
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.hardware.hdmi.HdmiControlManager;
+import android.media.AudioManager;
 import android.net.Uri;
 import android.util.Log;
 
@@ -174,6 +175,10 @@ final class RemoteIrController {
         return mImportFailed;
     }
 
+    String getMenuAction(int gesture) {
+        return MenuActions.get(mContext, gesture);
+    }
+
     /** Brings the remotes up to date, and notes the devices on HDMI-CEC before they are needed. */
     void onStart() {
         load();
@@ -327,6 +332,52 @@ final class RemoteIrController {
         } catch (IOException | SecurityException e) {
             Log.w(TAG, "Could not make the remote send the power codes", e);
             mUnreachable = true;
+        }
+    }
+
+    void setLastRemote(String address) {
+        mRemotes.setLastUsed(address);
+    }
+
+    void setMenuAction(int gesture, String action) {
+        MenuActions.set(mContext, gesture, action);
+        notifyChange();
+    }
+
+    /**
+     * Carries out an action of the menu button, as stock does: the remote pressed sends the input
+     * code, or the mute code with infrared for the volume. Otherwise the system mutes the sound.
+     *
+     * @param address Bluetooth address of the remote pressed, possibly null
+     */
+    void onMenuButton(String action, String address) {
+        load();
+        int[] roles = mRoles;
+        int slot;
+        if (MenuButton.ACTION_INPUT.equals(action)) {
+            if (roles[Roles.INPUT] < 0) {
+                Log.i(TAG, "No device chosen for the input: nothing to switch");
+                return;
+            }
+            slot = RemoteCodeTable.SLOT_INPUT;
+        } else if (MenuButton.ACTION_MUTE.equals(action)) {
+            if (!isVolumeInfrared() || roles[Roles.VOLUME] < 0 || !mLibrary.getSets()
+                    .get(roles[Roles.VOLUME]).hasSlot(RemoteCodeTable.SLOT_MUTE)) {
+                Log.i(TAG, "Menu button: muting through the system");
+                mContext.getSystemService(AudioManager.class).adjustSuggestedStreamVolume(
+                        AudioManager.ADJUST_TOGGLE_MUTE, AudioManager.USE_DEFAULT_STREAM_TYPE,
+                        AudioManager.FLAG_SHOW_UI);
+                return;
+            }
+            slot = RemoteCodeTable.SLOT_MUTE;
+        } else {
+            return;
+        }
+        try (RemoteConnection connection = mRemotes.connect(address)) {
+            Log.i(TAG, "Menu button: sending the code of slot " + slot);
+            connection.emit(slot);
+        } catch (IOException | SecurityException e) {
+            Log.w(TAG, "Could not make the remote send the code of the menu button", e);
         }
     }
 

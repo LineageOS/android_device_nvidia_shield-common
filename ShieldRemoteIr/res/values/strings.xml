@@ -83,6 +83,23 @@
     <!-- After importing a file: the name of the device it was added as. [CHAR LIMIT=120] -->
     <string name="custom_imported"><xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g> added. Choose it for what the remote should control</string>
     <string name="custom_import_failed">No code the remote can use in <xliff:g id="name" example="Living room TV" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">%1$s</xliff:g></string>
+    <!-- Category of the main page, for what the menu button of the remote, ≡, does. [CHAR LIMIT=40] -->
+    <string name="menu_button_category">Menu button ≡</string>
+    <!-- Under the title of the page of a way of pressing the menu button. [CHAR LIMIT=150] -->
+    <string name="menu_button_summary">What the menu button ≡ of the remote does</string>
+    <!-- Ways of pressing the menu button. [CHAR LIMIT=40] -->
+    <string name="menu_gesture_press">Press</string>
+    <string name="menu_gesture_long_press">Press and hold</string>
+    <string name="menu_gesture_double_press">Double press</string>
+    <!-- What the menu button can do. [CHAR LIMIT=40] -->
+    <string name="menu_action_default">Default</string>
+    <string name="menu_action_input">Switch input</string>
+    <string name="menu_action_mute">Mute</string>
+    <!-- Under the choices of what the menu button does. [CHAR LIMIT=150] -->
+    <string name="menu_action_default_summary">What the system does with the button</string>
+    <string name="menu_action_input_summary">The remote sends the input code of the device chosen for the input</string>
+    <string name="menu_action_input_missing">Choose a device for the input first</string>
+    <string name="menu_action_mute_summary">With infrared for the volume, the remote sends the mute code; otherwise the system mutes the sound</string>
     <!-- Row, and title of the form, to enter codes by hand. [CHAR LIMIT=40] -->
     <string name="manual_add_title">Enter codes</string>
     <string name="manual_add_summary">The protocol, address and command of each button</string>

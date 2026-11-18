@@ -27,6 +27,7 @@ final class Remotes {
     private final Context mContext;
     /** What each remote was last found or made to hold, as {@link #state} gives it. */
     private final Map<String, String> mSynced = new HashMap<>();
+    private volatile String mLastUsed;
 
     Remotes(Context context) {
         mContext = context;
@@ -37,15 +38,25 @@ final class Remotes {
         return RemoteCodeTable.checksum(table.values()) + "/" + volumeInfrared;
     }
 
-    /** Connects to the remote of an address, or else to a connected one. */
+    /** Notes the remote that woke the system up or put it to sleep. */
+    void setLastUsed(String address) {
+        mLastUsed = address;
+    }
+
+    /**
+     * Connects to the remote of an address, or else to the one last used, or else to a
+     * connected one.
+     */
     RemoteConnection connect(String address) throws IOException {
         List<BluetoothDevice> remotes = RemoteConnection.findRemotes(mContext);
         if (remotes.isEmpty()) {
             throw new IOException("No SHIELD remote is paired");
         }
-        for (BluetoothDevice remote : remotes) {
-            if (remote.getAddress().equalsIgnoreCase(address)) {
-                return RemoteConnection.open(mContext, remote);
+        for (String wanted : new String[] {address, mLastUsed}) {
+            for (BluetoothDevice remote : remotes) {
+                if (remote.getAddress().equalsIgnoreCase(wanted)) {
+                    return RemoteConnection.open(mContext, remote);
+                }
             }
         }
         return RemoteConnection.open(mContext, remotes.get(0));
